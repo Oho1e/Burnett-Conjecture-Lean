@@ -1,0 +1,71 @@
+name: Linux transfer test
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full commit to test
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_HEAD: ${{ inputs.commit }}
+  LEAN_NUM_THREADS: '3'
+  GIT_TERMINAL_PROMPT: '0'
+
+jobs:
+  probe1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      sha: ${{ steps.compile.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        run: python3 -u ci/run.py probe1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: probe1-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/bundle.zip
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  probe2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    needs: probe1
+    outputs:
+      sha: ${{ steps.compile.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: probe1-${{ github.run_id }}-${{ needs.probe1.outputs.attempt }}
+          path: .ci-run
+      - run: mv .ci-run/bundle.zip .ci-run/incoming.zip
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        env:
+          UPSTREAM_SHA: ${{ needs.probe1.outputs.sha }}
+          UPSTREAM_ATTEMPT: ${{ needs.probe1.outputs.attempt }}
+        run: python3 -u ci/run.py probe2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: probe2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/bundle.zip
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error

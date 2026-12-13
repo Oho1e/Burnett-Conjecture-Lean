@@ -1,0 +1,4 @@
+/.lake/
+/.ci-run/
+__pycache__/
+*.pyc
