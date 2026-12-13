@@ -1,0 +1,171 @@
+name: Verify Lean
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full main revision to verify
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_HEAD: ${{ github.event_name == 'workflow_dispatch' && inputs.commit || github.sha }}
+  LEAN_NUM_THREADS: '3'
+  GIT_TERMINAL_PROMPT: '0'
+
+jobs:
+  build1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    outputs:
+      sha: ${{ steps.compile.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        run: python3 -u ci/run.py build1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build1-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/bundle.zip
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  build2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    needs: build1
+    outputs:
+      sha: ${{ steps.compile.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: build1-${{ github.run_id }}-${{ needs.build1.outputs.attempt }}
+          path: .ci-run
+      - run: mv .ci-run/bundle.zip .ci-run/incoming.zip
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        env:
+          UPSTREAM_SHA: ${{ needs.build1.outputs.sha }}
+          UPSTREAM_ATTEMPT: ${{ needs.build1.outputs.attempt }}
+        run: python3 -u ci/run.py build2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/bundle.zip
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  build3:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    needs: build2
+    outputs:
+      sha: ${{ steps.compile.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: build2-${{ github.run_id }}-${{ needs.build2.outputs.attempt }}
+          path: .ci-run
+      - run: mv .ci-run/bundle.zip .ci-run/incoming.zip
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        env:
+          UPSTREAM_SHA: ${{ needs.build2.outputs.sha }}
+          UPSTREAM_ATTEMPT: ${{ needs.build2.outputs.attempt }}
+        run: python3 -u ci/run.py build3
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: build3-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/bundle.zip
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  proofs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    needs: build3
+    outputs:
+      sha: ${{ steps.evidence.outputs.sha }}
+      attempt: ${{ steps.compile.outputs.attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: build3-${{ github.run_id }}-${{ needs.build3.outputs.attempt }}
+          path: .ci-run
+      - run: mv .ci-run/bundle.zip .ci-run/incoming.zip
+      - run: bash ci/setup.sh
+      - name: Check source, dependencies and module inventory
+        id: compile
+        env:
+          UPSTREAM_SHA: ${{ needs.build3.outputs.sha }}
+          UPSTREAM_ATTEMPT: ${{ needs.build3.outputs.attempt }}
+        run: python3 -u ci/run.py proofs
+      - name: Inspect declaration records and replay the proofs
+        id: evidence
+        run: python3 -u ci/proofs.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: proofs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/evidence.zip
+          retention-days: 21
+          compression-level: 0
+          if-no-files-found: error
+
+  gate:
+    name: Verified Linux build and proofs
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    needs: [build1, build2, build3, proofs]
+    steps:
+      - name: Require all four job results
+        env:
+          JOB_RESULTS: ${{ toJSON(needs) }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          jobs = json.loads(os.environ['JOB_RESULTS'])
+          if set(jobs) != {'build1', 'build2', 'build3', 'proofs'} or any(
+              j['result'] != 'success' for j in jobs.values()
+          ):
+              raise SystemExit("A required job did not succeed")
+          PY
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: proofs-${{ github.run_id }}-${{ needs.proofs.outputs.attempt }}
+          path: .ci-run
+      - name: Check the complete evidence chain
+        env:
+          JOB_RESULTS: ${{ toJSON(needs) }}
+        run: python3 ci/gate.py
