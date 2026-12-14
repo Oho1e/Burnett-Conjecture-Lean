@@ -14,12 +14,11 @@ full-momentum realization with locally finite second moments.
 
 ## Reading the formalization
 
-On a revision containing the sources, start with
-`AnalysisFormalization/Results/CausalTransportStatements.lean`. The
+Start with the [statement](AnalysisFormalization/Results/CausalTransportStatements.lean). The
 hypotheses are grouped in `Admissible`. The conclusion is
 `ForwardKineticLimit`. The proof of
 `AnalysisFormalization.CausalTransportResults.forwardKineticLimit`
-is in `AnalysisFormalization/Results/CausalTransportTheorems.lean`.
+is in [CausalTransportTheorems.lean](AnalysisFormalization/Results/CausalTransportTheorems.lean).
 
 ## Building
 
@@ -31,9 +30,32 @@ lake exe cache get
 lake build
 ```
 
-An initial checkout without `lean-toolchain` contains only the project
-description and build infrastructure. Refer to the checks on the exact
-source revision for verification results.
+## Verification
+
+The Linux workflow checks the source digest and pinned dependencies. It
+builds three successive groups of 732, 818 and 735 project modules. Each
+transfer is checked against the upstream job digest, commit, workflow,
+run, attempt and file list. The final group builds the default Lake target.
+
+After building, these commands run the declaration inventory and kernel
+replay locally with Python 3.11 or later and Lean 4.36.0.
+
+```sh
+python3 -c "import json,sys;sys.path.insert(0,'ci');import run;print(json.dumps(run.source()[0]))" > modules.json
+lake env lean --threads=2 --tstack=65536 --run ci/Inventory.lean modules.json records.jsonl
+lake env lean --threads=2 --tstack=65536 --run ci/Replay.lean modules.json
+```
+
+The inventory traverses every declaration record, including repeated
+proofs. The allowed axioms are `propext`, `Classical.choice` and
+`Quot.sound`. The workflow records a SHA-256 digest of the universe
+parameters and structural type encoding of each declaration. Kernel replay
+uses the same Lean version and the locked external dependencies. It checks
+redundant proofs individually and separates nine compiler-generated
+implementations from logical declarations.
+
+The result of a check applies to the precise revision tested. The scope
+of the theorem is given by its definitions and hypotheses.
 
 ## License
 

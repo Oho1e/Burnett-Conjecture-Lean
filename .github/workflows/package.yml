@@ -1,0 +1,56 @@
+name: Prepare source bundle
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Verified main commit
+        type: string
+        required: true
+      verification:
+        description: Successful main workflow run ID
+        type: string
+        required: true
+      attempt:
+        description: Attempt of the proofs job
+        type: string
+        required: true
+      digest:
+        description: SHA-256 of the verified evidence archive
+        type: string
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main' && github.sha == inputs.commit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: proofs-${{ inputs.verification }}-${{ inputs.attempt }}
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.verification }}
+          path: .ci-run
+      - name: Verify the main run and build the four files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_HEAD: ${{ inputs.commit }}
+          VERIFICATION: ${{ inputs.verification }}
+          PROOF_ATTEMPT: ${{ inputs.attempt }}
+          EVIDENCE_SHA: ${{ inputs.digest }}
+        run: python3 ci/package.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: source-bundle-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .ci-run/dist/*
+          retention-days: 21
+          compression-level: 0
+          if-no-files-found: error

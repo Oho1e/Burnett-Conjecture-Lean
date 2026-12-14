@@ -203,6 +203,9 @@ def execute(step):
     record(OUT / 'report.json', report)
     record(OUT / 'modules.json', names)
     print('Checked', step, 'warnings', warnings, 'elapsed', info['elapsed'], flush=True)
+    # The proofs job produces a different archive, but its download also needs the attempt.
+    with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+        print('attempt=' + attempt, file=f)
     if step == 'proofs':
         return
     bundle = OUT / 'bundle.zip'
@@ -212,7 +215,6 @@ def execute(step):
             z.write(BUILD / k, k)
     with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
         print('sha=' + sha(bundle), file=f)
-        print('attempt=' + attempt, file=f)
     print('Archive bytes', bundle.stat().st_size, 'SHA-256', sha(bundle))
 
 
