@@ -40,9 +40,11 @@ lake build
 ```
 
 The [verification guide](docs/Verification.md) shows how to inspect the main
-theorem, check its axioms, and replay the project proofs. It links the
-[verified source revision](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/470d3a975754fd4b144b605fc0724d239e897c0b)
-to its [Linux run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357).
+theorem, check its axioms, and replay the project proofs. The historical checks for the
+[earlier source revision](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/470d3a975754fd4b144b605fc0724d239e897c0b)
+are recorded in its [Linux run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357).
+The [coordinate examples](docs/Results.md#coordinate-oscillations-and-auxiliary-tests)
+were added after that run.
 
 ## AI assistance and human review
 

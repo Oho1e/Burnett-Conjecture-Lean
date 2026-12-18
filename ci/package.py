@@ -16,14 +16,14 @@ def prepare(dest, meta, check, report, build, digest):
     require(context == build['context'] and context['run'] == str(check['id']), 'run identity')
     require(all(context[k] == meta[k] for k in meta if k not in ('event', 'run', 'attempt')), 'revision identity')
     require(context['event'] == check['event'] and report['built'] == source()[0], 'coverage')
-    require(build['kernel_names'] == 28122 and build['extra_checks'] == 221 and
+    require(build['kernel_names'] == 28254 and build['extra_checks'] == 221 and
             set(build['axioms']) == {'propext', 'Classical.choice', 'Quot.sound'}, 'proof checks')
     dest.mkdir()
     paths = [Path(n) for n in ('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', ROOT + '.lean')]
     paths.extend(Path(ROOT).rglob('*.lean'))
     paths.sort(key=lambda p: p.as_posix())
     contents = ''.join(f'{sha(p)}  {p.as_posix()}\n' for p in paths).encode()
-    require(len(paths) == 2288 and hashlib.sha256(contents).hexdigest() == SOURCE, 'source manifest')
+    require(len(paths) == 2297 and hashlib.sha256(contents).hexdigest() == SOURCE, 'source manifest')
     (dest / 'SOURCE.sha256').write_bytes(contents)
     archive = dest / 'lean-source.zip'
     with zipfile.ZipFile(archive, 'x') as z:
@@ -45,8 +45,8 @@ Git tree {meta['tree']}
 
 Linux verification run {context['run']}, attempt {check['run_attempt']}
 
-Lean 4.36.0 built 2,285 project modules. The declaration inventory contains
-28,349 records. The same Lean kernel replayed 28,122 distinct logical names
+Lean 4.36.0 built 2,294 project modules. The declaration inventory contains
+28,481 records. The same Lean kernel replayed 28,254 distinct logical names
 and checked 221 redundant proofs separately. The only axioms found were
 propext, Classical.choice and Quot.sound. Nine compiler-generated helpers
 are excluded from the logical replay. The check uses locked external dependencies.

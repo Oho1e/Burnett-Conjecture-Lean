@@ -10,13 +10,13 @@ import sys
 import time
 import zipfile
 
-SOURCE = 'e73b219e6ba4eb3eca51bcf09c4ec2b7e35004cdd57d9f603d2c958bea9b2d29'
+SOURCE = 'f8dac1d91594e485ec4bf2e9e9c615f108c7e6415451584eb8133ced216a7e76'
 ROOT = 'AnalysisFormalization'
 OUT = Path('.ci-run')
 BUILD = Path('.lake/build')
 JOBS = {'probe1': (0, 22, ''), 'probe2': (22, 27, 'probe1'),
         'build1': (0, 732, ''), 'build2': (732, 1550, 'build1'),
-        'build3': (1550, 2285, 'build2'), 'proofs': (2285, 2285, 'build3')}
+        'build3': (1550, 2294, 'build2'), 'proofs': (2294, 2294, 'build3')}
 
 
 def require(ok, reason):
@@ -43,9 +43,9 @@ def source():
     manifest = ''.join(sorted(f'{sha(p)}  {p.as_posix()}\n' for p in files))
     # The manifest is ordered by relative path.
     manifest = ''.join(sorted(manifest.splitlines(True), key=lambda l: l[66:]))
-    require(len(files) == 2288 and hashlib.sha256(manifest.encode()).hexdigest() == SOURCE, 'source identity')
+    require(len(files) == 2297 and hashlib.sha256(manifest.encode()).hexdigest() == SOURCE, 'source identity')
     names = re.findall(r'^import (\S+)', Path(ROOT + '.lean').read_text(), re.M) + [ROOT]
-    require(len(names) == len(set(names)) == 2285, 'unexpected import order')
+    require(len(names) == len(set(names)) == 2294, 'unexpected import order')
     seen, roots = set(), []
     for name in names:
         text = Path(name.replace('.', '/') + '.lean').read_text()
