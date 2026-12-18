@@ -2,17 +2,13 @@
 
 [Project overview](../README.md) · [Guide to the results](Results.md)
 
-## Reproduce a verified revision
+## Check the current source
 
-The commands below check out the exact [main commit](https://github.com/Oho1e/Burnett-Conjecture-Lean/commit/470d3a975754fd4b144b605fc0724d239e897c0b)
-used for the [Linux verification run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357).
-Use Git, Elan, and Python 3.11 or later. The shell commands assume a
-POSIX shell. The first build requires network access to fetch dependencies.
+Use Git, Elan, and Python 3.11 or later. Run these commands at the root
+of the checkout you want to verify. The shell examples assume a POSIX
+shell. A first build requires network access to fetch dependencies.
 
 ```sh
-git clone --no-tags https://github.com/Oho1e/Burnett-Conjecture-Lean.git
-cd Burnett-Conjecture-Lean
-git checkout --detach 470d3a975754fd4b144b605fc0724d239e897c0b
 lake exe cache get
 lake build
 ```
@@ -58,7 +54,7 @@ Lean checks should respectively read
 
 ```text
 PASS union of direct dependencies from all project copies and external closure
-PASS kernel replay 28122 names, 221 separate proof checks
+PASS kernel replay 28254 names, 221 separate proof checks
 ```
 
 [Inventory.lean](../ci/Inventory.lean) reads each copy of a declaration
@@ -69,25 +65,9 @@ compiler-generated implementations are treated separately from logical
 declarations. The check verifies their relation to the original definitions
 and checks for references from logical declarations.
 
-## Recorded checks
+## Declaration index
 
-The [pull request run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49180682218)
-and the [main run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357)
-tested the same Git tree, `fa4f20326439e2193a675dfd3c773c89656b5e5e`.
-The [workflow](../.github/workflows/verify.yml) built groups of 732, 818,
-and 735 modules on Linux. Each transfer was checked against the preceding
-job's digest and file list, with the run, attempt, commit, and workflow
-recorded. The final group built the default Lake target.
-
-| Check | Result for the pinned revision |
-|---|---|
-| Project modules | 2,285 |
-| Declaration records | 28,349 records with 28,131 distinct names |
-| Lean kernel replay | 28,122 logical names and 221 separate checks of repeated proofs |
-| Transitive axioms | `propext`, `Classical.choice`, `Quot.sound` |
-
-The declaration index from each Linux run matched the index from a local
-Windows build byte for byte. The [indexing code](../ci/proofs.py) records
+The [indexing code](../ci/proofs.py) records
 the module, name, declaration kind, presence of a value, a digest of the
 universe parameters and type expression, and the axiom dependencies.
 To regenerate that index after running the inventory, use
@@ -107,7 +87,40 @@ print(stats["index"])
 PY
 ```
 
-Expected SHA-256 of `index.jsonl` for the pinned revision
+Expected SHA-256 of the index for the current source
+
+```text
+6944229cb79b6ee41dd46b3c66b2a09c1538444e88ced65c4e1e6b9a3e88ed48
+```
+
+## Historical Linux checks
+
+These runs predate the coordinate oscillation examples. To reproduce them
+in a separate checkout, use the scripts and instructions at that revision.
+
+```sh
+git clone --no-tags https://github.com/Oho1e/Burnett-Conjecture-Lean.git
+cd Burnett-Conjecture-Lean
+git checkout --detach 470d3a975754fd4b144b605fc0724d239e897c0b
+```
+
+The [pull request run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49180682218)
+and the [main run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357)
+tested the same Git tree, `fa4f20326439e2193a675dfd3c773c89656b5e5e`.
+The [workflow](../.github/workflows/verify.yml) built groups of 732, 818,
+and 735 modules on Linux. Each transfer was checked against the preceding
+job's digest and file list, with the run, attempt, commit, and workflow
+recorded. The final group built the default Lake target.
+
+| Check | Result for the pinned revision |
+|---|---|
+| Project modules | 2,285 |
+| Declaration records | 28,349 records with 28,131 distinct names |
+| Lean kernel replay | 28,122 logical names and 221 separate checks of repeated proofs |
+| Transitive axioms | `propext`, `Classical.choice`, `Quot.sound` |
+
+The declaration index from each Linux run matched the index from a local
+Windows build byte for byte. Its SHA-256 was
 
 ```text
 f4a998c33ed65f6aab94a3d6b34a82bb3b91e5b64d2a508bb450aa5ac3051135

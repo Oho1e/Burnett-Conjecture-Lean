@@ -136,7 +136,7 @@ private def verify (file out : String) : IO Unit := do
   IO.println s!"modules {modules.size} records {all.size} unique {names.toArray.size}"
   IO.println s!"repeated names {repeats.toArray.size} records with these names {copies} base collisions {overlap.toArray.size}"
   IO.println s!"direct external names {direct} external closure {seen.size} axioms {axs}"
-  unless modules.size == 2285 && all.size == 28349 && names.toArray.size == 28131 &&
+  unless modules.size == 2294 && all.size == 28481 && names.toArray.size == 28263 &&
       repeats.toArray.size == 149 && copies == 367 && overlap.toArray.size == 3 do
     throw (IO.userError "unexpected inventory")
   unless axs.size == 3 && axs.all (#[`propext, `Classical.choice, `Quot.sound].contains ·) do

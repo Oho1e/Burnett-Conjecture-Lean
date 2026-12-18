@@ -54,7 +54,7 @@ private def replayProject (listFile : String) : IO Unit := do
     for dep in (ConstantInfo.thmInfo t).getUsedConstantsAsSet do
       if generated.contains dep then throw (IO.userError s!"logical dependence at {t.name}")
   progress s!"project modules {modules.size}, records {total}, logical names {input.size}, duplicate theorems {duplicates.size}"
-  unless total == 28349 && input.size == 28122 && generated.size == 9 && duplicates.size == 218 && modules.size == 2285 do
+  unless total == 28481 && input.size == 28254 && generated.size == 9 && duplicates.size == 218 && modules.size == 2294 do
     throw (IO.userError "unexpected project inventory")
   let env ← importModules external {} 0
   if env.header.moduleNames.any (Name.isPrefixOf `AnalysisFormalization) then

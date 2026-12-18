@@ -31,7 +31,7 @@ def validate(needs, artifact, context, names):
             upstream = needs[job]['outputs']['sha']
             require(len(upstream) == 64, 'missing digest')
         require([stats[k] for k in ('records','names','kernel_names','extra_checks','helpers')] ==
-                [28349,28131,28122,221,9], 'invalid counts')
+                [28481,28263,28254,221,9], 'invalid counts')
         require(set(stats['axioms']) == {'propext','Classical.choice','Quot.sound'}, 'axiom closure')
         return stats
 

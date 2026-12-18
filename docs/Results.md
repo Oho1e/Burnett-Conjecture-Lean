@@ -95,3 +95,35 @@ additional bounds. Both precede the choice of center and test field.
 These examples test specific hypotheses. For instance, the rotating
 null-moment example starts from a prescribed tensor. It illustrates why a
 pointwise moment representation by itself does not imply transport.
+
+## Coordinate oscillations and auxiliary tests
+
+The namespace AnalysisFormalization.CoordinateOscillations contains the
+following independent results. They do not enter the proof of the forward
+limit theorem.
+
+| Question | Entry points |
+|---|---|
+| The global change of one spatial coordinate and the obstruction to a common scale | [`global_stretch`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Stretch.lean#L107), [`no_common_scale`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Stretch.lean#L141) |
+| Flatness of the pullback and its only nonconstant metric component | [`flat_pullback`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flat.lean#L43), [`pullback_formula`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flat.lean#L57), [`component_partial`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flat.lean#L83) |
+| Distributional limit of the squared derivative | [`raw_square_limit`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/WeakLimit.lean#L94) |
+| Decay of localized Fourier energy away from the two longitudinal rays | [`gradient_modes`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Directions.lean#L45), [`off_axis_decay`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Directions.lean#L87) |
+| Pure gauge polarization and the vanishing quadratic symbol | [`longitudinal`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flat.lean#L91) |
+| Uniform convergence and vanishing of every locally finite physical measure with the limiting Einstein moments | [`metric_limit`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Physical.lean#L21), [`zero_physical_measure`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Physical.lean#L37) |
+| Weak energy without a positive second-moment representation | [`weakEnergy_no_positive_moment`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Algebra.lean#L17) |
+| The product identity and local negative Sobolev bounds | [`product_rule`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Product.lean#L17), [`product_divergence`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Product.lean#L29), [`fixed_test_estimate`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Product.lean#L57) |
+| Measurable fluxes and a frequency-dependent test | [`weak_flux_vanishes`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flux.lean#L50), [`moving_test`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Flux.lean#L75) |
+| Failure of unweighted transport of a quadratic moment under a change of section | [`unweighted_section_failure`](../AnalysisFormalization/Counterexamples/CoordinateOscillations/Algebra.lean#L51) |
+
+The coordinate example uses the two frequencies n and exp(n), starting
+at n = 3 for the diffeomorphism. The weak square limit is 4. Directional
+concentration is stated as decay outside every fixed pair of cones around
+the positive and negative first spatial directions. The vanishing of the
+physical measure follows separately from the Einstein moments of the flat
+limit. The argument works for each auxiliary metric.
+
+In the product estimate the second input of the measurable flux theorem
+can be any measurable representative of a bounded weak derivative. The
+moving test exhibits a limit equal to half the integral of the fixed
+cutoff. For the general weighted change of unit section see
+[`renormalized_quadratic_tests`](../AnalysisFormalization/Counterexamples/Bianchi/UnitNormalization.lean#L128).
