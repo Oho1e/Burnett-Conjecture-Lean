@@ -1,8 +1,17 @@
 # The Forward Burnett Conjecture in Lean 4
 
-**Working draft.** This Lean 4.36 development is open for independent
-examination. See the [guide to the results](docs/Results.md) and the
-[verification record](docs/Verification.md) for the precise scope of the checks.
+This Lean 4.36.0 formalization is open for independent examination.
+See the [guide to the results](docs/Results.md) for the hypotheses,
+conclusions and corresponding Lean declarations.
+
+## Verified source revision
+
+At [`6001a08e00b6`](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/6001a08e00b6aabfd6cc185f85d7b048ecbbee72), all 2,294 project modules
+built without warnings in both the [pull request check](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/50467852851)
+and the [main branch check](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/50473794627).
+The two Linux runs and a local Windows build produced identical declaration
+indices. See the [verification record](docs/Verification.md#verified-source-revision)
+for the scope of kernel replay and the commands to reproduce the checks.
 
 ## Main result
 
@@ -40,11 +49,7 @@ lake --wfail build
 ```
 
 The [verification guide](docs/Verification.md) shows how to inspect the main
-theorem, check its axioms, and replay the project proofs. The historical checks for the
-[earlier source revision](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/470d3a975754fd4b144b605fc0724d239e897c0b)
-are recorded in its [Linux run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/49190127357).
-The [coordinate examples](docs/Results.md#coordinate-oscillations-and-auxiliary-tests)
-were added after that run.
+theorem, check its axioms, and replay the project proofs.
 
 ## AI assistance and human review
 
