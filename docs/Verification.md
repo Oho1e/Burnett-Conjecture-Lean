@@ -2,6 +2,37 @@
 
 [Project overview](../README.md) · [Guide to the results](Results.md)
 
+## Verified source revision
+
+The [pull request run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/50467852851)
+and the [main branch run](https://github.com/Oho1e/Burnett-Conjecture-Lean/actions/runs/50473794627)
+checked the same Git tree as [commit `6001a08e00b6`](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/6001a08e00b6aabfd6cc185f85d7b048ecbbee72).
+To reproduce these checks in a separate checkout, start with
+
+```sh
+git clone --no-tags https://github.com/Oho1e/Burnett-Conjecture-Lean.git
+cd Burnett-Conjecture-Lean
+git checkout --detach 6001a08e00b6aabfd6cc185f85d7b048ecbbee72
+```
+
+| Check | Result at this revision |
+|---|---|
+| Linux builds | 732, 818 and 744 modules per run, 2,294 in total, zero warnings |
+| Declaration inventory | 28,500 records with 28,287 distinct names |
+| Lean kernel replay | 28,278 logical names and 216 separate proof checks |
+| Transitive axioms | `propext`, `Classical.choice`, `Quot.sound` |
+
+The declaration index matched byte for byte across both Linux runs and
+a local Windows build. Its SHA-256 is
+
+```text
+240ff991f2127998c93e8a2d2f0303a5b7056aae00c3ef30ad201061f28bc1bb
+```
+
+Replay uses Lean's own kernel. The independent checker result under
+[Historical Linux checks](#historical-linux-checks) applies only to the
+earlier revision specified there.
+
 ## Check the current source
 
 Use Git, Elan, and Python 3.11 or later. Run these commands at the root
