@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualConstantMean
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualConstantMean
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

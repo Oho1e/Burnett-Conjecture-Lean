@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicKernelRotation
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicKernelRotation
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8000000

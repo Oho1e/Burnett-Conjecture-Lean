@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualSignedBoxSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualSignedBoxSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

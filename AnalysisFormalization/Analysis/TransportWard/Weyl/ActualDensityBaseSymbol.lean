@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualDensityVariableLeading
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualDensityVariableLeading
+
+@[expose] public section
 
 /-! The negative coordinate contraction is the canonical base derivative
 term of the same variable normalized density Hessian. -/

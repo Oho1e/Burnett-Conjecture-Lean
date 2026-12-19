@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactTests
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SmoothKernels
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactTests
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SmoothKernels
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

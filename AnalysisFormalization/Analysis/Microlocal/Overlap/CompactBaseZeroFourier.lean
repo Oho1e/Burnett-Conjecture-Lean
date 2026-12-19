@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000
@@ -48,7 +52,7 @@ theorem measurable_baseFourierCoefficient {p : E → E → ℂ}
   dsimp only [G, baseFourierPhase]
   rw [smul_eq_mul, inner_neg_left, real_inner_comm x q.1]
   congr 2
-  ring
+  ring_nf
 
 /-- Uniform pure base derivative bounds at order zero enter the existing
 compact-base API after multiplication by its fixed frequency weight. -/

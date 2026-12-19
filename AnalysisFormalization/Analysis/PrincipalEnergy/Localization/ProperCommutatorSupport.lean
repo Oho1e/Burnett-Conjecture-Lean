@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualPartitionPairs
-import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualPartitionPairs
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

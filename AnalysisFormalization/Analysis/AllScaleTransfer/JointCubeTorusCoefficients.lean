@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeTorusLift
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeTorusLift
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-! # Identification of cube Fourier coefficients with torus Fourier coefficients -/
 
@@ -12,7 +16,9 @@ namespace AnalysisFormalization.A05.BoxFourier
 open MeasureTheory Set
 open scoped BigOperators ENNReal Pointwise RealInnerProductSpace
 
-private def unitTorusHaar : Measure (UnitAddTorus BoxIndex) := Measure.pi fun _ : BoxIndex => AddCircle.haarAddCircle (T := 1)
+def JointCubeTorusCoefficientsAux.unitTorusHaar : Measure (UnitAddTorus BoxIndex) := Measure.pi fun _ : BoxIndex => AddCircle.haarAddCircle (T := 1)
+
+open JointCubeTorusCoefficientsAux
 
 theorem centered_unit_torus_measure_preserving :
     MeasurePreserving centeredUnitTorusMod

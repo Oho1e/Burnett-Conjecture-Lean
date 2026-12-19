@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.Core
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.Core
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 /-! Actual cotangent lifts and restricted scalar pushforwards in maximal-atlas charts. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolSpace
-import Mathlib.Topology.ContinuousMap.Bounded.Normed
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolSpace
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000
@@ -15,21 +19,23 @@ open scoped ContDiff
 
 abbrev WeightedOrderOneJetSpace := ∀ n : ℕ, BoundedContinuousFunction Joint (Joint[×n]→L[ℝ] ℂ)
 
-private def orderOneJetWeight (n : ℕ) (x : Joint) : ℝ :=
+def OrderOneWeightedJetsAux.orderOneJetWeight (n : ℕ) (x : Joint) : ℝ :=
   symbolFrequencyWeight x ^ n / symbolFrequencyWeight x
 
-private theorem orderOneJetWeight_pos (n : ℕ) (x : Joint) : 0 < orderOneJetWeight n x :=
+open OrderOneWeightedJetsAux
+
+theorem OrderOneWeightedJetsAux.orderOneJetWeight_pos (n : ℕ) (x : Joint) : 0 < orderOneJetWeight n x :=
   div_pos (pow_pos (symbolFrequencyWeight_pos x) _) (symbolFrequencyWeight_pos x)
 
-private theorem orderOneJetWeight_continuous (n : ℕ) : Continuous (orderOneJetWeight n) := by
+theorem OrderOneWeightedJetsAux.orderOneJetWeight_continuous (n : ℕ) : Continuous (orderOneJetWeight n) := by
   have h : Continuous symbolFrequencyWeight := (continuous_const.add continuous_fst.norm).add continuous_snd.norm
   exact (h.pow n).div h (fun x => (symbolFrequencyWeight_pos x).ne')
 
-private theorem finiteOrder_le_infty (n : ℕ) : (n : WithTop ℕ∞) ≤ ∞ := by
+theorem OrderOneWeightedJetsAux.finiteOrder_le_infty (n : ℕ) : (n : WithTop ℕ∞) ≤ ∞ := by
   change ((n : ℕ∞) : WithTop ℕ∞) ≤ ((⊤ : ℕ∞) : WithTop ℕ∞)
   exact WithTop.coe_le_coe.mpr le_top
 
-private def orderOneBoundedJet (b : OrderOneSymbol ℂ) (n : ℕ) : BoundedContinuousFunction Joint (Joint[×n]→L[ℝ] ℂ) := by
+def OrderOneWeightedJetsAux.orderOneBoundedJet (b : OrderOneSymbol ℂ) (n : ℕ) : BoundedContinuousFunction Joint (Joint[×n]→L[ℝ] ℂ) := by
   let F (x : Joint) := orderOneJetWeight n x • iteratedFDeriv ℝ n (b : Joint → ℂ) x
   have hF : Continuous F :=
     (orderOneJetWeight_continuous n).smul (b.contDiff.continuous_iteratedFDeriv (finiteOrder_le_infty n))

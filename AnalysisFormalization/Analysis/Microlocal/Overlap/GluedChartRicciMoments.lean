@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedCotangentMoment
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedCotangentMoment
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 480000

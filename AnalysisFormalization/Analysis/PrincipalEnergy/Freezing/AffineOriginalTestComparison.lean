@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestComparisonConsumer
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenInfraredComparison
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactPrincipalLeftCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineCutoffComparisonBudgets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestComparisonConsumer
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenInfraredComparison
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactPrincipalLeftCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineCutoffComparisonBudgets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

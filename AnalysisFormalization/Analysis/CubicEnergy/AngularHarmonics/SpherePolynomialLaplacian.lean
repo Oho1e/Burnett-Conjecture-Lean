@@ -1,6 +1,10 @@
-import Mathlib.RingTheory.MvPolynomial.EulerIdentity
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.RingTheory.MvPolynomial.EulerIdentity
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockMultiplier
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockMultiplier
+
+@[expose] public section
 
 /-! # Mixed polynomial moments of a joint inverse Fourier kernel -/
 

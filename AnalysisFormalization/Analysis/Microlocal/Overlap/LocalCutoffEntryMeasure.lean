@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffEntryExt
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffEntryExt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 450000

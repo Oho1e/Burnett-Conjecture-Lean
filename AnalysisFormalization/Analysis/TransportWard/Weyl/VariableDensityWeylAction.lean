@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianWeylDerivative
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenHessianMatrixCommutator
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianWeylDerivative
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenHessianMatrixCommutator
+
+@[expose] public section
 
 /-! Exact pointwise variable-coefficient commutator of the genuine finite
 differential principal field and the same compact scalar Weyl test. -/

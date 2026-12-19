@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeRemainder
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalOrderZero
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeRemainder
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalOrderZero
+
+@[expose] public section
 
 set_option autoImplicit false
 

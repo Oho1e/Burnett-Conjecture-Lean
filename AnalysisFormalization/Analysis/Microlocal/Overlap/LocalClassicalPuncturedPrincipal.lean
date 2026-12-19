@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+
+@[expose] public section
 
 /-! A principal symbol given only on nonzero covectors. -/
 

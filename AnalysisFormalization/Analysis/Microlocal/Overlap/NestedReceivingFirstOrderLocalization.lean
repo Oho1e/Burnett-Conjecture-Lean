@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderCutoffCommutator
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantCurl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderCutoffCommutator
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantCurl
+
+@[expose] public section
 
 /-! The local strong H⁻¹ hypothesis with nested cutoffs on the original covariant jet. -/
 

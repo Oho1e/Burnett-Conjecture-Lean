@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 /-! # Finite dyadic multipliers and their convolution representatives -/
 

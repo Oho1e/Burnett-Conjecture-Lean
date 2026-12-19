@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientInputs
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000
@@ -10,8 +14,10 @@ open AnalysisFormalization.A02.FrequencySplit
 open AnalysisFormalization.Analysis.ShiftedFourierWindow
 open scoped FourierTransform ComplexConjugate NNReal
 
-private def gapInverseProfile (a : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
+def HighAnnularCoefficientAux.gapInverseProfile (a : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
   (FourierTransform.fourierCLE ℂ (SchwartzMap E ℂ)).symm a
+
+open HighAnnularCoefficientAux
 
 /-- First absolute physical moment of the fixed coefficient window. -/
 def coefficientBandpassMoment (a : SchwartzMap E ℂ) : ℝ≥0 :=

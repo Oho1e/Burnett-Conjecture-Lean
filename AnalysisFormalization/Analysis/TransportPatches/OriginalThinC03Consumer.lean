@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Consumer
-import AnalysisFormalization.Analysis.TransportPatches.ThinComplementPatchL2
-import AnalysisFormalization.Analysis.TransportPatches.ThinComplementPatchStrong3
-import AnalysisFormalization.Analysis.TransportPatches.ThinConeWindowLp
-import AnalysisFormalization.Analysis.TransportPatches.ThinScreenErrorLpAssembly
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Consumer
+public import AnalysisFormalization.Analysis.TransportPatches.ThinComplementPatchL2
+public import AnalysisFormalization.Analysis.TransportPatches.ThinComplementPatchStrong3
+public import AnalysisFormalization.Analysis.TransportPatches.ThinConeWindowLp
+public import AnalysisFormalization.Analysis.TransportPatches.ThinScreenErrorLpAssembly
+
+@[expose] public section
 
 /-! Thin-screen gradient estimates on the common receiving patch. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionSlots
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionSlots
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000
@@ -18,9 +22,11 @@ open scoped ContDiff FourierTransform Topology
 
 private theorem tau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def annularSchwartzApproximation (w : SchwartzMap E ℂ) (n : ℕ) : SchwartzMap E ℂ :=
+def MatrixAnnularApproximationAux.annularSchwartzApproximation (w : SchwartzMap E ℂ) (n : ℕ) : SchwartzMap E ℂ :=
   annularInput (SchwartzMap.fourierTransformCLM ℂ w)
     ((SchwartzMap.fourierTransformCLM ℂ w).smooth ⊤).contDiffOn n
+
+open MatrixAnnularApproximationAux
 
 private theorem annularSchwartzApproximation_fourier (w : SchwartzMap E ℂ) (n : ℕ) (ν : E) :
     𝓕 (annularSchwartzApproximation w n : E → ℂ) ν = (inputAnnularMask n ν : ℂ) * 𝓕 (w : E → ℂ) ν :=

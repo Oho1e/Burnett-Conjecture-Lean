@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.GlobalLeviCivita
-import AnalysisFormalization.Geometry.GlobalConnectionLaws
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Geometry.GlobalLeviCivita
+public import AnalysisFormalization.Geometry.GlobalConnectionLaws
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 

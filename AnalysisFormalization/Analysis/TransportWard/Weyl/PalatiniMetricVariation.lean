@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCoordinateDensity
-import AnalysisFormalization.Analysis.TransportWard.Amplitude
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCoordinateDensity
+public import AnalysisFormalization.Analysis.TransportWard.Amplitude
+
+@[expose] public section
 
 /-! Actual parameter derivatives of the computed connection and inverse density. -/
 

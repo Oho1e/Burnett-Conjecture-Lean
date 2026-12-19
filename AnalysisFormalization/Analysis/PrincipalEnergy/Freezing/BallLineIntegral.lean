@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

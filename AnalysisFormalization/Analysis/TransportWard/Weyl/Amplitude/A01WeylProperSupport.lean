@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.A01WeylBandRegularity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.A01WeylBandRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

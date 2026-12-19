@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonMass
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonMass
+
+@[expose] public section
 
 /-! # Calderón–Zygmund decomposition for an integrable Borel representative -/
 

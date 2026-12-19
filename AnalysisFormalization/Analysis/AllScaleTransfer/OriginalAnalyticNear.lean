@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasRepresentatives
-import AnalysisFormalization.Analysis.AllScaleTransfer.BoundedSignedCapEndpoint
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNear
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasRepresentatives
+public import AnalysisFormalization.Analysis.AllScaleTransfer.BoundedSignedCapEndpoint
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNear
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9900

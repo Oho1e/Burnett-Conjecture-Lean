@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Function.SimpleFuncDense
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import Mathlib.MeasureTheory.Function.SimpleFuncDense
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

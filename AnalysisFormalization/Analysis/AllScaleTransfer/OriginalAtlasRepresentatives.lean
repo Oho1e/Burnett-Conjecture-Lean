@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.UnscaledEndpointTrace
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.UnscaledEndpointTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

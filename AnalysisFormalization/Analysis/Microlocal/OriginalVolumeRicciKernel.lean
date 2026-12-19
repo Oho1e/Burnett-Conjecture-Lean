@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalRicciPrincipalRows
-import AnalysisFormalization.Analysis.Microlocal.ChartRicciRoundSymbol
-import AnalysisFormalization.Analysis.GaugeProjection.OriginalVolumeProjectedPairings
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalRicciPrincipalRows
+public import AnalysisFormalization.Analysis.Microlocal.ChartRicciRoundSymbol
+public import AnalysisFormalization.Analysis.GaugeProjection.OriginalVolumeProjectedPairings
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

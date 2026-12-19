@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.UniformNullCompanion
-import AnalysisFormalization.Algebra.MinkowskiNull
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.UniformNullCompanion
+public import AnalysisFormalization.Algebra.MinkowskiNull
+
+@[expose] public section
 
 /-! # Positivity on the screen of a paired null frame -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.EuclideanFieldGradient
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.WeightedCubicField
-import Mathlib.Analysis.InnerProductSpace.Dual
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.EuclideanFieldGradient
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.WeightedCubicField
+public import Mathlib.Analysis.InnerProductSpace.Dual
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

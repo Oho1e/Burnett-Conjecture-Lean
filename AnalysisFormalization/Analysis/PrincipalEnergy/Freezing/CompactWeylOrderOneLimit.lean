@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

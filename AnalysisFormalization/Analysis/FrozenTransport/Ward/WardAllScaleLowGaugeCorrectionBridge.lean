@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.WeightedBorelRestriction
-import Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.WeightedBorelRestriction
+public import Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

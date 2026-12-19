@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.CommonFarGaugeProfileJets
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.LocalFrequencyTest
-import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.CommonFarGaugeProfileJets
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.LocalFrequencyTest
+public import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

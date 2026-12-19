@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.Flat
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
-import AnalysisFormalization.Counterexamples.HarmonicShear
+module
+
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.Flat
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
+public import AnalysisFormalization.Counterexamples.HarmonicShear
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000
@@ -80,11 +84,13 @@ def correctionThirdLower (L U u : ℝ) : ℝ := min 1 ((1-u)*L/(2*U))
 
 def correctionThirdUpper (L U u : ℝ) : ℝ := max 2 (2*(1+u*U/L))
 
-private theorem correctionThirdLower_pos (L U u : ℝ) (hL : 0 < L) (hU : 0 < U) (hu : u < 1) :
+theorem LowPassCorrectionNormalizedAux.correctionThirdLower_pos (L U u : ℝ) (hL : 0 < L) (hU : 0 < U) (hu : u < 1) :
     0 < correctionThirdLower L U u :=
   lt_min zero_lt_one (div_pos (mul_pos (sub_pos.mpr hu) hL) (mul_pos two_pos hU))
 
-private theorem correctionThirdLower_le_upper (L U u : ℝ) :
+open LowPassCorrectionNormalizedAux
+
+theorem LowPassCorrectionNormalizedAux.correctionThirdLower_le_upper (L U u : ℝ) :
     correctionThirdLower L U u ≤ correctionThirdUpper L U u :=
   (min_le_left _ _).trans ((show (1 : ℝ) ≤ 2 by norm_num).trans (le_max_left _ _))
 

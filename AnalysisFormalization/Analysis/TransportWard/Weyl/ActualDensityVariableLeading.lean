@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RealWeylCoefficientLeading
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RealWeylCoefficientLeading
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+
+@[expose] public section
 
 /-! Read back the actual variable principal density coefficients in the
 negative frequency contraction, before summing the full bracket. -/

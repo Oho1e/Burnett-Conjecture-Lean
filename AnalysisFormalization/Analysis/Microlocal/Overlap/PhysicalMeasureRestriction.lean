@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Mathlib.MeasureTheory.Measure.WithDensity
+
+@[expose] public section
 
 /-! Weighted restrictions on measurable chart overlap subtypes. -/
 

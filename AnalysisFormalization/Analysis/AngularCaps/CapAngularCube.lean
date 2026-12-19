@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapDistribution
-import AnalysisFormalization.Analysis.AngularCaps.ScaledCapHeightMoments
-import Mathlib.Basic.ENNReal.BigOperators
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapDistribution
+public import AnalysisFormalization.Analysis.AngularCaps.ScaledCapHeightMoments
+public import Mathlib.Basic.ENNReal.BigOperators
+
+@[expose] public section
 
 /-! # A cubic moment estimate from compatible bounds at two exponents -/
 

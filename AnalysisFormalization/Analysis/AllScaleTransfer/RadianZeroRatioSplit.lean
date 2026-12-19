@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5800000

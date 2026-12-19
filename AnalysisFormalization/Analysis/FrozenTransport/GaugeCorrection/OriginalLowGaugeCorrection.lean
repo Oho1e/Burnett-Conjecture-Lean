@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.LowGaugeCorrectionSymbol
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedGaugePotentialJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.LowGaugeCorrectionSymbol
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedGaugePotentialJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4400

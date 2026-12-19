@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformCubicDifference
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformCubicDifference
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

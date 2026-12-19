@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.CubicCoefficientFunctional
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.CubicCoefficientFunctional
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5800

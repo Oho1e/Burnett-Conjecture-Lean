@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedPhysicalMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CountableOriginalPhysicalMeasures
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedPhysicalMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CountableOriginalPhysicalMeasures
+
+@[expose] public section
 
 /-! A common subsequence and one global measure from the original vacuum sequence. -/
 

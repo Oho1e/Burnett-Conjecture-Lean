@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

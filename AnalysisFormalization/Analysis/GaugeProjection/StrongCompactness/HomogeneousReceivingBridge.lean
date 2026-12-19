@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCutoff
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingProjectionTrace
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionInfraredDifference
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingScalarHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCutoff
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingProjectionTrace
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionInfraredDifference
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingScalarHalfDensity
+
+@[expose] public section
 
 /-! The chart's actual homogeneous strong-compactness energy and its covariant defect. -/
 set_option autoImplicit false

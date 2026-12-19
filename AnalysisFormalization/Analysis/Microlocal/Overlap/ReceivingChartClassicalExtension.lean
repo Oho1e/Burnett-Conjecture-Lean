@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+
+@[expose] public section
 
 /-! Extend the separated receiving-window tests to the actual joint left
 Fourier principal action and any represented compact remainder. -/

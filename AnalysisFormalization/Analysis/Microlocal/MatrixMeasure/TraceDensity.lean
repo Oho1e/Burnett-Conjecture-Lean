@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Representation
-import Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Representation
+public import Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 

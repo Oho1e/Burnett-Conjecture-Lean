@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeGeometry
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Mathlib.Topology.Compactness.LocallyFinite
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeGeometry
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.Topology.Compactness.LocallyFinite
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

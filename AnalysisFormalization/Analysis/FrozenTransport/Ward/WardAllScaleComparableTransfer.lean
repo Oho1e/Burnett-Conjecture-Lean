@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6100
@@ -25,9 +29,11 @@ theorem wardTriadDomain_open : IsOpen wardTriadDomain :=
     ((isOpen_ne_fun continuous_snd continuous_const).inter
       (isOpen_ne_fun wardSignedThird_smooth.continuous continuous_const))
 
-private def wardExtendedTriadSymbol (F : Joint → ℂ) : Joint → ℂ := by
+def WardAllScaleComparableTransferAux.wardExtendedTriadSymbol (F : Joint → ℂ) : Joint → ℂ := by
   classical
   exact wardTriadDomain.piecewise F 0
+
+open WardAllScaleComparableTransferAux
 
 /-- The comparable component of the actual four-branch partition on the
 signed triad, with the singular axes filled by zero. -/

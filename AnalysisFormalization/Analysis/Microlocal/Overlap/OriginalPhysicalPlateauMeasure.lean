@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalPlateauConsumer
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauMeasures
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalPlateauConsumer
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauMeasures
+
+@[expose] public section
 
 /-! The original Borel overlap theorem transports the normalized positive measures. -/
 

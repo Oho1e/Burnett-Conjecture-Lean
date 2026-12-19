@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearPolarization
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearPolarization
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

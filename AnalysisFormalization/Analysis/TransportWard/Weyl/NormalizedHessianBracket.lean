@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualChartPhase
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualChartPhase
+
+@[expose] public section
 
 /-! The principal matrix of the normalized Euler density on the actual
 phase-space Ricci kernel. -/

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionPartition
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionPartition
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6600000

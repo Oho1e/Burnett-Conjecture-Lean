@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCoordinateRicci
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCoordinateRicci
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

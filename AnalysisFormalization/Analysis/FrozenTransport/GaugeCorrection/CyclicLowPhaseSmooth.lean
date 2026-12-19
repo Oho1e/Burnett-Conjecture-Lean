@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CompactParameterIntegral
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseExtension
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CompactParameterIntegral
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseExtension
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4300

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.HminusWeightedDual
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.HminusWeightedDual
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -60,9 +64,11 @@ theorem schwartzH1Energy_eq_fourierH1Energy (u : SchwartzMap Space ℂ) :
   rw [frequencyWeight, hn, ← Finset.sum_mul, ← Finset.mul_sum]
   ring
 
-private theorem frequencyWeight_smooth : ContDiff ℝ ∞ frequencyWeight := by
+theorem FrequencyWeightsAux.frequencyWeight_smooth : ContDiff ℝ ∞ frequencyWeight := by
   unfold frequencyWeight
   exact contDiff_const.add (contDiff_const.mul (contDiff_norm_sq ℝ))
+
+open FrequencyWeightsAux
 
 def negativeDensity (f : SchwartzMap Space ℂ) (ξ : Space) : ℝ :=
   ‖𝓕 (f : Space → ℂ) ξ‖ ^ 2 / frequencyWeight ξ
@@ -79,7 +85,7 @@ theorem negativeDensity_integrable (f : SchwartzMap Space ℂ) : Integrable (neg
   rw [Real.norm_of_nonneg (negativeDensity_nonneg f x)]
   exact div_le_self (sq_nonneg _) (frequencyWeight_one_le x)
 
-private def frequencyWitness (f : SchwartzMap Space ℂ) (χ : D) : SchwartzMap Space ℂ :=
+def FrequencyWeightsAux.frequencyWitness (f : SchwartzMap Space ℂ) (χ : D) : SchwartzMap Space ℂ :=
   (((test_compactSupport χ).comp_left Complex.ofReal_zero).mul_right :
     HasCompactSupport (fun ξ => ((χ : Space → ℝ) ξ : ℂ) *
       ((frequencyWeight ξ : ℂ)⁻¹ * (SchwartzMap.fourierTransformCLM ℂ f) ξ))).toSchwartzMap

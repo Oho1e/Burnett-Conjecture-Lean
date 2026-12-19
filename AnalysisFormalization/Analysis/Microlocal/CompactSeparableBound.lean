@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.LocalizedSeparablePairings
-import AnalysisFormalization.Analysis.Microlocal.SpatialSquarePartition
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.LocalizedSeparablePairings
+public import AnalysisFormalization.Analysis.Microlocal.SpatialSquarePartition
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 

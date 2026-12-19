@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingFirstOrderPrincipal
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRowRangeBridge
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingFirstOrderPrincipal
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRowRangeBridge
+
+@[expose] public section
 
 /-! The fixed receiving-chart first-order system constrains the original jet covariance range. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.LowSymbol
-import AnalysisFormalization.Analysis.CubicEnergy.HomogeneousBounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.LowSymbol
+public import AnalysisFormalization.Analysis.CubicEnergy.HomogeneousBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

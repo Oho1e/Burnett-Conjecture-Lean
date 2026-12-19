@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRowLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRowLocalization
+
+@[expose] public section
 
 /-! The exact local H-minus input for a finite first-order row of the original gradient. -/
 set_option autoImplicit false

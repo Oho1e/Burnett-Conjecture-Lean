@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedKernelBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowCommutatorKernelConditions
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.KernelConditions
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.OffSupportFirstOrder
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.PhysicalFrequencySplit
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedKernelBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowCommutatorKernelConditions
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.KernelConditions
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.OffSupportFirstOrder
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.PhysicalFrequencySplit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

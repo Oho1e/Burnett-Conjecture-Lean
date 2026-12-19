@@ -1,4 +1,8 @@
-import AnalysisFormalization.Algebra.ComplexFrame
+module
+
+public import AnalysisFormalization.Algebra.ComplexFrame
+
+@[expose] public section
 
 noncomputable section
 

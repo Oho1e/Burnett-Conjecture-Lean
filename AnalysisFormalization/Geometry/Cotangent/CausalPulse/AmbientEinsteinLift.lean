@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
-import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.ActualPulseMomentumLift
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompleteNullTimeFromCausality
-import AnalysisFormalization.Geometry.Cotangent.CosphereNullInclusion
-import AnalysisFormalization.Geometry.Cotangent.TensorPhaseTests
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+public import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.ActualPulseMomentumLift
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompleteNullTimeFromCausality
+public import AnalysisFormalization.Geometry.Cotangent.CosphereNullInclusion
+public import AnalysisFormalization.Geometry.Cotangent.TensorPhaseTests
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

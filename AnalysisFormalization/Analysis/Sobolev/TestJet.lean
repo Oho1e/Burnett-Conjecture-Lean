@@ -1,10 +1,14 @@
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.MeasureTheory.Function.LpSpace.Indicator
-import Mathlib.Topology.Algebra.Module.Basic
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+module
+
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+public import Mathlib.Topology.Algebra.Module.Basic
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+
+@[expose] public section
 
 /-! # The L² jet of smooth compactly supported real tests -/
 

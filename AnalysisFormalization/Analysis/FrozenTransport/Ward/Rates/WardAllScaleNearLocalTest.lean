@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
-import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
+public import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6400000

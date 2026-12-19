@@ -1,9 +1,14 @@
-import AnalysisFormalization.Analysis.IBP.CompactIBP
-import AnalysisFormalization.Geometry.ManifoldMetricSequence
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+public import AnalysisFormalization.Geometry.ManifoldMetricSequence
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeCurlAmplitudes
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicWeightedGradient
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedMetricPairings
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeCurlAmplitudes
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicWeightedGradient
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedMetricPairings
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

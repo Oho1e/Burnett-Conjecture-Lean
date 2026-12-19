@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Directions
-import AnalysisFormalization.Analysis.FrozenScreen.NullOrthogonality
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Topology.Order.Compact
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Directions
+public import AnalysisFormalization.Analysis.FrozenScreen.NullOrthogonality
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

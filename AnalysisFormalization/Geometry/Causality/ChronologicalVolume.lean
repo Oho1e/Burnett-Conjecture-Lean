@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalNull
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalNull
+
+@[expose] public section
 
 set_option autoImplicit false
 

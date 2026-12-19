@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ChartDifferential
-import Mathlib.Geometry.Manifold.VectorField.LieBracket
+module
+
+public import AnalysisFormalization.Geometry.ChartDifferential
+public import Mathlib.Geometry.Manifold.VectorField.LieBracket
+
+@[expose] public section
 
 /-!
 # The actual intrinsic Lie bracket in preferred tangent coordinates
@@ -44,8 +48,9 @@ theorem mlieBracket_model_eq_lieBracket (V W : CoordinateSpace → CoordinateSpa
     _root_.VectorField.mlieBracket Model V W x = _root_.VectorField.lieBracket (E := CoordinateSpace) ℝ V W x := by
   have eq := congrFun (_root_.VectorField.mlieBracketWithin_eq_lieBracketWithin
     (𝕜 := ℝ) (V := V) (W := W) (s := (univ : Set CoordinateSpace))) x
-  change _root_.VectorField.mlieBracketWithin Model V W univ x = _
-  simpa only [_root_.VectorField.lieBracketWithin_univ] using! eq
+  have hu := congrFun (_root_.VectorField.mlieBracketWithin_univ
+    (M := CoordinateSpace) (I := Model) (V := V) (W := W)) x
+  exact hu.symm.trans (by simpa only [_root_.VectorField.lieBracketWithin_univ] using! eq)
 
 set_option backward.isDefEq.respectTransparency false in
 theorem coordinateVector_mlieBracket (V W : Field (M := M))

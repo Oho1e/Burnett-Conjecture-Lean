@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxPartition
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxPartition
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6700000

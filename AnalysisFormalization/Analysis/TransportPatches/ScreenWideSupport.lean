@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenScreen.CompactFamily
-import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.CompactFamily
+public import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

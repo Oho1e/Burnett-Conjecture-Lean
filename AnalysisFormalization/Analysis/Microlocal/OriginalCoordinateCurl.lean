@@ -1,10 +1,14 @@
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import AnalysisFormalization.Analysis.CompactRellich
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
-import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import AnalysisFormalization.Analysis.CompactRellich
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
+public import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
+
+@[expose] public section
 
 noncomputable section
 

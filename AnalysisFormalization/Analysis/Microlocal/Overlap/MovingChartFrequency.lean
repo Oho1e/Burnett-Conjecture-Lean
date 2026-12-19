@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import AnalysisFormalization.Geometry.Cotangent.ChartTransition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import AnalysisFormalization.Geometry.Cotangent.ChartTransition
+
+@[expose] public section
 
 /-!
 # Smooth frequency change for the frozen chart derivative

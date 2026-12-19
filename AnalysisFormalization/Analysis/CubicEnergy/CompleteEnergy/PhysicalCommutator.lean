@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
-import AnalysisFormalization.Analysis.CubicEnergy.FourierIdentity
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
+public import AnalysisFormalization.Analysis.CubicEnergy.FourierIdentity
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

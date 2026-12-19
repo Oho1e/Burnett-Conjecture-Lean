@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxRadialSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxRadialSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

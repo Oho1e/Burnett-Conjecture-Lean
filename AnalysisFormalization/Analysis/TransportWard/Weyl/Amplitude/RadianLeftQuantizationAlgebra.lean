@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalOrderZeroLeft
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalOrderZeroLeft
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftFullSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

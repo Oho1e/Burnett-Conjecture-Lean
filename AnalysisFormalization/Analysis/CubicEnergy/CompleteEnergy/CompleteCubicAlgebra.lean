@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCubicAlgebra
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubicAlgebra
-import Mathlib.Data.Fintype.Perm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCubicAlgebra
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubicAlgebra
+public import Mathlib.Data.Fintype.Perm
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -40,12 +44,14 @@ def completeCubicEnergy {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ) (u : RealEnergyField J) : ℝ :=
   2 * (quasilinearPairing b (linearEnergyCoefficient c u) u + semilinearHermitianPairing q b u u u).im
 
-private def completeOrderedCubicMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
+def CompleteCubicAlgebraAux.completeOrderedCubicMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x) :
     (Fin 3 → RealEnergyField J) →ₘₗ[ℝ] ℝ :=
   (quasilinearSymmetricMultilinearMap c b hb hom + semilinearCubicMultilinearMap q b hb hom).compLinearMap
     (fun _ => (realEnergyFields J).subtype)
+
+open CompleteCubicAlgebraAux
 
 private theorem completeOrderedCubicMap_diag {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ)

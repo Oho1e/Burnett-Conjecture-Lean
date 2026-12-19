@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+
+@[expose] public section
 
 /-! The same full errors act on derivatives of the original projected field. -/
 set_option autoImplicit false

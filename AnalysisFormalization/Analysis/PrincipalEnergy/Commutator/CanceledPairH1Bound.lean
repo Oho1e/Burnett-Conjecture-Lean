@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairLinearity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualWeakPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairLinearity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualWeakPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

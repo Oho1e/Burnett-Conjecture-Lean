@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
+
+@[expose] public section
 
 set_option autoImplicit false
 

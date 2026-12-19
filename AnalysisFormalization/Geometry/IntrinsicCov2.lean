@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.GlobalLeviCivita
-import Mathlib.Topology.Algebra.Module.Multilinear.Basic
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-import Mathlib.LinearAlgebra.Multilinear.Basis
+module
+
+public import AnalysisFormalization.Geometry.GlobalLeviCivita
+public import Mathlib.Topology.Algebra.Module.Multilinear.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+public import Mathlib.LinearAlgebra.Multilinear.Basis
+
+@[expose] public section
 
 /-!
 # IntrinsicCov2

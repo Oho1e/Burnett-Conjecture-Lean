@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteFirstOrderAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyKernel
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteFirstOrderAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3100000

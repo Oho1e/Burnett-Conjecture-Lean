@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylLeadingProfile
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylLeadingProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetEinsteinAssembly
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetEinsteinAssembly
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+
+@[expose] public section
 
 /-! One original refinement carries every actual classical full-symbol test in every receiving chart. -/
 set_option autoImplicit false

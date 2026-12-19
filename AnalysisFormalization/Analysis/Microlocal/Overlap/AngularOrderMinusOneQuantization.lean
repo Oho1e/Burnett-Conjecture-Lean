@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactBaseZeroFourier
-import AnalysisFormalization.Analysis.Microlocal.CompactFrequencyCutoff
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
-import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactBaseZeroFourier
+public import AnalysisFormalization.Analysis.Microlocal.CompactFrequencyCutoff
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+public import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-! Actual compact order-minus-one quantization using the current production Fourier API. -/
 

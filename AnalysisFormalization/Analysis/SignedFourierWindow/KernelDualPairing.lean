@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
-import Mathlib.Analysis.Convolution
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+public import Mathlib.Analysis.Convolution
+
+@[expose] public section
 
 /-! # The bilinear pairing with the reflected convolution kernel -/
 

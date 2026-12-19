@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
-import AnalysisFormalization.Results.CausalTransportTheorems
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
+public import AnalysisFormalization.Results.CausalTransportTheorems
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

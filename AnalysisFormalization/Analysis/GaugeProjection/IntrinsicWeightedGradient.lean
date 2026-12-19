@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
-import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
-import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
+public import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryContraction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryContraction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
+
+@[expose] public section
 
 /-! The ordinary divergence of the actual Palatini weighted boundary vector. -/
 

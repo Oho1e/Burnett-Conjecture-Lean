@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardActualThinSpectrum
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideOrderedSymbols
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardActualThinSpectrum
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideOrderedSymbols
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6700

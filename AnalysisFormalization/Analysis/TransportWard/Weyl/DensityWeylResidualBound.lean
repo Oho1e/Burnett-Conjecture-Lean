@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenWeylOperatorRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.VariableWeylScalarRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylBaseSupport
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenWeylOperatorRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.VariableWeylScalarRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylBaseSupport
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

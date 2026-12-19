@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotFixedTest
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapRadian
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotFixedTest
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapRadian
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

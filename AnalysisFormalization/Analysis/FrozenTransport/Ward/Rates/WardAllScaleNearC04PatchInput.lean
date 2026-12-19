@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFieldUniform
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLocalTest
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFieldUniform
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLocalTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9600

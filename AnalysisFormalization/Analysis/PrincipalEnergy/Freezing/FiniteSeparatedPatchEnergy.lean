@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedModeEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalPoincare
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedModeEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalPoincare
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

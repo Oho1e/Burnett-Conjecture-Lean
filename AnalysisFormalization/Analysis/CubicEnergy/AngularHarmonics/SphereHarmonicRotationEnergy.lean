@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCoefficientDecay
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCoefficientDecay
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7200000

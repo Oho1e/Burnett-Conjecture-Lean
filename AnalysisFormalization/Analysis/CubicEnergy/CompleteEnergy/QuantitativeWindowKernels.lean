@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.MikhlinKernelJet
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.MikhlinKernelJet
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

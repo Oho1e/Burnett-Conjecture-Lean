@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OffNullPhaseCompression
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OffNullPhaseCompression
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 /-! Identify the coordinate phase inputs with the genuine manifold metric. -/
 

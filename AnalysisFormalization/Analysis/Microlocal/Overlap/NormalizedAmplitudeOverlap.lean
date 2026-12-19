@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudePlateauRestriction
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
-import AnalysisFormalization.Analysis.Microlocal.ChartAmplitudeMeasure
-import AnalysisFormalization.Geometry.VectorMeasureCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudePlateauRestriction
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+public import AnalysisFormalization.Analysis.Microlocal.ChartAmplitudeMeasure
+public import AnalysisFormalization.Geometry.VectorMeasureCover
+
+@[expose] public section
 
 /-! Compatibility of normalized complex amplitude entries on compact bases in the real overlap. -/
 

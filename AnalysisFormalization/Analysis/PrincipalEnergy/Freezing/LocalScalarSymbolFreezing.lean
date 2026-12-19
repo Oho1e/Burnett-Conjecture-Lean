@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalCubicTestAgreement
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredReality
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenOrderOneSchwartzAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalCubicTestAgreement
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredReality
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenOrderOneSchwartzAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

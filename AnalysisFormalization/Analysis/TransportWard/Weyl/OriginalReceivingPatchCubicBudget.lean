@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalPatchWeylFreezingSum
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalPatchWeylFreezingSum
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

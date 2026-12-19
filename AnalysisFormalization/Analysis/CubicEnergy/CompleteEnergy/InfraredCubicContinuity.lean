@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CubicSymmetrization
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedLowerOrderCompleteCubic
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformCompleteCubic
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CubicSymmetrization
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedLowerOrderCompleteCubic
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformCompleteCubic
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

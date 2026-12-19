@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.UniformEulerJetBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.UniformEulerJetBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
+
+@[expose] public section
 
 /-! The lower Euler remainder in fixed-window Lebesgue pairings. -/
 

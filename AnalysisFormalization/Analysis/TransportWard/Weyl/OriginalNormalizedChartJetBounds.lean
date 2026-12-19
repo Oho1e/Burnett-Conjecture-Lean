@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

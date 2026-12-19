@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalFiniteMatrixCoefficient
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalFiniteMatrixCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000
@@ -21,7 +25,7 @@ structure GlobalMatrixSymbolData {ι : Type*} (a : ι → ι → Space → Space
     ‖iteratedFDeriv ℝ n (fun y => a i j y ξ) x‖ ≤ C * (1 + ‖ξ‖)
   proper : ∀ i j, ProperKernelRelation (firstOrderKernelRelation (a i j))
 
-private theorem actualMatrixOutput_hasCompactSupport {ι : Type*} [Fintype ι]
+theorem CompactActualFourierAux.actualMatrixOutput_hasCompactSupport {ι : Type*} [Fintype ι]
     {a : ι → ι → Space → Space → ℂ} (ha : GlobalMatrixSymbolData a)
     (f : CompactSchwartzComponents ι) (i : ι) : HasCompactSupport (matrixFirstOrderAction a f.val i) := by
   choose K hK _ hOut using fun j => exists_firstOrderAction_support_of_properSupport
@@ -35,12 +39,14 @@ private theorem actualMatrixOutput_hasCompactSupport {ι : Type*} [Fintype ι]
   by_contra hne
   exact hOutS (mem_iUnion.mpr ⟨j, hOut j (subset_closure hne)⟩)
 
-private theorem actualMatrixOutput_smooth {ι : Type*} [Fintype ι]
+open CompactActualFourierAux
+
+theorem CompactActualFourierAux.actualMatrixOutput_smooth {ι : Type*} [Fintype ι]
     {a : ι → ι → Space → Space → ℂ} (ha : GlobalMatrixSymbolData a)
     (f : CompactSchwartzComponents ι) (i : ι) : ContDiff ℝ ∞ (matrixFirstOrderAction a f.val i) :=
   ContDiff.sum fun j _ => firstOrderAction_contDiff_of_pureBaseOrder (ha.smooth i j) (ha.pureBase i j) (f.val j)
 
-private def actualMatrixOutput {ι : Type*} [Fintype ι]
+def CompactActualFourierAux.actualMatrixOutput {ι : Type*} [Fintype ι]
     {a : ι → ι → Space → Space → ℂ} (ha : GlobalMatrixSymbolData a)
     (f : CompactSchwartzComponents ι) : CompactSchwartzComponents ι :=
   ⟨fun i => (actualMatrixOutput_hasCompactSupport ha f i).toSchwartzMap (actualMatrixOutput_smooth ha f i),

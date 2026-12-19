@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetWindowAdmission
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWindowedClassicalDefectWitness
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetWindowAdmission
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWindowedClassicalDefectWitness
+
+@[expose] public section
 
 /-! Read the actual geometric operator limits on the one original witness. -/
 set_option autoImplicit false

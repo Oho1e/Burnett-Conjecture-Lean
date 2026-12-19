@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticEulerCutoffPair
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticEulerCutoffPair
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

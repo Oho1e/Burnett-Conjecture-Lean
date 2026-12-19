@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.MeasureGluing
-import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
-import Mathlib.Topology.Compactness.Compact
+module
+
+public import AnalysisFormalization.Geometry.MeasureGluing
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+public import Mathlib.Topology.Compactness.Compact
+
+@[expose] public section
 
 set_option autoImplicit false
 

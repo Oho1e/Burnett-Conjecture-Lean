@@ -1,6 +1,11 @@
-import AnalysisFormalization.Analysis.Cubic.Distribution
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import AnalysisFormalization.Analysis.Cubic.Distribution
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+
+@[expose] public section
 
 set_option autoImplicit false
 

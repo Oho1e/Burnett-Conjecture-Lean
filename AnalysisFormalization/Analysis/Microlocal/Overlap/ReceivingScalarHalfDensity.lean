@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+
+@[expose] public section
 
 /-! Physical scalar chart lifts and their half-density representatives. -/
 set_option autoImplicit false

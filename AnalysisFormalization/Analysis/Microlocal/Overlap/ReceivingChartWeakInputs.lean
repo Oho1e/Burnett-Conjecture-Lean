@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+
+@[expose] public section
 
 /-! Bounded weak-null receiving gradients with the actual local metric data. -/
 

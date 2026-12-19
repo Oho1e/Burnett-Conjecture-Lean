@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionEnergyPairing
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousProjectionWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionEnergyPairing
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousProjectionWeakDerivative
+
+@[expose] public section
 
 /-! Actual whole-space matrix multipliers and their norm pairings. -/
 

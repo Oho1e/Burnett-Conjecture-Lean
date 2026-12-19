@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
-import Mathlib.MeasureTheory.Measure.Regular
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+public import Mathlib.MeasureTheory.Measure.Regular
+
+@[expose] public section
 
 /-!
 # Smooth tests of local base measures

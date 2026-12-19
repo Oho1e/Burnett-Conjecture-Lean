@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
-import AnalysisFormalization.Analysis.GaugeProjection.UniformIntrinsicProjectedSource
-import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
+public import AnalysisFormalization.Analysis.GaugeProjection.UniformIntrinsicProjectedSource
+public import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

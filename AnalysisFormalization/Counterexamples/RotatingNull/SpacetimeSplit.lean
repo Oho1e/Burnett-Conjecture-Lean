@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Cubic.Explicit
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.Cubic.Explicit
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-! # Splitting the time coordinate in spacetime integrals -/
 

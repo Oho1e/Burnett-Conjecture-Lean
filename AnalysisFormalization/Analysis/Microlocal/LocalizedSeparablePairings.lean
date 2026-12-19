@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+
+@[expose] public section
 
 set_option autoImplicit false
 

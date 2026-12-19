@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.WidePatchGradientL2
-import AnalysisFormalization.Analysis.TransportPatches.WideWindowSphereJets
-import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WidePatchGradientL2
+public import AnalysisFormalization.Analysis.TransportPatches.WideWindowSphereJets
+public import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
+
+@[expose] public section
 
 /-! The actual two wide errors on a C01 cubic patch use the C03 projected input. -/
 set_option autoImplicit false

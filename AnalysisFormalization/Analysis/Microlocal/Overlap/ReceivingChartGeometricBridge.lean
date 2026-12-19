@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeBorelChange
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeBorelChange
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+
+@[expose] public section
 
 /-! The moving frequency and the ordered inverse Jacobians of a fixed
 maximal-atlas chart transition agree with the intrinsic fields. -/

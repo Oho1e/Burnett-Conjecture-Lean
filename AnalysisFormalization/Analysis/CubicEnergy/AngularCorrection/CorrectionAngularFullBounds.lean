@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularCutoff
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000
@@ -14,7 +18,9 @@ open scoped ComplexConjugate ENNReal NNReal Topology
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
+abbrev CorrectionAngularFullBoundsAux.Test := SchwartzMap E ℂ
+
+open CorrectionAngularFullBoundsAux
 
 variable {η χ : ℝ → ℝ} {F : Joint × RotationSpace → ℂ} {M C₀ C₁ : ℝ}
 

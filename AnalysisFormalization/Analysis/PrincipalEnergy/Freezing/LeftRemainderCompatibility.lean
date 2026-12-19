@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationCoordinate
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationCoordinate
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

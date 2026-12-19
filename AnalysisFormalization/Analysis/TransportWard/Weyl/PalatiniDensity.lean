@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniRicci
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryDivergence
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniRicci
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryDivergence
+
+@[expose] public section
 
 /-! Signed Einstein–Hilbert density variation and its exact vacuum specialization. -/
 

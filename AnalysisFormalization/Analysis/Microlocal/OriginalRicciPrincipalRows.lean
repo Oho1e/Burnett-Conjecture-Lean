@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
-import AnalysisFormalization.Analysis.Microlocal.OriginalRicciRowSource
-import AnalysisFormalization.Analysis.Sobolev.SchwartzHminusDual
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
+public import AnalysisFormalization.Analysis.Microlocal.OriginalRicciRowSource
+public import AnalysisFormalization.Analysis.Sobolev.SchwartzHminusDual
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+
+@[expose] public section
 
 /-!
 # Strong localization of the original vacuum Ricci rows

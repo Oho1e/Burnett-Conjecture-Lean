@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseSmooth
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseSmooth
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

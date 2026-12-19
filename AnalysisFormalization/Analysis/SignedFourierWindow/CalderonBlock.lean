@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonDifferentiation
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonDifferentiation
+
+@[expose] public section
 
 /-! # Cancellation and integral bounds of a single bad block -/
 

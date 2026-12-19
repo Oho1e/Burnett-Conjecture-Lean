@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadialProfile
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadialProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3100000
@@ -36,8 +40,10 @@ theorem exists_narrowReference_annulus :
     change Q z=1
     simp only [Q,outerOne _ h₂,innerZero _ h₁,sub_zero,mul_one]
 
-private def narrowLowCoefficientDilation : E ≃L[ℝ] E :=
+def NarrowReferenceWindowsAux.narrowLowCoefficientDilation : E ≃L[ℝ] E :=
   (LinearEquiv.smulOfNeZero (K := ℝ) (M := E) (128:ℝ) (by norm_num)).toContinuousLinearEquiv
+
+open NarrowReferenceWindowsAux
 
 def narrowLowCoefficientProfile (χ : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
   SchwartzMap.compCLMOfContinuousLinearEquiv ℂ narrowLowCoefficientDilation χ

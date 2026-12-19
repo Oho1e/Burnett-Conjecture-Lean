@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RegularizedFirstOrderPairBound
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.MeasureTheory.Function.L2Space
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RegularizedFirstOrderPairBound
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.MeasureTheory.Function.L2Space
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Rosen.Admissible
-import AnalysisFormalization.Rosen.Einstein
-import AnalysisFormalization.Rosen.WeakLimit
+module
+
+public import AnalysisFormalization.Rosen.Admissible
+public import AnalysisFormalization.Rosen.Einstein
+public import AnalysisFormalization.Rosen.WeakLimit
+
+@[expose] public section
 
 /-! # An explicit phase measure for the two-polarization plane wave -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
-import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+public import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+
+@[expose] public section
 
 /-! A uniform bound for the actual half-density jet by the intrinsic covariant derivative norm. -/
 

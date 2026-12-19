@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolSpace
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotSymbolLinearity
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolSpace
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotSymbolLinearity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

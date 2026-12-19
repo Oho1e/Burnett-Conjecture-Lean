@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Jets
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeOutputCutoff
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeMixedSource
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Jets
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeOutputCutoff
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeMixedSource
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

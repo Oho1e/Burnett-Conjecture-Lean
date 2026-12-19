@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeWeightedPushforward
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeWeightedPushforward
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+
+@[expose] public section
 
 /-! The actual covariance and null measure change auxiliary section on the
 same original extraction, with the classical local pairings in both metrics. -/

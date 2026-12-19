@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
-import AnalysisFormalization.Analysis.TransportWard.Weyl.AffinePatchWeylWindow
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredCoefficientFreezing
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.AffinePatchWeylWindow
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredCoefficientFreezing
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000

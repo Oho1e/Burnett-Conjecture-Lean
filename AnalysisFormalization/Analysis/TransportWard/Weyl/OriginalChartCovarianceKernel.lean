@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudePositiveKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudePositiveKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.FiberMetric
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Calculus.FDeriv.Add
-import Mathlib.Analysis.Calculus.FDeriv.Congr
+module
+
+public import AnalysisFormalization.Geometry.FiberMetric
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Calculus.FDeriv.Add
+public import Mathlib.Analysis.Calculus.FDeriv.Congr
+
+@[expose] public section
 
 /-! # The coordinate connection difference through first jets -/
 

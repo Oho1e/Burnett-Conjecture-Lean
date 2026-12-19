@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalSymmetricJetForm
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantPartition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetCompactInputGlobalTail
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalSymmetricJetForm
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantPartition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetCompactInputGlobalTail
+
+@[expose] public section
 
 /-! The global form tested by one compact chart output and an arbitrary compact input. -/
 set_option autoImplicit false

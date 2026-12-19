@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftFourierSeriesAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewDifferentiation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftFourierSeriesAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewDifferentiation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

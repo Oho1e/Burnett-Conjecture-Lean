@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.KernelHolder
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.KernelHolder
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+
+@[expose] public section
 
 /-! # The inverse Fourier kernel of a compactly supported joint symbol -/
 

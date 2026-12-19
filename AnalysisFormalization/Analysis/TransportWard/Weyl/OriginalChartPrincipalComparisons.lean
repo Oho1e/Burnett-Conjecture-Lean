@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalSeriesData
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftW13
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CutoffCommutatorOrderZero
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalSeriesData
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftW13
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CutoffCommutatorOrderZero
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

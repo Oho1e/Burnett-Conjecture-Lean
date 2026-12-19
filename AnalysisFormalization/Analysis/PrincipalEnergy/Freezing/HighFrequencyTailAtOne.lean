@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineDiagonalBudget
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalPrincipalCutoff
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineDiagonalBudget
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalPrincipalCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 

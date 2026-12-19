@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualFourier
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualFourier
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
+
+@[expose] public section
 
 /-! # The spectrum of a bilinear multiplier at the sum frequency -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.CovariantTensorNorm
+module
+
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+
+@[expose] public section
 
 /-! Actual pullbacks of covariant tensors and invariance of the physical
 contraction norms. A maps new coordinate vectors to old coordinate vectors.

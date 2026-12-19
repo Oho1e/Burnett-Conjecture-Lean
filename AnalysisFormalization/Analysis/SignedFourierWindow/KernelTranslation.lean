@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.ShiftedTail
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.ShiftedTail
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 /-! # An L¹ bound for the translation of a Schwartz kernel -/
 

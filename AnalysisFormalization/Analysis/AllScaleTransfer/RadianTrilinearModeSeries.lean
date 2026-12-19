@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! # Trilinear Fourier pairings of summably bounded symbol expansions -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 

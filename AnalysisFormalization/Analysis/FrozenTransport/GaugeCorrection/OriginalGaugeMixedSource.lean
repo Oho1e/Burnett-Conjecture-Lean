@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeTransportIntegral
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalChartGaugeAdjoint
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeTransportIntegral
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalChartGaugeAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

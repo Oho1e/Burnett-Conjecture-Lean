@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
-import AnalysisFormalization.Analysis.TransportClosure.C04PreferredCotangentSymplectic
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
+public import AnalysisFormalization.Analysis.TransportClosure.C04PreferredCotangentSymplectic
+
+@[expose] public section
 
 /-! The scalar bracket in the C04 antipodal reduction is independent of the actual
 preferred chart. The phase-space calculation uses the genuine lift and its

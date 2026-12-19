@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingScalarHalfDensity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingScalarHalfDensity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
+
+@[expose] public section
 
 /-! Genuine symmetric jet sections and their compact chart lifts. -/
 

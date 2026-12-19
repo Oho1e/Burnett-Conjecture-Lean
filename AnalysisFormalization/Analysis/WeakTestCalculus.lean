@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.LocalWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 

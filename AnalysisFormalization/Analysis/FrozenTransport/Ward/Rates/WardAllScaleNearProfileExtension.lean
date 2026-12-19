@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9500000

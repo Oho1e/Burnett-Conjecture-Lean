@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedParameterJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedParameterJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

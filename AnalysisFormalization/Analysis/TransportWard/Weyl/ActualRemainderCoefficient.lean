@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactRemainderDivergence
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricCoefficientBounds
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
-import AnalysisFormalization.Analysis.LocalWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactRemainderDivergence
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricCoefficientBounds
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+
+@[expose] public section
 
 /-! The actual Gamma–Gamma remainder coefficient, extended by a fixed chart cutoff. -/
 

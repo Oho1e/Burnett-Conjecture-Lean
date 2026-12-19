@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

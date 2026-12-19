@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileBinding
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearComparableProfileBinding
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearA05Consumer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileBinding
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearComparableProfileBinding
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearA05Consumer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 10200

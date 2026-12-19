@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 

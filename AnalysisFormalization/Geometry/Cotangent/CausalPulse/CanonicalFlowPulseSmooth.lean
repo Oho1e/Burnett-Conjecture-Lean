@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalOrbitPulse
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompactParameterIntegral
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalOrbitPulse
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompactParameterIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

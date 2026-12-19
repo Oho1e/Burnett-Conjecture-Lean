@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000
@@ -19,9 +23,11 @@ open scoped ENNReal FourierTransform RealInnerProductSpace Topology ContDiff
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private def radialBallBump : ContDiffBump (0 : E) := ⟨1, 2, by norm_num, by norm_num⟩
+def UpperFrequencyCutoffCanonicalAux.radialBallBump : ContDiffBump (0 : E) := ⟨1, 2, by norm_num, by norm_num⟩
 
-private def radialLowCutoff (r : ℝ) (x : E) : ℝ := radialBallBump (r⁻¹ • x)
+open UpperFrequencyCutoffCanonicalAux
+
+def UpperFrequencyCutoffCanonicalAux.radialLowCutoff (r : ℝ) (x : E) : ℝ := radialBallBump (r⁻¹ • x)
 
 private theorem radialLowCutoff_eq_one {r : ℝ} (hr : 0 < r) {x : E} (hx : ‖x‖ ≤ r) :
     radialLowCutoff r x = 1 := by

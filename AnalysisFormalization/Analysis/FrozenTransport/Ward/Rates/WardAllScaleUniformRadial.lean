@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleLowQuantitative
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparableUniform
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableRadial
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleSignedPartition
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleLowQuantitative
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparableUniform
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableRadial
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleSignedPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

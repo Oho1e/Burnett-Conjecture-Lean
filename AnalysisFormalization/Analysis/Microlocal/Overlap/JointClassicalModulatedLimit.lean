@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedPairing
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedPairing
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-! Plane-wave tests recover the actual angular principal symbol from the whole-space pairing. -/
 set_option autoImplicit false

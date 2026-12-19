@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Constructions.HaarToSphere
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -18,12 +22,14 @@ abbrev RoundSphere3 := sphere (0 : RotationSpace) 1
 def roundSphere3Measure : Measure RoundSphere3 :=
   (volume : Measure RotationSpace).toSphere
 
-private def axis (i : Fin 4) : RotationSpace := EuclideanSpace.single i 1
+def RoundSphereRotationsAux.axis (i : Fin 4) : RotationSpace := EuclideanSpace.single i 1
 
-private def coordinate (i : Fin 4) : RotationSpace →ₗ[ℝ] ℝ :=
+open RoundSphereRotationsAux
+
+def RoundSphereRotationsAux.coordinate (i : Fin 4) : RotationSpace →ₗ[ℝ] ℝ :=
   (EuclideanSpace.proj i).toLinearMap
 
-private def planeRotationLinear (i j : Fin 4) (t : ℝ) : RotationSpace →ₗ[ℝ] RotationSpace :=
+def RoundSphereRotationsAux.planeRotationLinear (i j : Fin 4) (t : ℝ) : RotationSpace →ₗ[ℝ] RotationSpace :=
   LinearMap.id +
     (((Real.cos t - 1) • coordinate i - Real.sin t • coordinate j).smulRight (axis i)) +
     ((Real.sin t • coordinate i + (Real.cos t - 1) • coordinate j).smulRight (axis j))
@@ -50,7 +56,7 @@ private theorem planeRotationLinear_other {i j k : Fin 4} (hki : k ≠ i) (hkj :
   rw [planeRotationLinear_apply]
   simp [axis, hki, hkj]
 
-private theorem planeRotationLinear_norm {i j : Fin 4} (hij : i ≠ j) (t : ℝ) (x : RotationSpace) :
+theorem RoundSphereRotationsAux.planeRotationLinear_norm {i j : Fin 4} (hij : i ≠ j) (t : ℝ) (x : RotationSpace) :
     ‖planeRotationLinear i j t x‖ = ‖x‖ := by
   apply (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).mp
   simp only [EuclideanSpace.norm_sq_eq, Real.norm_eq_abs, sq_abs]
@@ -122,12 +128,12 @@ theorem hasDerivAt_planeRotation {i j : Fin 4} (hij : i ≠ j) (t : ℝ) (x : Ro
   rw [derivative]
   exact h
 
-private theorem maps_roundSphere3 (U : RotationSpace ≃ₗᵢ[ℝ] RotationSpace) (x : RoundSphere3) :
+theorem RoundSphereRotationsAux.maps_roundSphere3 (U : RotationSpace ≃ₗᵢ[ℝ] RotationSpace) (x : RoundSphere3) :
     U x ∈ sphere (0 : RotationSpace) 1 := by
   rw [mem_sphere_zero_iff_norm, U.norm_map]
   exact mem_sphere_zero_iff_norm.mp x.property
 
-private def sphereIsometry (U : RotationSpace ≃ₗᵢ[ℝ] RotationSpace) : RoundSphere3 ≃ᵐ RoundSphere3 where
+def RoundSphereRotationsAux.sphereIsometry (U : RotationSpace ≃ₗᵢ[ℝ] RotationSpace) : RoundSphere3 ≃ᵐ RoundSphere3 where
   toFun x := ⟨U x, maps_roundSphere3 U x⟩
   invFun x := ⟨U.symm x, maps_roundSphere3 U.symm x⟩
   left_inv x := Subtype.ext (U.symm_apply_apply x)

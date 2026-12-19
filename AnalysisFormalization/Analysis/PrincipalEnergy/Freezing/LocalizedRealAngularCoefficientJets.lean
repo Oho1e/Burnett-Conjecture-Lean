@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularRegularity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualRescaledCoefficientAngularDecay
-import Mathlib.Analysis.Complex.OperatorNorm
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularRegularity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualRescaledCoefficientAngularDecay
+public import Mathlib.Analysis.Complex.OperatorNorm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1750000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
+
+@[expose] public section
 
 /-! Vanishing of the same physical measure in an arbitrary receiving chart. -/
 

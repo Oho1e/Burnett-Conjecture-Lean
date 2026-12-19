@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SmoothCompactSymmetricJetTests
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SmoothCompactSymmetricJetTests
+
+@[expose] public section
 
 /-! The original covariant input is a genuine compact smooth symmetric jet. -/
 

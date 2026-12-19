@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ThinConeProjection
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ThinConeProjection
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
+
+@[expose] public section
 
 /-! # Uniform null caps for all widths in a thin cone -/
 

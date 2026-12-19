@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+
+@[expose] public section
 
 /-! # Normalized angular multipliers and their enlarged cutoffs -/
 

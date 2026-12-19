@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauPhaseSets
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhase
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.TraceDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauPhaseSets
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhase
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.TraceDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 180000

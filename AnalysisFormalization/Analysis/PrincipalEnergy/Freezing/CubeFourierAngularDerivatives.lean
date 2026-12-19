@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Normed.Operator.NormedSpace
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactMatrixPair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixNear
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactMatrixPair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixNear
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

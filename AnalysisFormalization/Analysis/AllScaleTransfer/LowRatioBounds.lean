@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegral
-import Mathlib.Analysis.Analytic.CPolynomial
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegral
+public import Mathlib.Analysis.Analytic.CPolynomial
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 /-! # Derivative bounds and localization of the low-ratio remainder -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
-import Mathlib.Analysis.Normed.Group.Tannery
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
+public import Mathlib.Analysis.Normed.Group.Tannery
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

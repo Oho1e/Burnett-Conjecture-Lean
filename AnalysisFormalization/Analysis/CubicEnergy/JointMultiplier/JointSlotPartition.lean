@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockMultiplier
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockMultiplier
+
+@[expose] public section
 
 /-! # An exact partition into three frequency slots on the joint annulus -/
 

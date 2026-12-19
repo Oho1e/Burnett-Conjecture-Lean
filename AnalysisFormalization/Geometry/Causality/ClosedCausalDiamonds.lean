@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
-import Mathlib.Topology.ClusterPt
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
+public import Mathlib.Topology.ClusterPt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

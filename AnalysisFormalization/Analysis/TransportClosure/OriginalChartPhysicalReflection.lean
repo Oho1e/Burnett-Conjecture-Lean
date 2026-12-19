@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalChartTraceReflection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartCosphereControlMeasure
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalChartTraceReflection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartCosphereControlMeasure
+
+@[expose] public section
 
 /-! The scalar physical contraction preserves reflection in the original chart. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Invertibility
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Invertibility
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000

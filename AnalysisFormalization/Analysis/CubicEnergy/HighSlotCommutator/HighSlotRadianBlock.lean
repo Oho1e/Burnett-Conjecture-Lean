@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLipschitzBlock
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLipschitzBlock
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

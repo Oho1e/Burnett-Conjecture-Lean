@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.UniformProjectiveNullCaps
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeGeometry
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.UniformProjectiveNullCaps
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeGeometry
+
+@[expose] public section
 
 /-! # Null caps measured by the squared projective wedge -/
 

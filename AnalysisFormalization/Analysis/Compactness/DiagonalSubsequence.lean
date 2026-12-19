@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Compactness.CountableTests
+module
+
+public import AnalysisFormalization.Analysis.Compactness.CountableTests
+
+@[expose] public section
 
 set_option autoImplicit false
 

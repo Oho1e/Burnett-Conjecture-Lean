@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
-import AnalysisFormalization.Analysis.LocalWeakRicciIdentification
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+public import AnalysisFormalization.Analysis.LocalWeakRicciIdentification
+
+@[expose] public section
 
 set_option autoImplicit false
 

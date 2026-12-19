@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularDerivatives
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledFourierJetDecay
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularDerivatives
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledFourierJetDecay
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

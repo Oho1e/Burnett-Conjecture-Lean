@@ -1,4 +1,8 @@
-import AnalysisFormalization.Counterexamples.Rosen.Example
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Example
+
+@[expose] public section
 
 /-! # The Einstein moment for intrinsic compact tensor tests -/
 

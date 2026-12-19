@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapFullSpectrum
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCoreSymbol
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapFullSpectrum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCoreSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

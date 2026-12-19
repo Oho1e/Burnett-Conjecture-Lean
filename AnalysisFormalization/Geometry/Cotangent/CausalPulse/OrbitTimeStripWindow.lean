@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CausalOrbitPulse
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CausalOrbitPulse
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

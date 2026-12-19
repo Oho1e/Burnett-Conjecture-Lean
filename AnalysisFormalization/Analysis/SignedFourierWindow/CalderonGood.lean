@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBlock
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBlock
+
+@[expose] public section
 
 /-! # The good part obtained by replacing each block by its average -/
 

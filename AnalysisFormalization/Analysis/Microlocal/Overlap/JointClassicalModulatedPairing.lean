@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalHighFrequencySymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalHighFrequencySymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+
+@[expose] public section
 
 /-! The exact full-space modulation identity for the original left-quantized pairing. -/
 set_option autoImplicit false

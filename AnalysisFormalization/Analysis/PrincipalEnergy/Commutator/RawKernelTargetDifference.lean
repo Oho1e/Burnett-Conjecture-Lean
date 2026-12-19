@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseKernelDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseKernelDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

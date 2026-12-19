@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.SymbolDecomposition
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.SymbolDecomposition
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -28,7 +32,9 @@ private theorem cm_control (m : Joint → ℝ) (h : CoifmanMeyerSymbol m) :
   apply zeroOrder_control m h.1
   exact ⟨C,hC,fun ⟨η,ξ⟩ hp => by simpa using hB η ξ hp⟩
 
-private abbrev hat (f : SchwartzMap E ℂ) : SchwartzMap E ℂ := SchwartzMap.fourierTransformCLM ℂ f
+abbrev FourierPairingAux.hat (f : SchwartzMap E ℂ) : SchwartzMap E ℂ := SchwartzMap.fourierTransformCLM ℂ f
+
+open FourierPairingAux
 
 /-- Absolutely integrable joint-frequency pairing for a symbol with one
 derivative on the first factor and three genuine Schwartz Fourier transforms. -/

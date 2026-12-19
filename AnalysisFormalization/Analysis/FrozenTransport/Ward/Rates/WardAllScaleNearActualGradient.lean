@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFarWardNumerator
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFarWardNumerator
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 15000000

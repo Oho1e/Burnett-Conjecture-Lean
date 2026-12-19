@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WeakBoundCoordinates
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WeakBoundCoordinates
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

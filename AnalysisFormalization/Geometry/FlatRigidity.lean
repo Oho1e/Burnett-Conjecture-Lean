@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.FlatRigidity.RadialFrame
-import AnalysisFormalization.Geometry.FlatRigidity.Intrinsic
-import AnalysisFormalization.Geometry.FlatRigidity.Volterra
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.RadialFrame
+public import AnalysisFormalization.Geometry.FlatRigidity.Intrinsic
+public import AnalysisFormalization.Geometry.FlatRigidity.Volterra
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -11,25 +15,25 @@ section
 open scoped Matrix.Norms.Operator
 open AnalysisFormalization.Geometry.FlatRigidity (FrameMatrix)
 
-private abbrev frameOperatorAddGroup : NormedAddCommGroup (FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.FrameInstances.frameOperatorAddGroup : NormedAddCommGroup (FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousLinearMap.toNormedAddCommGroup
 
-attribute [local instance] frameOperatorAddGroup
+attribute [local instance] AnalysisFormalization.FlatRigidity.FrameInstances.frameOperatorAddGroup
 
-private abbrev frameOperatorSpace : NormedSpace ℝ (FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.FrameInstances.frameOperatorSpace : NormedSpace ℝ (FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousLinearMap.toNormedSpace
 
-attribute [local instance] frameOperatorSpace
+attribute [local instance] AnalysisFormalization.FlatRigidity.FrameInstances.frameOperatorSpace
 
-private abbrev radialCoefficientAddGroup : NormedAddCommGroup C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.FrameInstances.radialCoefficientAddGroup : NormedAddCommGroup C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousMap.instNormedAddCommGroup
 
-attribute [local instance] radialCoefficientAddGroup
+attribute [local instance] AnalysisFormalization.FlatRigidity.FrameInstances.radialCoefficientAddGroup
 
-private abbrev radialCoefficientSpace : NormedSpace ℝ C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.FrameInstances.radialCoefficientSpace : NormedSpace ℝ C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousMap.normedSpace
 
-attribute [local instance] radialCoefficientSpace
+attribute [local instance] AnalysisFormalization.FlatRigidity.FrameInstances.radialCoefficientSpace
 
 private abbrev radialFramePathAddGroup : NormedAddCommGroup C(Set.Icc (0 : ℝ) 1, FrameMatrix) :=
   ContinuousMap.instNormedAddCommGroup

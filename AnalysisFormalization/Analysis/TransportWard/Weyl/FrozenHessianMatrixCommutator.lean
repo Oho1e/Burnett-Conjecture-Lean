@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalFiniteMatrixCoefficient
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalFiniteMatrixCoefficient
+
+@[expose] public section
 
 /-! The actual frozen differential principal field with the same scalar
 Weyl test on each Hessian row and column. -/

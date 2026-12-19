@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedOrderZeroFourierFamily
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactComplexOrderZeroLeft
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedPrincipalWeylKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedOrderZeroFourierFamily
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactComplexOrderZeroLeft
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedPrincipalWeylKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

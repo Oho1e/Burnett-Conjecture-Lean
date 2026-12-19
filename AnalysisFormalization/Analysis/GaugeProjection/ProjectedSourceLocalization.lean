@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceGaugeDerivative
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceGaugeDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

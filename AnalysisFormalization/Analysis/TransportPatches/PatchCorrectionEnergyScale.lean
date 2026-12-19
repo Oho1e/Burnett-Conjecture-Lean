@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.TransportPatchSummation
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.TransportPatchSummation
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2800

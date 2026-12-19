@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerJetRemainder
-import AnalysisFormalization.Geometry.ConnectionDifference
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerJetRemainder
+public import AnalysisFormalization.Geometry.ConnectionDifference
+
+@[expose] public section
 
 /-! Identifying the finite Euler jet polynomial with the ordinary coordinate
 divergence Euler expression of the actual density. -/

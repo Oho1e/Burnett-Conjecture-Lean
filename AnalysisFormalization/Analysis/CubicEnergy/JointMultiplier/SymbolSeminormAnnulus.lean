@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormDecay
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.AnnularBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormDecay
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.AnnularBound
+
+@[expose] public section
 
 /-! # Kernel moments from derivative bounds on the reference shell -/
 

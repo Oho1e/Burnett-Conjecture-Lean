@@ -1,10 +1,14 @@
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.ODE.ExistUnique
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.ODE.ExistUnique
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 

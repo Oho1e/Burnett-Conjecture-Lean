@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

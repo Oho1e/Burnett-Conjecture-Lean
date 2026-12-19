@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldMetricSequence
-import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetricSequence
+public import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -96,11 +100,13 @@ open AnalysisFormalization.RicciSymbol AnalysisFormalization.Geometry
 open ConnectionDifference ManifoldMetric ManifoldMetricTransition ManifoldTensorNorm
 open CovariantTensorNorm ManifoldMetricSequence
 
-private def basisBilinear (i j : Index) : CoordinateSpace →L[ℝ] CoordinateSpace →L[ℝ] ℝ :=
+def EuclideanReferenceAux.basisBilinear (i j : Index) : CoordinateSpace →L[ℝ] CoordinateSpace →L[ℝ] ℝ :=
   (PiLp.proj (𝕜 := ℝ) 2 (fun _ : Index => ℝ) i).smulRight
     (PiLp.proj (𝕜 := ℝ) 2 (fun _ : Index => ℝ) j)
 
-private def coordinateCLM (G : CoordinateSpace → Tensor2) (x : CoordinateSpace) :
+open EuclideanReferenceAux
+
+def EuclideanReferenceAux.coordinateCLM (G : CoordinateSpace → Tensor2) (x : CoordinateSpace) :
     CoordinateSpace →L[ℝ] CoordinateSpace →L[ℝ] ℝ :=
   ∑ i : Index, ∑ j : Index, G x i j • basisBilinear i j
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalFlowSmoothness
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalFlowSmoothness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

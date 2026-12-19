@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactScalarWeylTest
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactScalarWeylTest
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.PhysicalBandLimit
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.PhysicalBandLimit
+
+@[expose] public section
 
 /-! # Physical and Fourier pairings for a bounded measurable symbol -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
-import Mathlib.Analysis.Normed.Operator.Completeness
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
+public import Mathlib.Analysis.Normed.Operator.Completeness
+
+@[expose] public section
 
 /-! # Extending an L² multiplier from its intersection with Lᵖ -/
 
@@ -12,7 +16,9 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open Set MeasureTheory Metric AnalysisFormalization.Fourier
 open scoped ENNReal
 
-private abbrev ELp (p : ℝ≥0∞) := Lp ℂ p (volume : Measure E)
+abbrev MikhlinExtensionAux.ELp (p : ℝ≥0∞) := Lp ℂ p (volume : Measure E)
+
+open MikhlinExtensionAux
 
 private def common (p q : ℝ≥0∞) : Submodule ℂ (ELp p) where
   carrier := {x | MemLp (x : E → ℂ) q volume}

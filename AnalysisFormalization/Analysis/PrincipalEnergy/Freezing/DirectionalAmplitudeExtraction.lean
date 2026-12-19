@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+
+@[expose] public section
 
 set_option autoImplicit false
 

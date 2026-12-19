@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedWeakEnergy
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedCutoffRecovery
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
-import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionEnergyScale
-import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionLpBudget
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedWeakEnergy
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedCutoffRecovery
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
+public import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionEnergyScale
+public import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionLpBudget
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4500

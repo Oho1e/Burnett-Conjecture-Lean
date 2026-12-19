@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzTwoGauge
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThreeGauge
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowBranches
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinTransversality
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzTwoGauge
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThreeGauge
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowBranches
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinTransversality
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartLowAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedConjugationWeakLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensitySchwartz
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartLowAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedConjugationWeakLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensitySchwartz
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

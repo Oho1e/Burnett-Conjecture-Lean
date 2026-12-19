@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
+module
+
+public import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+
+@[expose] public section
 
 /-! # Uniform L² bounds for finite signed sums of annular multipliers -/
 
@@ -12,7 +16,9 @@ open AnalysisFormalization.Analysis.DyadicSquare
 open MeasureTheory Finset Set Filter AnalysisFormalization.Fourier
 open scoped BigOperators
 
-private def openShell : Set Space := {ξ | 1/2 < ‖ξ‖ ∧ ‖ξ‖ < 2}
+def SignedBandsAux.openShell : Set Space := {ξ | 1/2 < ‖ξ‖ ∧ ‖ξ‖ < 2}
+
+open SignedBandsAux
 
 private theorem measurable_openShell : MeasurableSet openShell := by
   change MeasurableSet ({ξ : Space | 1/2 < ‖ξ‖} ∩ {ξ : Space | ‖ξ‖ < 2})
@@ -25,7 +31,7 @@ private theorem mask_support (ξ : Space) (h : shellMask ξ ≠ 0) : 1/2 < ‖ξ
   by_contra hn
   exact h (sharpSymbol_apply_notMem measurable_openShell hn)
 
-private theorem signed_symbol_bound (m : BoundedSymbol Space)
+theorem SignedBandsAux.signed_symbol_bound (m : BoundedSymbol Space)
     (cut : ∀ ξ, m ξ ≠ 0 → ξ ∈ openShell) (t : ℝ) (ht : 0 < t)
     (c : ℕ → ℂ) (hc : ∀ k, ‖c k‖ ≤ 1) (ξ : Space) (I : Finset ℕ) :
     ‖∑ k ∈ I, c k * m (((2:ℝ)^k*t) • ξ)‖ ≤ 2 * m.bound := by

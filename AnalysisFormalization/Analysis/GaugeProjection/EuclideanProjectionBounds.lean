@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.OriginalGeneralProjection
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.OriginalGeneralProjection
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

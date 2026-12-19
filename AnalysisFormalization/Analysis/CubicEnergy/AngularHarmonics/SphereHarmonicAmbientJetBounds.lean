@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicPointEvaluation
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCoordinateEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicPointEvaluation
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCoordinateEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
-import AnalysisFormalization.Analysis.LocalHminusFourier
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
+public import AnalysisFormalization.Analysis.LocalHminusFourier
+
+@[expose] public section
 
 /-!
 # Strong convergence of the angular commutator

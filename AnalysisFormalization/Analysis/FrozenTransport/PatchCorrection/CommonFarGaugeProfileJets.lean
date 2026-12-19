@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.JointFarProfileJets
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.JointGaugeProfile
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.JointFarProfileJets
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.JointGaugeProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

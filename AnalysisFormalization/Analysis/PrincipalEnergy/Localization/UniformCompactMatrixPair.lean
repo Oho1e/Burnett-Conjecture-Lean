@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableMatrixAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformSymbolFamilyPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableMatrixAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformSymbolFamilyPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

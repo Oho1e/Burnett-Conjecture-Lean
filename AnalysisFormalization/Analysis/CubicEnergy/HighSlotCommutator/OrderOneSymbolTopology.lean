@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneJetRange
-import Mathlib.Analysis.LocallyConvex.Barrelled
-import Mathlib.Topology.Baire.CompleteMetrizable
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneJetRange
+public import Mathlib.Analysis.LocallyConvex.Barrelled
+public import Mathlib.Topology.Baire.CompleteMetrizable
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000
@@ -15,8 +19,10 @@ open Set
 open AnalysisFormalization.A02.FrequencySplit (Joint)
 open scoped ContDiff Uniformity NNReal
 
-private abbrev WeightedJetAt (n : ℕ) :=
+abbrev OrderOneSymbolTopologyAux.WeightedJetAt (n : ℕ) :=
   BoundedContinuousFunction Joint (Joint[×n]→L[ℝ] ℂ)
+
+open OrderOneSymbolTopologyAux
 
 local instance : Module ℝ WeightedOrderOneJetSpace := Pi.module ℕ WeightedJetAt ℝ
 
@@ -32,7 +38,7 @@ instance : Module ℝ OrderOneSymbolFrechet :=
 def orderOneSymbolFrechetEquiv : OrderOneSymbol ℂ ≃ₗ[ℝ] OrderOneSymbolFrechet :=
   LinearEquiv.refl ℝ (OrderOneSymbol ℂ)
 
-private def frechetJets : OrderOneSymbolFrechet →ₗ[ℝ] WeightedOrderOneJetSpace :=
+def OrderOneSymbolTopologyAux.frechetJets : OrderOneSymbolFrechet →ₗ[ℝ] WeightedOrderOneJetSpace :=
   orderOneWeightedJets.comp orderOneSymbolFrechetEquiv.symm.toLinearMap
 
 instance : UniformSpace OrderOneSymbolFrechet :=

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateQuotientProfileJets
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FixedInfraredSchwartzPairing
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianHighPairCM
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateQuotientProfileJets
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FixedInfraredSchwartzPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianHighPairCM
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7200000

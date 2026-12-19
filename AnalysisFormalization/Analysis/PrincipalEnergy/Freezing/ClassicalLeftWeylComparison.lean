@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftSymbolRemainder
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftInfraredGap
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftQuantizationAlgebra
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftSymbolRemainder
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftInfraredGap
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftQuantizationAlgebra
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

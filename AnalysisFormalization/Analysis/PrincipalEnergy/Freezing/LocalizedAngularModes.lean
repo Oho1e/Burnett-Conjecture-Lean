@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRealAngularCoefficientJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedSpatialProfileSums
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRealAngularCoefficientJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedSpatialProfileSums
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1450000

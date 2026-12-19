@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
-import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+public import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+
+@[expose] public section
 
 set_option autoImplicit false
 

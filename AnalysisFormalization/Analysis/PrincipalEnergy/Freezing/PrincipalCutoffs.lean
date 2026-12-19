@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalKernelAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalKernelAction
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

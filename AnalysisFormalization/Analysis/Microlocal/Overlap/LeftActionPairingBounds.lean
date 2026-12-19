@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

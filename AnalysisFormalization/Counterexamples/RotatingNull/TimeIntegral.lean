@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.IBP.CompactIBP
+module
+
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+
+@[expose] public section
 
 /-! # A compactly supported time integration identity -/
 

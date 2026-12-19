@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Causality.ChartCausalConeMargin
-import AnalysisFormalization.Geometry.Causality.ChartMetricLipschitz
-import AnalysisFormalization.Geometry.Causality.CausalPushUpEstimate
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartCausalConeMargin
+public import AnalysisFormalization.Geometry.Causality.ChartMetricLipschitz
+public import AnalysisFormalization.Geometry.Causality.CausalPushUpEstimate
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4350000

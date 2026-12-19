@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03TailInterface
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalC03ChartWeylLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartC03FreezeTail
-import AnalysisFormalization.Analysis.TransportClosure.OriginalRetestedFrozenTail
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03TailInterface
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalC03ChartWeylLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartC03FreezeTail
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalRetestedFrozenTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 11000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -128,7 +132,7 @@ theorem exists_smooth_square_partition_for_oscillation {J : Type} [Finite J]
   exact ⟨n, c, χ, hc, hdiff, hcompact, fun i _ hx => (hsupport i hx).1,
     fun i _ hx => (hsupport i hx).2, hsum⟩
 
-private theorem complexCutoff_bound (χ : Space → ℝ) (hχ : Continuous χ)
+theorem SpatialSquarePartitionAux.complexCutoff_bound (χ : Space → ℝ) (hχ : Continuous χ)
     (hc : HasCompactSupport χ) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ x, ‖(χ x : ℂ)‖ ≤ B := by
   have hk : IsCompact (tsupport χ) := hc
@@ -139,6 +143,8 @@ private theorem complexCutoff_bound (χ : Space → ℝ) (hχ : Continuous χ)
   · exact hb _ ⟨x, hx, rfl⟩
   · rw [image_eq_zero_of_notMem_tsupport hx, norm_zero]
     exact hB.le
+
+open SpatialSquarePartitionAux
 
 /-- A real smooth compact cutoff interpreted as an actual bounded physical multiplier symbol. -/
 def physicalCutoffSymbol (χ : Space → ℝ) (hχ : ContDiff ℝ ∞ χ) (hc : HasCompactSupport χ) :

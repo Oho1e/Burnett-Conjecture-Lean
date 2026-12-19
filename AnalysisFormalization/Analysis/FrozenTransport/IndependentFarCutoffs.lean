@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.NormalizedFarReciprocal
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.NormalizedFarReciprocal
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

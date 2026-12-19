@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneH1Action
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneH1Action
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000

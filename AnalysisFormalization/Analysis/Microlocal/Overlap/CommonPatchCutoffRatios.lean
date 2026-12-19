@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchInputs
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 

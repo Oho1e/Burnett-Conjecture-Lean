@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCoordinateDensity
-import AnalysisFormalization.Analysis.IBP.CompactIBP
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCoordinateDensity
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+
+@[expose] public section
 
 /-! The exact action difference under a compactly supported coordinate variation. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
-import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+public import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+
+@[expose] public section
 
 /-! Intrinsic scalar contractions of the complex amplitude covariance. -/
 

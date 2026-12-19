@@ -1,4 +1,8 @@
-import Mathlib.Analysis.Fourier.FourierTransform
+module
+
+public import Mathlib.Analysis.Fourier.FourierTransform
+
+@[expose] public section
 
 /-! # Translation in frequency by modulation -/
 

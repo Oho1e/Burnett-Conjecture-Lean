@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianAmplitudePhaseJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianAmplitudePhaseJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6100000

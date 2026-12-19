@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+
+@[expose] public section
 
 /-! # Reindexing the radial partition in the separated frequency region -/
 

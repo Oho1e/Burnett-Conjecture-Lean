@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffMatrixPlateau
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichPureBase
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichMixed
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffMatrixPlateau
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichPureBase
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichMixed
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularCutoff
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3700
@@ -15,8 +19,10 @@ open scoped BigOperators ENNReal Topology
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev OriginalMixedCutoffRecoveryAux.Test := SchwartzMap E ℂ
+open OriginalMixedCutoffRecoveryAux
+
+abbrev OriginalMixedCutoffRecoveryAux.LP2 := FirstOrderLp 2
 
 private theorem inner_eq_of_schwartz {x y : FirstOrderLp 2}
     (h : ∀ w : SchwartzMap E ℂ, inner ℂ (w.toLp 2 volume) x = inner ℂ (w.toLp 2 volume) y) :

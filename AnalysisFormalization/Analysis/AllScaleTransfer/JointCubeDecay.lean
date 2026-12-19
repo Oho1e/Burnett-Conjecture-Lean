@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeFourier
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeFourier
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 /-! # Decay of the Fourier coefficients of a compactly supported joint symbol -/
 

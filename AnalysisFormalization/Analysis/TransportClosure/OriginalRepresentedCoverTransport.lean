@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylSchwartzAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylSchwartzAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

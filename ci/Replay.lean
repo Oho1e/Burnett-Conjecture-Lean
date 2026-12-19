@@ -3,6 +3,30 @@ import Lean
 
 open Lean
 
+-- The last part contains private declarations and the proof terms of public
+-- theorems. Check the visible signatures against the records we will replay.
+private def completeData (name : Name) : IO ModuleData := do
+  let file ← findOLean name
+  let parts ← readModuleDataParts #[file, OLeanLevel.server.adjustFileName file,
+    OLeanLevel.private.adjustFileName file]
+  let some (md, _) := parts[2]? | throw (IO.userError s!"missing private data: {name}")
+  unless parts.size == 3 && md.isModule && md.constNames == md.constants.map (·.name) do
+    throw (IO.userError s!"unexpected module layout: {name}")
+  let mut full : Std.HashMap Name ConstantInfo := {}
+  for c in md.constants do
+    if full.contains c.name then throw (IO.userError s!"duplicate record: {c.name}")
+    full := full.insert c.name c
+  for i in [:2] do
+    let some (part, _) := parts[i]? | throw (IO.userError s!"missing part: {name}")
+    for c in part.constants do
+      let some record := full[c.name]? | throw (IO.userError s!"missing record: {c.name}")
+      unless record.type == c.type && record.levelParams == c.levelParams do
+        throw (IO.userError s!"signature mismatch: {c.name}")
+      if let some body := c.value? (allowOpaque := true) then
+        unless record.value? (allowOpaque := true) == some body do
+          throw (IO.userError s!"value mismatch: {c.name}")
+  return md
+
 private def progress (s : String) : IO Unit := do
   IO.println s
   (← IO.getStdout).flush
@@ -17,10 +41,7 @@ private def replayProject (listFile : String) : IO Unit := do
   let mut generated : Std.HashMap Name ConstantInfo := {}
   for moduleName in modules do
     let name := moduleName.toName
-    let file ← findOLean name
-    let (md,_) ← readModuleData file
-    if md.isModule || md.constNames != md.constants.map (·.name) then
-      throw (IO.userError s!"unexpected module layout: {name}")
+    let md ← completeData name
     for i in md.imports do
       if !(Name.isPrefixOf `AnalysisFormalization i.module) && !external.contains i then
         external := external.push i
@@ -54,7 +75,7 @@ private def replayProject (listFile : String) : IO Unit := do
     for dep in (ConstantInfo.thmInfo t).getUsedConstantsAsSet do
       if generated.contains dep then throw (IO.userError s!"logical dependence at {t.name}")
   progress s!"project modules {modules.size}, records {total}, logical names {input.size}, duplicate theorems {duplicates.size}"
-  unless total == 28481 && input.size == 28254 && generated.size == 9 && duplicates.size == 218 && modules.size == 2294 do
+  unless total == 28500 && input.size == 28278 && generated.size == 9 && duplicates.size == 213 && modules.size == 2294 do
     throw (IO.userError "unexpected project inventory")
   let env ← importModules external {} 0
   if env.header.moduleNames.any (Name.isPrefixOf `AnalysisFormalization) then
@@ -68,7 +89,7 @@ private def replayProject (listFile : String) : IO Unit := do
         throw (IO.userError s!"environment collision {n}")
       duplicates := duplicates.push t
       inherited := inherited + 1
-  unless inherited == 3 && duplicates.size == 221 do
+  unless inherited == 3 && duplicates.size == 216 do
     throw (IO.userError "unexpected inherited count")
   progress s!"inherited matching names {inherited}"
   let checked ← env.toKernelEnv.replay input

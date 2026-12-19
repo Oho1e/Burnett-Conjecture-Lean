@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointFiniteTrilinear
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointFiniteTrilinear
+
+@[expose] public section
 
 /-! # The full-scale joint trilinear form on Schwartz inputs -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

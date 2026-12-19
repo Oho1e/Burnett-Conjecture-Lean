@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.FixedSubsequenceSeparableLimits
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.FixedSubsequenceSeparableLimits
+
+@[expose] public section
 
 set_option autoImplicit false
 

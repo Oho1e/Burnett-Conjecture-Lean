@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralKernelTails
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.PointwiseCoefficientWavelet
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralKernelTails
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.PointwiseCoefficientWavelet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

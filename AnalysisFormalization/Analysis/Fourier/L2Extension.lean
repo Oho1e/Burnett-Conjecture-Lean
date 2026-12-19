@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
-import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.Analysis.Normed.Operator.Completeness
+module
+
+public import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
+public import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.Normed.Operator.Completeness
+
+@[expose] public section
 
 /-! # The Fourier isometry on complex L² -/
 

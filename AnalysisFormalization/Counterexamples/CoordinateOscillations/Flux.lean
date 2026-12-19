@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.Product
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.WeakLimit
+module
+
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.Product
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.WeakLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option synthInstance.maxHeartbeats 200000

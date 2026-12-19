@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRadialFactorSpectrum
-import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRadialFactorSpectrum
+public import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000

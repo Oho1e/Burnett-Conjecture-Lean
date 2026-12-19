@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylCompression
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylCompression
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

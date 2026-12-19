@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
-import AnalysisFormalization.Analysis.LocalWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3800

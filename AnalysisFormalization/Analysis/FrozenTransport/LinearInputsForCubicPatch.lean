@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualThinSchwartzField
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
-import AnalysisFormalization.Analysis.TransportPatches.CompactFrequencyJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualThinSchwartzField
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
+public import AnalysisFormalization.Analysis.TransportPatches.CompactFrequencyJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5100

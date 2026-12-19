@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderCompactTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderCompactTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
+
+@[expose] public section
 
 /-! Compose an actual local first-order row with the canonical symmetric projection. -/
 set_option autoImplicit false

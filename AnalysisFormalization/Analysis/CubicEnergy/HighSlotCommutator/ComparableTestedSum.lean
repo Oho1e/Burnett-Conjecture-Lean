@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotExponentPlacements
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparablePhysicalIntegration
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighAnnularCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotExponentPlacements
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparablePhysicalIntegration
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighAnnularCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ContravariantTensor
+module
+
+public import AnalysisFormalization.Geometry.ContravariantTensor
+
+@[expose] public section
 
 /-! The actual inverse metric, scalar curvature and Einstein tensor in preferred charts. -/
 
@@ -32,11 +36,13 @@ private theorem covariantForm_inChart (B : Field (M := M)) (c x : M)
   simp [tensorTangentBasis_apply, frameBilinear, covariantForm]
   rfl
 
-private theorem covariantForm_nondegenerate (B : Field (M := M)) (hn : IsNondegenerate B)
+theorem IntrinsicScalarEinsteinAux.covariantForm_nondegenerate (B : Field (M := M)) (hn : IsNondegenerate B)
     (x : M) : (covariantForm B x).Nondegenerate := by
   let : FiniteDimensional ℝ (TangentSpace Model x) :=
     (tensorTangentBasis x x (mem_chart_source CoordinateSpace x)).finiteDimensional_of_finite
   exact LinearMap.BilinForm.Nondegenerate.ofSeparatingLeft (hn x)
+
+open IntrinsicScalarEinsteinAux
 
 /-- The actual inverse metric, applied to two covectors in the same fiber. -/
 def inverseMetricTensor (B : Field (M := M)) (hn : IsNondegenerate B) : ContravariantTwoTensor M :=

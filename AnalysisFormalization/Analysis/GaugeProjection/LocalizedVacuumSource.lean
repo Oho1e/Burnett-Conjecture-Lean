@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceLocalization
-import Mathlib.Tactic.Linarith
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceLocalization
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

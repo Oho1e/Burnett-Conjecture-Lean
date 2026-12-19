@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularShellDecay
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularShellDecay
+
+@[expose] public section
 
 /-! Uniform overlap estimates for the actual shell kernel with a moving output symbol. -/
 set_option autoImplicit false

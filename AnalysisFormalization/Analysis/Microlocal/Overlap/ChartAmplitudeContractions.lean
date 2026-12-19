@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeContractions
-import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
-import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeContractions
+public import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+
+@[expose] public section
 
 /-! The intrinsic scalar contractions in the original preferred chart. -/
 

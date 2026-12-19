@@ -1,4 +1,8 @@
-import AnalysisFormalization.Algebra.RicciSymbol
+module
+
+public import AnalysisFormalization.Algebra.RicciSymbol
+
+@[expose] public section
 
 /-! # Real contractions for two covariant tensors -/
 

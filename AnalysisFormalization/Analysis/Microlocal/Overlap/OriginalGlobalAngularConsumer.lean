@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularCosphereConsumer
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalAmplitudeEntryMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularCosphereConsumer
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalAmplitudeEntryMeasure
+
+@[expose] public section
 
 /-! Use the original compact-chart angular action to read the single global amplitude. -/
 

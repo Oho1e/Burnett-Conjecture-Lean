@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAtlasBoxProfiles
-import AnalysisFormalization.Analysis.AllScaleTransfer.UnscaledPositiveBoxExtension
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAtlasBoxProfiles
+public import AnalysisFormalization.Analysis.AllScaleTransfer.UnscaledPositiveBoxExtension
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

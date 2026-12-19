@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartLiftChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartLiftChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
+
+@[expose] public section
 
 /-! Actual three-slot chart changes are smooth weights on compact windows. -/
 set_option autoImplicit false

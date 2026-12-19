@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
-import Mathlib.Analysis.Calculus.Deriv.Prod
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+
+@[expose] public section
 
 /-! # Integral formula for a divided difference on the positive ratio strip -/
 

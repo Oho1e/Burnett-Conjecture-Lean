@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineConnectionCross
-import AnalysisFormalization.Geometry.TensorCoordinateChange
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineConnectionCross
+public import AnalysisFormalization.Geometry.TensorCoordinateChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6900

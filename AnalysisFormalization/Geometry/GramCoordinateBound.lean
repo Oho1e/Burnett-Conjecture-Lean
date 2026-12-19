@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+@[expose] public section
 
 /-! # Coordinate bounds for a norm induced by a Gram matrix -/
 

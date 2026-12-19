@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
-import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
+public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+
+@[expose] public section
 
 /-! # Differentiating averages and estimating their spatial jets -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRawJet
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRawJet
+
+@[expose] public section
 
 /-! The original volume half-density gradients in every compatible smooth chart. -/
 

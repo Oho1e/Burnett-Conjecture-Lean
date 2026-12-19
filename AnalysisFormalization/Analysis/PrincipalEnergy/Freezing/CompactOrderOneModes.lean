@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderZeroLeft
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderZeroLeft
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3100000

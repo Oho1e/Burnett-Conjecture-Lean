@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasFormBounds
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearL3Extension
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasFormBounds
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearL3Extension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8500

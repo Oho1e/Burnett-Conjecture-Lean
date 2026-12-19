@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.ChartTensorRicciTests
-import AnalysisFormalization.Analysis.ScalarCurvatureFromMoments
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
-import AnalysisFormalization.Geometry.Cotangent.CompactTestIntegrals
+module
+
+public import AnalysisFormalization.Analysis.ChartTensorRicciTests
+public import AnalysisFormalization.Analysis.ScalarCurvatureFromMoments
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+public import AnalysisFormalization.Geometry.Cotangent.CompactTestIntegrals
+
+@[expose] public section
 
 /-! The actual Ricci moments for arbitrary compactly supported tensor tests. -/
 

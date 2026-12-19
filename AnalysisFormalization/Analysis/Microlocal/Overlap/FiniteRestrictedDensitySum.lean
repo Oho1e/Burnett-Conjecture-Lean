@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-! Assemble finitely many supported weights against one density. -/
 set_option autoImplicit false

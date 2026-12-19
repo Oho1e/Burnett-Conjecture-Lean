@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerWeylImaginaryPairing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactFourierNorms
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.FrequencyWeights
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerWeylImaginaryPairing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactFourierNorms
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.FrequencyWeights
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

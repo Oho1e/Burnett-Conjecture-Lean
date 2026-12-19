@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000
@@ -56,7 +60,9 @@ private theorem weighted_cubic_integral_ibp (a : Index) (c u v w : SchwartzMap E
   rw [hIntegralSum] at h
   simpa only [F, energyProduct_apply, weightedCubicIntegral] using h
 
-private abbrev fieldL3 (u : SchwartzMap E ℂ) : ℝ≥0∞ := eLpNorm (u : E → ℂ) (ENNReal.ofReal 3) volume
+abbrev GeneralLowerCubicActionAux.fieldL3 (u : SchwartzMap E ℂ) : ℝ≥0∞ := eLpNorm (u : E → ℂ) (ENNReal.ofReal 3) volume
+open GeneralLowerCubicActionAux
+
 namespace LowerCubicEstimates
 
 abbrev coeffLInf (c : SchwartzMap E ℂ) : ℝ≥0∞ := eLpNorm (c : E → ℂ) ⊤ volume

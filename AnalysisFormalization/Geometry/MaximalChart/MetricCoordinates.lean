@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ChartDifferential
-import AnalysisFormalization.Geometry.MetricJetNaturality
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Geometry.ChartDifferential
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

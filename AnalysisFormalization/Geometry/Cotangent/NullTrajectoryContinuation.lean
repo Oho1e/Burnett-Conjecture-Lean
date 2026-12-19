@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

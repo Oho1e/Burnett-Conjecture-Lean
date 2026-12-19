@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauH1Pair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffH1Energy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneRawFarPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauH1Pair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffH1Energy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneRawFarPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

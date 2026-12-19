@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartScalarDensityEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffFiniteCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualMatrixPrincipalEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartScalarDensityEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffFiniteCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualMatrixPrincipalEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudePlateauRestriction
-import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
-import AnalysisFormalization.Analysis.TransportClosure.HamiltonCompactBaseIntegrability
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudePlateauRestriction
+public import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
+public import AnalysisFormalization.Analysis.TransportClosure.HamiltonCompactBaseIntegrability
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

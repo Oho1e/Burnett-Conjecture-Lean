@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySymbolProfile
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySymbolProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

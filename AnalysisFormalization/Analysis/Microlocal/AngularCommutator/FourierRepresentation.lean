@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
-import AnalysisFormalization.Analysis.Fourier.Projection
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+public import AnalysisFormalization.Analysis.Fourier.Projection
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+
+@[expose] public section
 
 /-! # The integral representation of the L² angular commutator -/
 

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.ManifoldLorentzVolume
-import AnalysisFormalization.Geometry.MeasureGluing
-import Mathlib.MeasureTheory.Integral.IntegrableOn
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import AnalysisFormalization.Geometry.ManifoldLorentzVolume
+public import AnalysisFormalization.Geometry.MeasureGluing
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Topology.Compactness.Lindelof
+
+@[expose] public section
 
 /-!
 # A global absolute-determinant measure on a four-manifold

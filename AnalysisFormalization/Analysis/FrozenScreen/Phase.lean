@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Projection
-import AnalysisFormalization.Algebra.ComplexPolarization
-import AnalysisFormalization.Analysis.TransportWard.MetricVariation
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Projection
+public import AnalysisFormalization.Algebra.ComplexPolarization
+public import AnalysisFormalization.Analysis.TransportWard.MetricVariation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

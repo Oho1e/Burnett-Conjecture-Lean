@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FiberDisintegration.CountableCover
-import Mathlib.Probability.Kernel.CompProdEqIff
+module
+
+public import AnalysisFormalization.Analysis.FiberDisintegration.CountableCover
+public import Mathlib.Probability.Kernel.CompProdEqIff
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

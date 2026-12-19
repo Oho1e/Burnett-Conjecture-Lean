@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffEntryMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartPhaseEmbedding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralTransfer
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffEntryMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartPhaseEmbedding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

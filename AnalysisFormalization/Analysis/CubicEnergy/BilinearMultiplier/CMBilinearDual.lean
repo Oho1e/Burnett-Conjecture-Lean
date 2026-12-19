@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
+
+@[expose] public section
 
 /-! # Duality with Schwartz tests at finite conjugate exponents -/
 

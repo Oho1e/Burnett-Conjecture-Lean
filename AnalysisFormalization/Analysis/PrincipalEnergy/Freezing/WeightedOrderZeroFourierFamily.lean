@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylOrderOneLimit
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylOrderOneLimit
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000
@@ -10,10 +14,12 @@ namespace AnalysisFormalization.A03
 open Filter MeasureTheory Metric Set AnalysisFormalization.A02.FrequencySplit AnalysisFormalization.RicciSymbol
 open scoped FourierTransform ENNReal ContDiff
 
-private def orderZeroBaseMoments (f : SchwartzMap E ℂ) : ℝ :=
+def WeightedOrderZeroFourierFamilyAux.orderZeroBaseMoments (f : SchwartzMap E ℂ) : ℝ :=
   patchFourierMoment 0 f + patchFourierMoment 1 f
 
-private def orderZeroBaseFirstJetMoments (f : SchwartzMap E ℂ) : ℝ :=
+open WeightedOrderZeroFourierFamilyAux
+
+def WeightedOrderZeroFourierFamilyAux.orderZeroBaseFirstJetMoments (f : SchwartzMap E ℂ) : ℝ :=
   tau * (patchFourierMoment 1 f + patchFourierMoment 2 f)
 
 private theorem base_moments_nonneg (f : SchwartzMap E ℂ) : 0 ≤ orderZeroBaseMoments f :=

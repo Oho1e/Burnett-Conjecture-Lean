@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignLowerMoment
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignLowerMoment
+
+@[expose] public section
 
 /-! # Integrating a finite average of signed sums -/
 

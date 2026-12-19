@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GeometricHminusRemainders
-import AnalysisFormalization.Analysis.Cubic.Distribution
+module
+
+public import AnalysisFormalization.Analysis.GeometricHminusRemainders
+public import AnalysisFormalization.Analysis.Cubic.Distribution
+
+@[expose] public section
 
 set_option autoImplicit false
 

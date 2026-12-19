@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
+
+@[expose] public section
 
 /-! Passing ordered coordinate row equations to the raised jet operator. -/
 

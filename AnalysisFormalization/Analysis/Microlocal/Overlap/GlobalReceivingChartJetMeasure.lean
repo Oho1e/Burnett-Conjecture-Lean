@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartJetMeasureBridge
-import AnalysisFormalization.Analysis.Microlocal.ComplexMeasureBorelIntegral
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartJetMeasureBridge
+public import AnalysisFormalization.Analysis.Microlocal.ComplexMeasureBorelIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

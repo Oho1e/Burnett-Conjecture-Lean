@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartSourceBound
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
-import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
-import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartSourceBound
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+public import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
+public import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
+
+@[expose] public section
 
 set_option autoImplicit false
 

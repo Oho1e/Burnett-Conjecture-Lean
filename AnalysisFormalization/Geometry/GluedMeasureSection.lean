@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.MeasureGluing
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import AnalysisFormalization.Geometry.MeasureGluing
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -10,11 +14,13 @@ open Set MeasureTheory
 
 variable {X : Type*} {F : X → Type*}
 
-private theorem exists_disjointed_window (U : ℕ → Set X) (cover : ⋃ i, U i = univ) (x : X) :
+theorem GluedMeasureSectionAux.exists_disjointed_window (U : ℕ → Set X) (cover : ⋃ i, U i = univ) (x : X) :
     ∃ i, x ∈ disjointed U i := by
   apply mem_iUnion.mp
   rw [iUnion_disjointed, cover]
   exact mem_univ x
+
+open GluedMeasureSectionAux
 
 /-- On each disjoint piece of the cover, use its original dependent section. -/
 def gluedSection (U : ℕ → Set X) (cover : ⋃ i, U i = univ)

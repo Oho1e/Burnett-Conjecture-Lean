@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularModeBounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularModeBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 11000000
@@ -22,8 +26,10 @@ private theorem inner_eq_of_schwartz {x y : FirstOrderLp 2}
   exact (CMBilinearDual.schwartz_toLp_denseRange 2 (by norm_num)).induction_on v
     (isClosed_eq (continuous_id.inner continuous_const) (continuous_id.inner continuous_const)) h
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev OriginalAngularCutoffAux.Test := SchwartzMap E ℂ
+open OriginalAngularCutoffAux
+
+abbrev OriginalAngularCutoffAux.LP2 := FirstOrderLp 2
 
 private theorem inner_hermitianPartOutput (T S : Test → FirstOrderLp 2) (u w : Test) :
     inner ℂ (w.toLp 2 volume) (hermitianPartOutput T S u) =

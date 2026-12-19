@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldMetricTransition
-import AnalysisFormalization.Geometry.LorentzVolume
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetricTransition
+public import AnalysisFormalization.Geometry.LorentzVolume
+
+@[expose] public section
 
 /-! The absolute-determinant coordinate densities of one actual fiberwise
 bilinear field agree under a genuine chart transition. This is overlap

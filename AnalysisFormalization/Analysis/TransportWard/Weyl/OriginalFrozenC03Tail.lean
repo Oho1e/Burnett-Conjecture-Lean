@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03TailRates
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03TailRates
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 12000

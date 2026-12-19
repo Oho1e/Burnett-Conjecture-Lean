@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearUnscaled
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearScalar
-import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearUnscaled
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearScalar
+public import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+
+@[expose] public section
 
 /-! The original covariant input lies in the symmetric jet fiber in every receiving chart. -/
 set_option autoImplicit false

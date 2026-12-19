@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearVertexSmooth
-import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearVertexSmooth
+public import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7900

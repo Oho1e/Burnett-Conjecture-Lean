@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialModeProfileJets
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialModeProfileJets
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

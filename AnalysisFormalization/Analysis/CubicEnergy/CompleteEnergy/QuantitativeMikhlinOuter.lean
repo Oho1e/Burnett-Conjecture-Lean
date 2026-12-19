@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlin
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualOuter
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlin
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualOuter
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

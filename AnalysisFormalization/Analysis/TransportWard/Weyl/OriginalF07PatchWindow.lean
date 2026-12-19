@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalF07NestedWeylWindows
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalF07NestedWeylWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

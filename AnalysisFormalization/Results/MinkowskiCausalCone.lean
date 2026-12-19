@@ -1,4 +1,8 @@
-import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
+module
+
+public import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
+
+@[expose] public section
 
 set_option autoImplicit false
 

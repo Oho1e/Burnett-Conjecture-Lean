@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 800000
@@ -18,11 +22,13 @@ variable {ι : Type*} [Fintype ι] {p : ℝ≥0∞} [Fact (1 ≤ p)]
 def fieldCoordinateLp (i : ι) : FieldLp ι p →L[ℂ] ComplexLp p :=
   (EuclideanSpace.proj (𝕜 := ℂ) i).compLpL p volume
 
-private def fieldInjection (i : ι) : ℂ →L[ℂ] EuclideanSpace ℂ ι := by
+def FieldLpLiftAux.fieldInjection (i : ι) : ℂ →L[ℂ] EuclideanSpace ℂ ι := by
   classical
   exact (ContinuousLinearMap.id ℂ ℂ).smulRight (EuclideanSpace.single i 1)
 
-private def fieldInjectionLp (i : ι) : ComplexLp p →L[ℂ] FieldLp ι p :=
+open FieldLpLiftAux
+
+def FieldLpLiftAux.fieldInjectionLp (i : ι) : ComplexLp p →L[ℂ] FieldLp ι p :=
   (fieldInjection i).compLpL p volume
 
 omit [Fact (1 ≤ p)] in

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledForm
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledForm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

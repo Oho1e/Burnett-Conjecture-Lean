@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.VanishingInput
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.VanishingInput
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

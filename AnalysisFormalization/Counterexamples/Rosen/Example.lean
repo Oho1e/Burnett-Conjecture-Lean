@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.Rosen.Einstein
-import AnalysisFormalization.Counterexamples.Rosen.TestClass
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Einstein
+public import AnalysisFormalization.Counterexamples.Rosen.TestClass
+
+@[expose] public section
 
 /-! # The metric sequence and its kinetic limit -/
 

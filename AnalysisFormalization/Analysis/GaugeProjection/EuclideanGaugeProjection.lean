@@ -1,7 +1,11 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.LinearAlgebra.Matrix.DotProduct
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000
@@ -99,7 +103,9 @@ theorem euclideanGaugeProjection_sub_eq (ξ : Covector) {H : Components} (hH : H
     Pi.sub_apply, Pi.smul_apply, dotProduct_comm (H *ᵥ ξ) ξ, div_eq_mul_inv, mul_inv_rev, ← inv_pow]
   ring
 
-private def componentInner (H K : Components) : ℝ := ∑ a, ∑ b, H a b * K a b
+def EuclideanGaugeProjectionAux.componentInner (H K : Components) : ℝ := ∑ a, ∑ b, H a b * K a b
+
+open EuclideanGaugeProjectionAux
 
 private theorem componentInner_vecMulVec (H : Components) (x y : Covector) :
     componentInner H (vecMulVec x y) = x ⬝ᵥ (H *ᵥ y) := by

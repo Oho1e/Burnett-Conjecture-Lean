@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
+module
+
+public import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
+
+@[expose] public section
 
 /-! # Second and fourth moments of finite sums with signs -/
 

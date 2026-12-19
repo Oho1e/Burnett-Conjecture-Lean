@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderPairing
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,7 +14,9 @@ open AnalysisFormalization.Analysis.SignedFourierWindow
 open MeasureTheory Finset Metric AnalysisFormalization.RicciSymbol
 open scoped BigOperators ContDiff ComplexConjugate ENNReal
 
-private abbrev CubicExponent : ℝ≥0∞ := ENNReal.ofReal 3
+abbrev LowerOrderCubicEstimateAux.CubicExponent : ℝ≥0∞ := ENNReal.ofReal 3
+open LowerOrderCubicEstimateAux
+
 private abbrev TwoFactorExponent : ℝ≥0∞ := ENNReal.ofReal (3/2)
 
 /-- A component W¹³ norm, using the same derivative norm as the homogeneous estimate. -/
@@ -148,7 +154,7 @@ private theorem component_le_field {J : Type} [Fintype J] (u : J → SchwartzMap
   unfold fieldInhomogeneousNorm
   exact Finset.single_le_sum (f := fun i => inhomogeneousComponentNorm (u i)) (fun _ _ => zero_le) (mem_univ j)
 
-private def linearCoefficientMass {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) : ℝ≥0∞ :=
+def LowerOrderCubicEstimateAux.linearCoefficientMass {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) : ℝ≥0∞ :=
   ∑ k, ∑ j, ‖c k j‖ₑ
 
 private theorem linearCoefficientMass_finite {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) :

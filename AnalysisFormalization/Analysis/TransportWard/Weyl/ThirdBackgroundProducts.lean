@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdVariationA03Bridge
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DirectionCoefficientJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdVariationA03Bridge
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DirectionCoefficientJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

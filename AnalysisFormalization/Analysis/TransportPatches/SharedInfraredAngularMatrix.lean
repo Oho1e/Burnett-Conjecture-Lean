@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ClassicalMatrixMultiplier
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ClassicalMatrixMultiplier
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+
+@[expose] public section
 
 /-! Compose a real angular matrix with the original fixed regularized gauge projection. -/
 
@@ -55,7 +59,7 @@ theorem RealOrderedAngularMatrix.coefficient_apply (S : RealOrderedAngularMatrix
   Classical.choose_spec (mikhlin_bounded_symbol (fun ξ => S.matrix ξ k i) (S.smooth k i)
     (fun t ht ξ => congrFun (congrFun (S.degree t ht ξ) k) i)) ξ
 
-private def finiteSumSymbol {ι : Type*} [Fintype ι] (a : ι → BoundedSymbol E) : BoundedSymbol E where
+def SharedInfraredAngularMatrixAux.finiteSumSymbol {ι : Type*} [Fintype ι] (a : ι → BoundedSymbol E) : BoundedSymbol E where
   toFun ξ := ∑ i, a i ξ
   measurable := by
     rw [show (fun ξ => ∑ i, a i ξ) = ∑ i, (a i : E → ℂ) from funext (fun ξ => (Finset.sum_apply _ _ _).symm)]
@@ -63,6 +67,8 @@ private def finiteSumSymbol {ι : Type*} [Fintype ι] (a : ι → BoundedSymbol 
   bound := ∑ i, (a i).bound
   bound_nonneg := Finset.sum_nonneg (fun i _ => (a i).bound_nonneg)
   norm_le ξ := (norm_sum_le _ _).trans (Finset.sum_le_sum (fun i _ => (a i).norm_le ξ))
+
+open SharedInfraredAngularMatrixAux
 
 private theorem l2FinsetSum_ae {ι : Type*} (J : Finset ι) (F : ι → ComplexL2 E) :
     ((∑ j ∈ J, F j : ComplexL2 E) : E → ℂ) =ᵐ[volume] fun ξ => ∑ j ∈ J, F j ξ := by
@@ -100,23 +106,23 @@ def RealOrderedAngularMatrix.output (S : RealOrderedAngularMatrix)
     (u : OrderedPair → ComplexL2 E) (k : OrderedPair) : ComplexL2 E :=
   ∑ i : OrderedPair, fourierMultiplier (S.coefficient k i) (u i)
 
-private def RealOrderedAngularMatrix.composedFull (S : RealOrderedAngularMatrix)
+def SharedInfraredAngularMatrixAux.composedFull (S : RealOrderedAngularMatrix)
     (k i : OrderedPair) : BoundedSymbol E :=
   finiteSumSymbol (fun j : OrderedPair =>
     productSymbol (S.coefficient k j) (regularizedProjectionComponentSymbol j.1 j.2 i.1 i.2))
 
 private theorem RealOrderedAngularMatrix.composedFull_apply (S : RealOrderedAngularMatrix)
     (k i : OrderedPair) (ξ : E) :
-    S.composedFull k i ξ = ∑ j : OrderedPair, S.complex ξ k j *
+    composedFull S k i ξ = ∑ j : OrderedPair, S.complex ξ k j *
       (regularizedGaugeProjectionSymbol j.1 j.2 i.1 i.2 (tau • ξ) : ℂ) := by
   change (∑ j : OrderedPair, productSymbol (S.coefficient k j)
     (regularizedProjectionComponentSymbol j.1 j.2 i.1 i.2) ξ) = _
   simp only [productSymbol_apply, S.coefficient_apply]
   rfl
 
-private theorem RealOrderedAngularMatrix.composedFull_smooth (S : RealOrderedAngularMatrix)
-    (k i : OrderedPair) : ContDiff ℝ ∞ (S.composedFull k i : E → ℂ) := by
-  let f : E → ℂ := S.composedFull k i
+theorem SharedInfraredAngularMatrixAux.composedFull_smooth (S : RealOrderedAngularMatrix)
+    (k i : OrderedPair) : ContDiff ℝ ∞ (composedFull S k i : E → ℂ) := by
+  let f : E → ℂ := composedFull S k i
   have ht : 0 < tau := mul_pos (by norm_num) Real.pi_pos
   change ContDiff ℝ ∞ f
   rw [contDiff_iff_contDiffAt]
@@ -130,7 +136,7 @@ private theorem RealOrderedAngularMatrix.composedFull_smooth (S : RealOrderedAng
       have hg : ‖tau • ξ‖ ≤ 1 := by
         rw [norm_smul, Real.norm_of_nonneg ht.le, mul_comm]
         exact ((lt_div_iff₀ ht).1 hξ).le
-      change S.composedFull k i ξ = 0
+      change composedFull S k i ξ = 0
       simp only [S.composedFull_apply, regularizedGaugeProjectionSymbol_zero _ _ _ _ hg,
         Complex.ofReal_zero, mul_zero, Finset.sum_const_zero]
     exact contDiffAt_const.congr_of_eventuallyEq hZero
@@ -151,9 +157,9 @@ private theorem RealOrderedAngularMatrix.composedFull_smooth (S : RealOrderedAng
 smooth even at zero. The principal action is the true ordered composition. -/
 def RealOrderedAngularMatrix.afterOriginalProjection (S : RealOrderedAngularMatrix) :
     ClassicalMatrixMultiplier OrderedPair where
-  full := S.composedFull
+  full := composedFull S
   principal ξ := S.complex ξ * principalGaugeProjectionMatrix ξ
-  full_smooth := S.composedFull_smooth
+  full_smooth := composedFull_smooth S
   principal_smooth k i := by
     change ContDiffOn ℝ ∞ (fun ξ : E => ∑ j : OrderedPair,
       S.complex ξ k j * (P01.gaugeProjectionSymbol j.1 j.2 i.1 i.2 ξ : ℂ)) ({0}ᶜ : Set E)
@@ -170,13 +176,13 @@ def RealOrderedAngularMatrix.afterOriginalProjection (S : RealOrderedAngularMatr
     have hOut : ξ ∉ Metric.closedBall 0 (2 / tau) := by
       rw [Metric.mem_closedBall, dist_zero_right, not_le]
       exact (lt_add_of_pos_right _ zero_lt_one).trans_le hξ
-    have hEq : S.composedFull k i ξ = (S.complex ξ * principalGaugeProjectionMatrix ξ) k i := by
+    have hEq : composedFull S k i ξ = (S.complex ξ * principalGaugeProjectionMatrix ξ) k i := by
       change (∑ j : OrderedPair, productSymbol (S.coefficient k j)
         (regularizedProjectionComponentSymbol j.1 j.2 i.1 i.2) ξ) = _
       simp only [productSymbol_apply, S.coefficient_apply, Matrix.mul_apply,
         regularizedProjectionComponentSymbol_eq_off_ball _ _ _ _ _ hOut,
         principalProjectionComponentSymbol_apply, principalGaugeProjectionMatrix]
-    change (1 + ‖ξ‖) * ‖S.composedFull k i ξ - _‖ ≤ 0
+    change (1 + ‖ξ‖) * ‖composedFull S k i ξ - _‖ ≤ 0
     simp only [hEq, sub_self, norm_zero, mul_zero, le_refl]
 
 /-- The full matrix is literally the same original infrared cutoff times
@@ -186,7 +192,7 @@ theorem RealOrderedAngularMatrix.afterOriginalProjection_full (S : RealOrderedAn
     S.afterOriginalProjection.full k i ξ =
       (gaugeProjectionInfrared ‖tau • ξ‖ : ℂ) * S.afterOriginalProjection.principal ξ k i := by
   have ht : 0 < tau := mul_pos (by norm_num) Real.pi_pos
-  change S.composedFull k i ξ = _ * (S.complex ξ * principalGaugeProjectionMatrix ξ) k i
+  change composedFull S k i ξ = _ * (S.complex ξ * principalGaugeProjectionMatrix ξ) k i
   rw [S.composedFull_apply, Matrix.mul_apply, Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro j _
@@ -200,7 +206,7 @@ theorem RealOrderedAngularMatrix.afterOriginalProjection_output (S : RealOrdered
     (u : OrderedPair → ComplexL2 E) (k : OrderedPair) :
     S.afterOriginalProjection.output u k = S.output (originalOrderedProjectedField u) k := by
   simp only [ClassicalMatrixMultiplier.output, RealOrderedAngularMatrix.afterOriginalProjection,
-    RealOrderedAngularMatrix.composedFull, fourierMultiplier_finiteSum, fourierMultiplier_product,
+    SharedInfraredAngularMatrixAux.composedFull, fourierMultiplier_finiteSum, fourierMultiplier_product,
     RealOrderedAngularMatrix.output, originalOrderedProjectedField, map_sum]
   exact Finset.sum_comm
 

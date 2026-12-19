@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleParametricCyclic
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleParametricCyclic
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7600
@@ -22,7 +26,9 @@ open AnalysisFormalization.C02.WardAllScaleHighGaugePowersSupport (raisedWardScr
 open AnalysisFormalization.C02.WardAllScaleLowGaugeLiePowersSupport (wardLieVector)
 open AnalysisFormalization.C02.WardAllScaleTwoGaugePowersSupport (wardTwoGaugePair raisedScreenBilinear)
 
-private abbrev WardJointLow := E × WardLowPoint
+abbrev WardAllScaleLowProfileFamiliesAux.WardJointLow := E × WardLowPoint
+
+open WardAllScaleLowProfileFamiliesAux
 
 /-- Each actual first-low Ward phase profile is smooth jointly in the
 original frozen center and in the two independent angles and frequency ratio. -/

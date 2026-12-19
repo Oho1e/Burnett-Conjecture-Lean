@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

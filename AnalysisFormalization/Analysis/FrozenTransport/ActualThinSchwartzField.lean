@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
-import AnalysisFormalization.Analysis.FrozenTransport.FourierSchwartzTransportInputs
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+public import AnalysisFormalization.Analysis.FrozenTransport.FourierSchwartzTransportInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5100

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionInfraredDifference
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionInfraredDifference
+
+@[expose] public section
 
 /-! The homogeneous projected derivative is the weak derivative of the actual projected field. -/
 set_option autoImplicit false

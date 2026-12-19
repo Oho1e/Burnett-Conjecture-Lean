@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalLeftGap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalLeftGap
+
+@[expose] public section
 
 /-! # High-frequency diagonal remainder under a fixed spatial window
 
@@ -33,11 +37,13 @@ def FiniteHighFrequencyTailBudget (H : ℝ) (r : E → E → ℂ) (N : ℕ) (M :
 
 variable {z : E}
 
-private def windowSquare (ψ : ContDiffBump z) : SchwartzMap E ℝ :=
+def WindowedHighFrequencyTailAux.windowSquare (ψ : ContDiffBump z) : SchwartzMap E ℝ :=
   (ψ.hasCompactSupport.comp_left (g := fun t : ℝ => t ^ 2) (by norm_num)).toSchwartzMap
     (ψ.contDiff.pow 2)
 
-private def windowSquareJet (ψ : ContDiffBump z) (i : ℕ) : ℝ≥0 :=
+open WindowedHighFrequencyTailAux
+
+def WindowedHighFrequencyTailAux.windowSquareJet (ψ : ContDiffBump z) (i : ℕ) : ℝ≥0 :=
   ⟨SchwartzMap.seminorm ℝ 0 i (windowSquare ψ), apply_nonneg _ _⟩
 
 /-- Explicit window factor: two to the spatial order times the maximum of

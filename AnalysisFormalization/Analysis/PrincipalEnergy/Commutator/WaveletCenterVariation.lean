@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

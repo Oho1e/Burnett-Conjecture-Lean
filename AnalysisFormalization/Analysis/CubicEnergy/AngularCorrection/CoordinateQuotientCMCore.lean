@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianCoordinateQuotient
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianCoordinateQuotient
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

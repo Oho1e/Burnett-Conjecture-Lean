@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetOperatorForm
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetOperatorForm
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
+
+@[expose] public section
 
 /-! Recover the Gram-weighted coordinate action from the single bundle operator. -/
 set_option autoImplicit false

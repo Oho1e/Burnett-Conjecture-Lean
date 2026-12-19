@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialModeBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialModeBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
+
+@[expose] public section
 
 /-! # The full radial series of a separated trilinear mode -/
 

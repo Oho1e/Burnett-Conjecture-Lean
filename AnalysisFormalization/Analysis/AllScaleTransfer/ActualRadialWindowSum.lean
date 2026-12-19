@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+
+@[expose] public section
 
 /-! # Uniform trilinear sums of integer-indexed radial windows -/
 

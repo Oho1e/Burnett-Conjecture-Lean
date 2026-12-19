@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ChartTimeOrientation
-import Mathlib.Topology.Order.Compact
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartTimeOrientation
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

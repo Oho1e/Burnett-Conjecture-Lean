@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongLocalMeasure
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongLocalMeasure
+public import Mathlib.Topology.Compactness.Lindelof
+
+@[expose] public section
 
 /-! Cover an arbitrary open region by cutoffs and close convergence of the whole original sequence. -/
 set_option autoImplicit false

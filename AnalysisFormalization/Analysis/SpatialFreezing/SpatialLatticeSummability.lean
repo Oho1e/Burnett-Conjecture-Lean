@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
-import Mathlib.Analysis.PSeries
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
+public import Mathlib.Analysis.PSeries
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+
+@[expose] public section
 
 /-! # Summable spatial Fourier weights and uniform truncation bounds -/
 

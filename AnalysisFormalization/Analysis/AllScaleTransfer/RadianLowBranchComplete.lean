@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowBranchAssembly
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRemainderGapSplit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowBranchAssembly
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRemainderGapSplit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

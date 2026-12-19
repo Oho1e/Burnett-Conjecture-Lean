@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePhase
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePhase
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500
@@ -40,7 +44,7 @@ def WardAllScaleLowGaugeTensorSupport.normalizedGaugePotentialLinear (d : E) : C
 
 open WardAllScaleLowGaugeTensorSupport (normalizedGaugePotentialLinear)
 
-private def wardGaugeDotLinear (m : Tensor2) (p : E) : ComplexCovector →ₗ[ℂ] ℂ where
+def WardAllScaleLowGaugeTensorAux.wardGaugeDotLinear (m : Tensor2) (p : E) : ComplexCovector →ₗ[ℂ] ℂ where
   toFun := fun v => raisedWardGaugeDot m v p
   map_add' u v := by
     simp only [raisedWardGaugeDot, Pi.add_apply, mul_add, add_mul, Finset.sum_add_distrib]
@@ -52,7 +56,9 @@ private def wardGaugeDotLinear (m : Tensor2) (p : E) : ComplexCovector →ₗ[�
     intro j _
     ring
 
-private def wardGaugePotentialContraction (m : Tensor2) (p : E) : ComplexComponents →ₗ[ℂ] ℂ :=
+open WardAllScaleLowGaugeTensorAux
+
+def WardAllScaleLowGaugeTensorAux.wardGaugePotentialContraction (m : Tensor2) (p : E) : ComplexComponents →ₗ[ℂ] ℂ :=
   (wardGaugeDotLinear m p).comp (((‖p‖⁻¹ : ℝ) : ℂ) • normalizedGaugePotentialLinear (‖p‖⁻¹ • p))
 
 def WardAllScaleLowGaugeTensorSupport.wardScreenPairRight (m : Tensor2) (H : ComplexComponents) : ComplexComponents →ₗ[ℂ] ℂ where
@@ -76,7 +82,7 @@ def WardAllScaleLowGaugeTensorSupport.wardScreenPairRight (m : Tensor2) (H : Com
 
 open WardAllScaleLowGaugeTensorSupport (wardScreenPairRight)
 
-private def wardScreenPairBilinear (m : Tensor2) : ComplexComponents →ₗ[ℂ] ComplexComponents →ₗ[ℂ] ℂ where
+def WardAllScaleLowGaugeTensorAux.wardScreenPairBilinear (m : Tensor2) : ComplexComponents →ₗ[ℂ] ComplexComponents →ₗ[ℂ] ℂ where
   toFun := wardScreenPairRight m
   map_add' H K := by
     ext J
@@ -99,7 +105,7 @@ private def wardScreenPairBilinear (m : Tensor2) : ComplexComponents →ₗ[ℂ]
     intro j _
     ring
 
-private def wardMiddleScalar (ϑ : ℝ → ℝ) (κ : ℝ) (m : Tensor2) (w : ℝ) (a : E → ℝ) (x : Joint) : ℂ :=
+def WardAllScaleLowGaugeTensorAux.wardMiddleScalar (ϑ : ℝ → ℝ) (κ : ℝ) (m : Tensor2) (w : ℝ) (a : E → ℝ) (x : Joint) : ℂ :=
   (lowSlotWeight ϑ κ x.1 x.2 (-(x.1+x.2)) : ℂ) * (signedCyclicPhase a x.1 x.2 : ℂ) * (w : ℂ) *
     ((quadratic m x.2 : ℂ) + (quadratic m (-(x.1+x.2)) : ℂ))
 

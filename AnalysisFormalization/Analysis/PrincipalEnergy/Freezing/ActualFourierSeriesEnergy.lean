@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeLpJetSeries
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicEnergyLpContinuity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteFourierActionBound
-import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeLpJetSeries
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicEnergyLpContinuity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteFourierActionBound
+public import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

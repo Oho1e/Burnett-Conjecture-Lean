@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+
+@[expose] public section
 
 /-! The patch-volume bound for the original projected gradient in the exact Hilbert norm. -/
 

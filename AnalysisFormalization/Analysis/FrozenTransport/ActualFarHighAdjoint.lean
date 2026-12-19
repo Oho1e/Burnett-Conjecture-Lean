@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualFarPhysicalQuotient
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualFarPhysicalQuotient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

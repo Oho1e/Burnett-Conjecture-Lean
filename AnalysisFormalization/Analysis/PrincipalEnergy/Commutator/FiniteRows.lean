@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.AlternatingWords
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.List.OfFn
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.AlternatingWords
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.List.OfFn
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

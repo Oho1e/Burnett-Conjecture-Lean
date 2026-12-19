@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
-import Mathlib.Analysis.Normed.Module.Seminorm.Basic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
+public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000
@@ -35,17 +39,19 @@ private theorem orderOneWeight_nonneg (n : ℕ) (x : Joint) :
     0 ≤ symbolFrequencyWeight x ^ n / symbolFrequencyWeight x :=
   div_nonneg (pow_nonneg (symbolFrequencyWeight_pos x).le _) (symbolFrequencyWeight_pos x).le
 
-private theorem orderOneWeightedJet_zero (n : ℕ) (x : Joint) :
+theorem OrderOneSymbolSpaceAux.orderOneWeightedJet_zero (n : ℕ) (x : Joint) :
     orderOneWeightedJet n (0 : Joint → 𝕜) x = 0 := by
   change ‖iteratedFDeriv ℝ n (fun _ : Joint => (0 : 𝕜)) x‖ *
     (symbolFrequencyWeight x ^ n / symbolFrequencyWeight x) = 0
   rw [iteratedFDeriv_fun_zero, Pi.zero_apply, norm_zero, zero_mul]
 
+open OrderOneSymbolSpaceAux
+
 private theorem nat_le_smooth (n : ℕ) : (n : WithTop ℕ∞) ≤ ∞ := by
   change ((n : ℕ∞) : WithTop ℕ∞) ≤ ((⊤ : ℕ∞) : WithTop ℕ∞)
   exact WithTop.coe_le_coe.mpr le_top
 
-private theorem orderOneWeightedJet_add_le {b c : Joint → 𝕜}
+theorem OrderOneSymbolSpaceAux.orderOneWeightedJet_add_le {b c : Joint → 𝕜}
     (hb : ContDiff ℝ ∞ b) (hc : ContDiff ℝ ∞ c) (n : ℕ) (x : Joint) :
     orderOneWeightedJet n (b+c) x ≤ orderOneWeightedJet n b x + orderOneWeightedJet n c x := by
   have bs := (hb.of_le (nat_le_smooth n)).contDiffAt (x := x)
@@ -54,7 +60,7 @@ private theorem orderOneWeightedJet_add_le {b c : Joint → 𝕜}
   rw [iteratedFDeriv_add_apply bs cs, ← add_mul]
   exact mul_le_mul_of_nonneg_right (norm_add_le _ _) (orderOneWeight_nonneg n x)
 
-private theorem orderOneWeightedJet_smul {b : Joint → 𝕜}
+theorem OrderOneSymbolSpaceAux.orderOneWeightedJet_smul {b : Joint → 𝕜}
     (hb : ContDiff ℝ ∞ b) (a : 𝕜) (n : ℕ) (x : Joint) :
     orderOneWeightedJet n (a • b) x = ‖a‖ * orderOneWeightedJet n b x := by
   have bs := (hb.of_le (nat_le_smooth n)).contDiffAt (x := x)
@@ -100,7 +106,7 @@ theorem mem_orderOneSymbolSubmodule_iff {b : Joint → 𝕜} :
 theorem OrderOneSymbol.contDiff (b : OrderOneSymbol 𝕜) : ContDiff ℝ ∞ (b : Joint → 𝕜) :=
   (mem_orderOneSymbolSubmodule_iff.mp b.property).1
 
-private theorem OrderOneSymbol.bddAbove (b : OrderOneSymbol 𝕜) (n : ℕ) :
+theorem OrderOneSymbol.bddAbove (b : OrderOneSymbol 𝕜) (n : ℕ) :
     BddAbove (range (orderOneWeightedJet n (b : Joint → 𝕜))) :=
   (mem_orderOneSymbolSubmodule_iff.mp b.property).2 n
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.MeasureWeakRicci
+module
+
+public import AnalysisFormalization.Analysis.MeasureWeakRicci
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
-import AnalysisFormalization.Analysis.AngularCaps.FarAngularPhase
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+public import AnalysisFormalization.Analysis.AngularCaps.FarAngularPhase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

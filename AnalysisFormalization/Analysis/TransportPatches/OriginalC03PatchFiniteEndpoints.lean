@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
-import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
+
+@[expose] public section
 
 /-! Identify the C03 source witness and both endpoint bounds with the C02 chart field. -/
 set_option autoImplicit false

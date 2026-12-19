@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetKernelGram
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSeparatedChartPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetKernelGram
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSeparatedChartPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
+
+@[expose] public section
 
 /-! Physical-volume pairing of a single linear operator on true bundle tests. -/
 set_option autoImplicit false

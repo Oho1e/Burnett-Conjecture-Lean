@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.SchwartzWeylPairingLimit
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.SchwartzWeylPairingLimit
+
+@[expose] public section
 
 /-! The same limit exhausts the Hermitian, real-odd Weyl kernel with the
 physical windows on both sides. -/

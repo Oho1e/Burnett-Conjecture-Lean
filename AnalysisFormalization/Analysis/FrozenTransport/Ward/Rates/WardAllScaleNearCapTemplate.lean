@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ActualBaseCapJets
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ActualBaseCapJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 13000000

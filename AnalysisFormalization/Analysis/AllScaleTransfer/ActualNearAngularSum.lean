@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ActualFieldCapAngularL3
-import Mathlib.Analysis.MeanInequalities
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ActualFieldCapAngularL3
+public import Mathlib.Analysis.MeanInequalities
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.TensorFrame
-import AnalysisFormalization.Algebra.NullScreen
+module
+
+public import AnalysisFormalization.Algebra.TensorFrame
+public import AnalysisFormalization.Algebra.NullScreen
+
+@[expose] public section
 
 noncomputable section
 

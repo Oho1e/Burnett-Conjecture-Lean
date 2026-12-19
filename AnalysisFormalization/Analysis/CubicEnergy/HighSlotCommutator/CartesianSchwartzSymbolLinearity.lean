@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadianLimit
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadianLimit
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

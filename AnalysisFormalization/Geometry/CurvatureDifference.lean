@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+
+@[expose] public section
 
 /-! # The exact Ricci difference for two torsion-free connections -/
 
@@ -95,7 +99,7 @@ theorem coordinateConnectionJet_sub (Γ₁ Γ₀ : CoordinateSpace → Connectio
       coordinateConnectionJet Γ₁ x - coordinateConnectionJet Γ₀ x := by
   funext d a b c
   simp only [coordinateConnectionJet, Pi.sub_apply, fderiv_fun_sub (hd₁ a b c) (hd₀ a b c),
-    ContinuousLinearMap.sub_apply]
+    sub_apply]
 
 theorem coordinateRicci_difference (Γ₀ Γ₁ : CoordinateSpace → Connection)
     (x : CoordinateSpace)

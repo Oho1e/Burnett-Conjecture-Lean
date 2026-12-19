@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CotangentHomeomorph
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
-import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CotangentHomeomorph
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+public import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

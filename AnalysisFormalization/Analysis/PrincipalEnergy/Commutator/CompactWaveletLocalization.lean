@@ -1,7 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.PackingSquare
-import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.PackingSquare
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

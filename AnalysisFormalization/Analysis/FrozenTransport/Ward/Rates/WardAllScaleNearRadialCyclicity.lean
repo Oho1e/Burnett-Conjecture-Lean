@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolStructure
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearEndpointBudgets
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolStructure
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearEndpointBudgets
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8400

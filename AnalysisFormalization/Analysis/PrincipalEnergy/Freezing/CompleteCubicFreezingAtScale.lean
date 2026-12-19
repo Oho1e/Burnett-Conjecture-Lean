@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LowerCubicCoefficientBudget
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LowerCubicCoefficientBudget
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

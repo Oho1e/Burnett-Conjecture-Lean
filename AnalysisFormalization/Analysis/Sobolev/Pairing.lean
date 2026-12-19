@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import AnalysisFormalization.Analysis.Sobolev.GraphDual
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import AnalysisFormalization.Analysis.Sobolev.GraphDual
+
+@[expose] public section
 
 /-! # Integral pairing with the L² test jet -/
 

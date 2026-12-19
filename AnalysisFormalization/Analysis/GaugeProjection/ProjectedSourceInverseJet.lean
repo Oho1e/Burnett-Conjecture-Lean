@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCoordinateRicci
-import Mathlib.Data.Matrix.Mul
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCoordinateRicci
+public import Mathlib.Data.Matrix.Mul
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

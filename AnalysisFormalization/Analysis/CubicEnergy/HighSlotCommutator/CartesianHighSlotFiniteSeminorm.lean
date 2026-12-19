@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianSymbolReconstruction
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolTopology
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianSymbolReconstruction
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolTopology
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneSymbolPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

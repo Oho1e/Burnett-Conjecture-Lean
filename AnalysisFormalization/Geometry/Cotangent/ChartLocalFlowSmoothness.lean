@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.LocalChartFieldExtension
-import AnalysisFormalization.Geometry.Cotangent.ScaledPicardLocalFlow
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.LocalChartFieldExtension
+public import AnalysisFormalization.Geometry.Cotangent.ScaledPicardLocalFlow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

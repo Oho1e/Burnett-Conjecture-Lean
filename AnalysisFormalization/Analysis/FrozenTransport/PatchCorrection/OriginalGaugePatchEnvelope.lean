@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualLowTriadInfrared
-import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionOperatorPatchBound
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualLowTriadInfrared
+public import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionOperatorPatchBound
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

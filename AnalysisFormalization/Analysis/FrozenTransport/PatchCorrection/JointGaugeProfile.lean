@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ParameterizedCyclicPhase
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ParameterizedCyclicPhase
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

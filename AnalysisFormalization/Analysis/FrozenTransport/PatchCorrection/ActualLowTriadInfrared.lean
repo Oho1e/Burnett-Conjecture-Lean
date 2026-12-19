@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Profile
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeOutputCutoff
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Profile
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeOutputCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

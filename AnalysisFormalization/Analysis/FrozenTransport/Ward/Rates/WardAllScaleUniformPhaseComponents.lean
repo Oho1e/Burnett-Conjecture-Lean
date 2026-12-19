@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformRadial
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualComparable
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformRadial
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualComparable
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import Mathlib.Analysis.Calculus.Deriv.Abs
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-!
 Chart half-densities and conversion of geometric volume pairings to Lebesgue pairings.

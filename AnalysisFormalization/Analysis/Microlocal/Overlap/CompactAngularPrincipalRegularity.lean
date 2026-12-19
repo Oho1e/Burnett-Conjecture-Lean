@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
+
+@[expose] public section
 
 /-! Angular regularity used to identify classical principal symbols by modulation. -/
 set_option autoImplicit false

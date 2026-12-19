@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.GloballyHyperbolicLift
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicRegularPiecewiseCausality
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.GloballyHyperbolicLift
+
+@[expose] public section
 
 set_option autoImplicit false
 

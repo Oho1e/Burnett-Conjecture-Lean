@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.CurvatureFiberTensor
-import AnalysisFormalization.Geometry.CurvatureComponents
-import Mathlib.LinearAlgebra.Trace
+module
+
+public import AnalysisFormalization.Geometry.CurvatureFiberTensor
+public import AnalysisFormalization.Geometry.CurvatureComponents
+public import Mathlib.LinearAlgebra.Trace
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderActualSectionAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderActualSectionAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
+
+@[expose] public section
 
 /-! Localize the original covariance using one actual differential action. -/
 set_option autoImplicit false

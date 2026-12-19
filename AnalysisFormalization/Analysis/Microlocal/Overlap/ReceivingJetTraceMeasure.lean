@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetGramPositiveTrace
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetGramPositiveTrace
+
+@[expose] public section
 
 /-! The global auxiliary control is the trace measure in each actual frame. -/
 set_option autoImplicit false

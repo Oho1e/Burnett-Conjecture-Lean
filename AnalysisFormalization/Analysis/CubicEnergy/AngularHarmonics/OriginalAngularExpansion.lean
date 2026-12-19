@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SmoothAngularCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicActualMultiplier
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.HarmonicOperatorSum
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicPointEvaluation
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SmoothAngularCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicActualMultiplier
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.HarmonicOperatorSum
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicPointEvaluation
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

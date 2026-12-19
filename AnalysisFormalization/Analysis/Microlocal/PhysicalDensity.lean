@@ -1,7 +1,11 @@
-import AnalysisFormalization.Algebra.LorentzHermitian
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import AnalysisFormalization.Algebra.LorentzHermitian
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.MeasureTheory.Measure.WithDensity
+
+@[expose] public section
 
 noncomputable section
 

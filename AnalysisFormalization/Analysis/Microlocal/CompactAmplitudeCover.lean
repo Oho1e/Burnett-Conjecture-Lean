@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+
+@[expose] public section
 
 set_option autoImplicit false
 

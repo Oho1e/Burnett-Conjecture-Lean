@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SmoothCompactSymmetricJetTests
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SmoothCompactSymmetricJetTests
+
+@[expose] public section
 
 /-! A distribution-kernel pairing on actual tests, read in finite ordered coordinates. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
-import Mathlib.Topology.Metrizable.Urysohn
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+public import Mathlib.Topology.Metrizable.Urysohn
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

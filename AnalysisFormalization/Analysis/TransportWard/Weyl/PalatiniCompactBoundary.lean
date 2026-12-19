@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryDivergence
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCompactVariation
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniBoundaryDivergence
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHCompactVariation
+
+@[expose] public section
 
 /-! The Palatini boundary term has integral zero for compact lower variations. -/
 

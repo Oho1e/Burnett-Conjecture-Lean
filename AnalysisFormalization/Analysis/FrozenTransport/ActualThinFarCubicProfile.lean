@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.FarPhysicalCubicCorrection
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.FarPhysicalCubicCorrection
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

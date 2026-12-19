@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
-import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+public import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

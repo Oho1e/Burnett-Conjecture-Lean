@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftCommutatorModeSum
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedFrozenLeftDefinitions
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderOneModes
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftCommutatorModeSum
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedFrozenLeftDefinitions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

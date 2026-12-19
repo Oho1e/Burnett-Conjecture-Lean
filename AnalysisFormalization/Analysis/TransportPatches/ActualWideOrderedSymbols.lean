@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalWeightedFrozenCompression
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalWeightedFrozenCompression
+
+@[expose] public section
 
 /-! The actual two error symbols in the original ordered tensor slots. -/
 
@@ -33,8 +37,10 @@ private def wideScreenLinear (inner outer : ℝ) (m : ScreenMatrix) (q : Covecto
       Matrix.mul_add, Matrix.add_mul, Matrix.trace_add, add_div, add_smul, add_sub_add_comm, smul_add]
   map_smul' t H := globalScreen_smul inner outer m H q t
 
-private def orderedBasis (j : OrderedPair) : ScreenMatrix :=
+def ActualWideOrderedSymbolsAux.orderedBasis (j : OrderedPair) : ScreenMatrix :=
   fun i k => if i = j.1 ∧ k = j.2 then 1 else 0
+
+open ActualWideOrderedSymbolsAux
 
 private theorem realBasisExpansion (H : ScreenMatrix) :
     ∑ j : OrderedPair, H j.1 j.2 • orderedBasis j = H := by

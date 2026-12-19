@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6400

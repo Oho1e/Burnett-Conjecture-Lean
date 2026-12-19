@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalChartLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteRestrictedDensitySum
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantPartition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalChartLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteRestrictedDensitySum
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantPartition
+
+@[expose] public section
 
 /-! A global principal pairing from independent compact chart realizations. -/
 set_option autoImplicit false

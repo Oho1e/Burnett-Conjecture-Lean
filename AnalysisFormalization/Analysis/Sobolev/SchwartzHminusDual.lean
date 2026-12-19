@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.FrequencyWeights
-import AnalysisFormalization.Analysis.Sobolev.Pairing
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.FrequencyWeights
+public import AnalysisFormalization.Analysis.Sobolev.Pairing
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # The graph-dual bound for Fourier negative energy

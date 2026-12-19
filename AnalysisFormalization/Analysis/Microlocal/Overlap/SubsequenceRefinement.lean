@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

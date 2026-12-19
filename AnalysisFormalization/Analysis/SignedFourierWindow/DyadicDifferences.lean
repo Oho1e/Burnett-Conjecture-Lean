@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.RadialKernel
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.RadialKernel
+
+@[expose] public section
 
 /-! # Summation of dyadic scale ratios -/
 

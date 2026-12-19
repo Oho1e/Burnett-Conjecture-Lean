@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualFarAngularProfile
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ParameterizedCyclicPhase
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualFarAngularProfile
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ParameterizedCyclicPhase
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.UniformAngularJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

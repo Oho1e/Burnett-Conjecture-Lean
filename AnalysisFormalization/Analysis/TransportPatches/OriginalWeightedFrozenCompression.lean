@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorCompression
-import AnalysisFormalization.Analysis.TransportPatches.WholeCosphereDefectNorm
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorCompression
+public import AnalysisFormalization.Analysis.TransportPatches.WholeCosphereDefectNorm
+
+@[expose] public section
 
 /-! Apply the frozen principal estimates under the original weighted norm integral. -/
 

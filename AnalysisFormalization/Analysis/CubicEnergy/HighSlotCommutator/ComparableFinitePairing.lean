@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableWeightedLowWindows
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableHighWindowSquare
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableWeightedLowWindows
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableHighWindowSquare
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

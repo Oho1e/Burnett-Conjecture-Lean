@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SymbolProduct
-import AnalysisFormalization.Analysis.Compactness.OrderedPairings
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SymbolProduct
+public import AnalysisFormalization.Analysis.Compactness.OrderedPairings
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 

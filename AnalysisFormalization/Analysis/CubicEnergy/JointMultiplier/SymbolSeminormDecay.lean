@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 /-! # Inverse Fourier decay controlled by integral seminorms -/
 

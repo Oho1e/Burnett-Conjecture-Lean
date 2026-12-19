@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRescaledSymbolJets
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import Mathlib.Analysis.Complex.Trigonometric
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRescaledSymbolJets
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.Analysis.Complex.Trigonometric
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

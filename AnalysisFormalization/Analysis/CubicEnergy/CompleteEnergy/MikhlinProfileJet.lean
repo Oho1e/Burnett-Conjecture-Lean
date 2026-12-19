@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

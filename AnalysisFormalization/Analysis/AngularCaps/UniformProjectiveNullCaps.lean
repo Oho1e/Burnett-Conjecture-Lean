@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullCover
-import AnalysisFormalization.Analysis.AngularCaps.AmbientBallPacking
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullCover
+public import AnalysisFormalization.Analysis.AngularCaps.AmbientBallPacking
+
+@[expose] public section
 
 /-! # Separated null caps with uniform overlap bounds -/
 
@@ -23,7 +27,7 @@ private def signedRepresentative (v : Vec) (r : ℝ) (x : Vec) : Vec :=
 private theorem signedRepresentative_near {v x : Vec} {r : ℝ} (hx : projectiveDist v x ≤ r) :
     dist (signedRepresentative v r x) v ≤ r := by
   by_cases close : dist x v ≤ r
-  · simpa [signedRepresentative, close] using close
+  · simp [signedRepresentative, close]
   · have opposite : ‖v + x‖ ≤ r := (min_le_iff.mp hx).resolve_left fun direct => by
       apply close
       simpa only [dist_comm x v, dist_eq_norm] using direct

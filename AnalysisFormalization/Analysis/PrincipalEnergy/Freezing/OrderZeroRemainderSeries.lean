@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationOrderZero
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
-import Mathlib.MeasureTheory.Function.LpSpace.Complete
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationOrderZero
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
+public import Mathlib.MeasureTheory.Function.LpSpace.Complete
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2150000

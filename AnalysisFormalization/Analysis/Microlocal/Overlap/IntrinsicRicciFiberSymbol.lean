@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
-import AnalysisFormalization.Geometry.ContravariantTensor
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+public import AnalysisFormalization.Geometry.ContravariantTensor
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2300

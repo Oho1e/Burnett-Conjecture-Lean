@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.UniformThinCubicPatch
-import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.UniformThinCubicPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5900

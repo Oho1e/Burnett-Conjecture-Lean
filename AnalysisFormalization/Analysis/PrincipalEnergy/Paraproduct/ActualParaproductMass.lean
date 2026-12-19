@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductMassEstimates
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualCoefficientLipschitz
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualParaproductResolution
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductMassEstimates
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualCoefficientLipschitz
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualParaproductResolution
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

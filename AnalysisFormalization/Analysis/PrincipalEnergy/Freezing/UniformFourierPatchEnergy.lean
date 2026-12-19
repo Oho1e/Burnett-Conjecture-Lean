@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8900000

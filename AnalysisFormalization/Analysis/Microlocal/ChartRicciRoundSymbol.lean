@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
-import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
-import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
+public import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

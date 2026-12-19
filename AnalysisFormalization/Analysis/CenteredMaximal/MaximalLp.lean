@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalStrong
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalStrong
+
+@[expose] public section
 
 /-! # The maximal estimate in the Lᵖ seminorm -/
 

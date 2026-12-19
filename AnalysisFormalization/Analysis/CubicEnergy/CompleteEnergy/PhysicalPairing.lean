@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.OutputPairing
-import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.OutputPairing
+public import AnalysisFormalization.Analysis.Fourier.SchwartzParseval
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -7,8 +11,10 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open MeasureTheory AnalysisFormalization.Fourier AnalysisFormalization.RicciSymbol
 open scoped FourierTransform RealInnerProductSpace ComplexConjugate ContDiff BigOperators
 
-private def schwartzProduct (f v : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
+def PhysicalPairingAux.schwartzProduct (f v : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
   SchwartzMap.bilinLeftCLM (ContinuousLinearMap.mul ℂ ℂ) v.hasTemperateGrowth f
+
+open PhysicalPairingAux
 
 def physicalCommutator (b : E → ℝ) (f v : SchwartzMap E ℂ) (x : E) : ℂ :=
   orderOneAction b (schwartzProduct f v) x - f x*orderOneAction b v x

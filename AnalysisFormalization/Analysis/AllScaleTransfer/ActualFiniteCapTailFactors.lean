@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualEnlargedCapFiniteFactor
-import AnalysisFormalization.Analysis.AllScaleTransfer.ParabolicTrilinearEndpoint
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapDyadicRemainderTail
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualEnlargedCapFiniteFactor
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ParabolicTrilinearEndpoint
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapDyadicRemainderTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

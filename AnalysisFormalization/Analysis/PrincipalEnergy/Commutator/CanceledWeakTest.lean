@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledForm
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualWeakBall
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledForm
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualWeakBall
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

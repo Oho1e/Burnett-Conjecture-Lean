@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierOrderZeroModeBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierOrderZeroModeBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Rosen.ScreenLimits
+module
+
+public import AnalysisFormalization.Rosen.ScreenLimits
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadialThirdCutoff
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadialThirdCutoff
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+
+@[expose] public section
 
 /-! # Schwartz profiles for the low endpoint and the thick radial cutoff -/
 
@@ -18,10 +22,12 @@ open scoped ContDiff FourierTransform BigOperators
 def endpointLowProfile : SchwartzMap E ℂ :=
   CMBilinearDual.schwartzBump radialBallBump
 
-private theorem high_profile_exists :
+theorem LowEndpointWindowsAux.high_profile_exists :
     ∃ a : SchwartzMap E ℂ, (∀ x, a x = (mikhlinWindow x : ℂ)) ∧
       HasCompactSupport (a : E → ℂ) ∧ (∀ x, a x ≠ 0 → 1 / 2 < ‖x‖ ∧ ‖x‖ < 2) := by
   simpa only [mul_one] using mikhlin_profile_exists (fun _ => (1 : ℝ)) contDiffOn_const
+
+open LowEndpointWindowsAux
 
 def endpointHighProfile : SchwartzMap E ℂ := Classical.choose high_profile_exists
 
@@ -31,7 +37,7 @@ theorem endpointHighProfile_properties :
       (∀ x, endpointHighProfile x ≠ 0 → 1 / 2 < ‖x‖ ∧ ‖x‖ < 2) :=
   Classical.choose_spec high_profile_exists
 
-private theorem thick_profile_compact : HasCompactSupport (fun x : E => (thickProductCutoff 1 x : ℂ)) := by
+theorem LowEndpointWindowsAux.thick_profile_compact : HasCompactSupport (fun x : E => (thickProductCutoff 1 x : ℂ)) := by
   apply HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) 4)
   intro x hx
   have nonzero : thickProductCutoff 1 x ≠ 0 := by
@@ -77,7 +83,7 @@ theorem endpointPartScale_pos (k : ℕ) : 0 < endpointPartScale k := by
   unfold endpointPartScale
   positivity
 
-private theorem endpoint_part_compact (k : ℕ) :
+theorem LowEndpointWindowsAux.endpoint_part_compact (k : ℕ) :
     HasCompactSupport (fun x : E =>
       endpointHighProfile x * endpointThickProfile ((endpointPartScale k)⁻¹ • x)) :=
   endpointHighProfile_properties.2.1.mul_right

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
-import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
-import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
+public import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

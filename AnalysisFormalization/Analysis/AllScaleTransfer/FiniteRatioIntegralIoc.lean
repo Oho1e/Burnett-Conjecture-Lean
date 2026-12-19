@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegral
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegral
+
+@[expose] public section
 
 /-! # Differentiating a ratio average with regularity on the half-open interval -/
 

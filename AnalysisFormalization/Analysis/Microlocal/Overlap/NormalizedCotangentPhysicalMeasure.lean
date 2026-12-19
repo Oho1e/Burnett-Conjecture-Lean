@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CotangentPhysicalJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CotangentPhysicalJetMeasure
+
+@[expose] public section
 
 /-! Weight a single original chart by its own inverse cutoff square. -/
 

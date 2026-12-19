@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.PackingLevels
-import Mathlib.MeasureTheory.Integral.Layercake
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.PackingLevels
+public import Mathlib.MeasureTheory.Integral.Layercake
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientIntegrandSections
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeightedParameterIntegration
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientIntegrandSections
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeightedParameterIntegration
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1250000

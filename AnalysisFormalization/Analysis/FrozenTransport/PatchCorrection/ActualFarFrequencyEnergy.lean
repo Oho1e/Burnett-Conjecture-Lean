@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarKernelOrder
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarPatchEnvelope
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarKernelOrder
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarPatchEnvelope
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5800000

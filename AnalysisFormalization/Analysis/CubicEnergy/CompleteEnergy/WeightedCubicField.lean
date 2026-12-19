@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

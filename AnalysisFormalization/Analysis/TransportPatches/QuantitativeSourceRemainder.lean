@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.SourceJetConstants
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.SourceJetConstants
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
+
+@[expose] public section
 
 /-! The real localized vacuum remainder has the C03 scale bound with
 constants depending on the common jet region and fixed cutoff profiles. -/

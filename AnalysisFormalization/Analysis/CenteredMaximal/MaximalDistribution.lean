@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalMeasurable
-import Mathlib.MeasureTheory.Integral.Layercake
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalMeasurable
+public import Mathlib.MeasureTheory.Integral.Layercake
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-! # Layer cake identities for powers and truncated integrals -/
 

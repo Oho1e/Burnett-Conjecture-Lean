@@ -16,8 +16,10 @@ def prepare(dest, meta, check, report, build, digest):
     require(context == build['context'] and context['run'] == str(check['id']), 'run identity')
     require(all(context[k] == meta[k] for k in meta if k not in ('event', 'run', 'attempt')), 'revision identity')
     require(context['event'] == check['event'] and report['built'] == source()[0], 'coverage')
-    require(build['kernel_names'] == 28254 and build['extra_checks'] == 221 and
+    require(build['kernel_names'] == 28278 and build['extra_checks'] == 216 and
             set(build['axioms']) == {'propext', 'Classical.choice', 'Quot.sound'}, 'proof checks')
+    require(len(report['history']) == 4 and all(type(part.get('warnings')) is int and part['warnings'] == 0 for part in report['history']),
+            'missing warning count or nonzero warnings')
     dest.mkdir()
     paths = [Path(n) for n in ('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', ROOT + '.lean')]
     paths.extend(Path(ROOT).rglob('*.lean'))
@@ -45,15 +47,15 @@ Git tree {meta['tree']}
 
 Linux verification run {context['run']}, attempt {check['run_attempt']}
 
-Lean 4.36.0 built 2,294 project modules. The declaration inventory contains
-28,481 records. The same Lean kernel replayed 28,254 distinct logical names
-and checked 221 redundant proofs separately. The only axioms found were
+Lean 4.36.0 built 2,294 project modules without warnings. The declaration inventory contains
+28,500 records. The same Lean kernel replayed 28,278 distinct logical names
+and checked 216 redundant proofs separately. The only axioms found were
 propext, Classical.choice and Quot.sound. Nine compiler-generated helpers
 are excluded from the logical replay. The check uses locked external dependencies.
 
 The ZIP contains the Lean sources and three build configuration files.
 Check the extracted files with sha256sum -c SOURCE.sha256 using the
-manifest next to the ZIP. Run lake exe cache get and lake build at the
+manifest next to the ZIP. Run lake exe cache get and lake --wfail build at the
 project root. The workflow and verification scripts are in the Git tree.
 
 ## Apache License 2.0

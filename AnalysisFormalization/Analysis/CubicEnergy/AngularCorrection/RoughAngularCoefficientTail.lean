@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakCoefficientPair
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakCoefficientPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000
@@ -13,8 +17,10 @@ open scoped BigOperators ComplexConjugate ENNReal NNReal Topology
 local instance roughAngularCoefficientTailLpTwo : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance roughAngularCoefficientTailLpFour : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev RoughAngularCoefficientTailAux.Test := SchwartzMap E ℂ
+open RoughAngularCoefficientTailAux
+
+abbrev RoughAngularCoefficientTailAux.LP2 := FirstOrderLp 2
 
 private theorem coefficientProductInner_integral (d : BoundedSymbol E) (v : Test) (y : LP2) :
     inner ℂ (symbolCLM d (v.toLp 2 volume)) y = ∫ x, conj (d x * v x) * y x := by

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianProfilePolynomialMoments
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianProfilePolynomialMoments
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6600000

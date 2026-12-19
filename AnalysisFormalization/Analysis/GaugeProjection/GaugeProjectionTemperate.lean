@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
-import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+public import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

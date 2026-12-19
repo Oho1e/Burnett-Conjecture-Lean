@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffGradient
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffGradient
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000

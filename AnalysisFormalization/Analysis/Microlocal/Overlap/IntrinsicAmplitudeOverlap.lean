@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControl
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControl
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

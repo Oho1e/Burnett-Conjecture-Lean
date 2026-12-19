@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6700

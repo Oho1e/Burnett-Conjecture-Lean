@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeLp
-import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeLp
+public import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+
+@[expose] public section
 
 /-! Upgrade the exact complement using the C03 bound of the same projected gradient. -/
 set_option autoImplicit false

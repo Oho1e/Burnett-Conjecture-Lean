@@ -1,6 +1,10 @@
-import Mathlib.Analysis.InnerProductSpace.Symmetric
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Symmetric
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakDivergenceForm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakDivergenceForm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9500000
@@ -12,7 +16,9 @@ open scoped ComplexConjugate ENNReal NNReal Topology
 
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
+abbrev LipschitzWeakCoefficientPairAux.Test := SchwartzMap E ℂ
+open LipschitzWeakCoefficientPairAux
+
 private abbrev LP2 := FirstOrderLp 2
 
 private theorem inner_realSchwartzCoefficient (d : SchwartzMap E ℝ) (w : SchwartzMap E ℂ)

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.UniformScreenPositivity
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.UniformScreenPositivity
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+@[expose] public section
 
 /-! # A normalized basis for a null screen -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudePairingLimit
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudePairingLimit
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

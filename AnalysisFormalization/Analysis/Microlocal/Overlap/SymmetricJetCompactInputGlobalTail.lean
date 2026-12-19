@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetGlobalTailOriginal
-import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetGlobalTailOriginal
+public import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+
+@[expose] public section
 
 /-! The original compact right tests themselves give the finite separated
 tail decomposition. -/

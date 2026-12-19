@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
-import AnalysisFormalization.Geometry.Cotangent.Core
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
+public import AnalysisFormalization.Geometry.Cotangent.Core
+
+@[expose] public section
 
 set_option autoImplicit false
 

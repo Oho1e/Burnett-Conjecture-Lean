@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseBranchSymbols
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

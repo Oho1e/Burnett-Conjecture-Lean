@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhaseInclusion
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhaseInclusion
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+
+@[expose] public section
 
 /-!
 # Round phase inclusions for a common cutoff patch

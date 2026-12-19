@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Fourier.L2Extension
+module
+
+public import AnalysisFormalization.Analysis.Fourier.L2Extension
+
+@[expose] public section
 
 /-! # Bounded multipliers on complex L² -/
 

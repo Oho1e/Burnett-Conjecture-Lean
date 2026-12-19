@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import Mathlib.Topology.UniformSpace.HeineCantor
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.Topology.UniformSpace.HeineCantor
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Schwartz approximation in complex L² -/
 

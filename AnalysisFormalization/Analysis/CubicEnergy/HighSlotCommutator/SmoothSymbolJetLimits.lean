@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-import Mathlib.Analysis.Calculus.ContDiff.Defs
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000
@@ -13,7 +17,9 @@ namespace AnalysisFormalization.A06
 open Filter Metric Set
 open scoped ContDiff Topology
 
-private abbrev FrequencyPair := EuclideanSpace ℝ (Fin 4) × EuclideanSpace ℝ (Fin 4)
+abbrev SmoothSymbolJetLimitsAux.FrequencyPair := EuclideanSpace ℝ (Fin 4) × EuclideanSpace ℝ (Fin 4)
+
+open SmoothSymbolJetLimitsAux
 
 /-- The unweighted jets of a convergent symbol sequence still come from
 one smooth symbol. The input is uniform convergence on each fixed ball

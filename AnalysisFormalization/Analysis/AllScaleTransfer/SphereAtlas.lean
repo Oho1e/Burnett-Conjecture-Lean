@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledEstimate
-import Mathlib.Analysis.Calculus.ContDiff.WithLp
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledEstimate
+public import Mathlib.Analysis.Calculus.ContDiff.WithLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4900
@@ -17,8 +21,10 @@ open scoped BigOperators ContDiff
 abbrev WardSphereChart := Fin 4 × Bool
 abbrev WardPairChart := WardSphereChart × WardSphereChart
 
-private def moveAxis (a : Fin 4) : E ≃ₗᵢ[ℝ] E :=
+def SphereAtlasAux.moveAxis (a : Fin 4) : E ≃ₗᵢ[ℝ] E :=
   LinearIsometryEquiv.piLpCongrLeft 2 ℝ ℝ (Equiv.swap (0 : Fin 4) a)
+
+open SphereAtlasAux
 
 private theorem moveAxis_head (a : Fin 4) (x : E) : moveAxis a x 0 = x a := by
   change x ((Equiv.swap (0 : Fin 4) a).symm 0) = _

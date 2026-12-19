@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedSeparablePairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedSeparablePairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

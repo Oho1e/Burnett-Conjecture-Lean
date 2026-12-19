@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRawOrder
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRawOrder
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

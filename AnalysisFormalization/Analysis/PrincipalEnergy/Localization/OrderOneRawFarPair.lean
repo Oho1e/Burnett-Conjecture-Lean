@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffOverlap
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CoefficientTailKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffOverlap
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CoefficientTailKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6800000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Rosen.Geometry
-import AnalysisFormalization.Rosen.Screen
-import AnalysisFormalization.Rosen.Transport
+module
+
+public import AnalysisFormalization.Rosen.Geometry
+public import AnalysisFormalization.Rosen.Screen
+public import AnalysisFormalization.Rosen.Transport
+
+@[expose] public section
 
 /-! # Einstein curvature and the null-graph moment identity -/
 

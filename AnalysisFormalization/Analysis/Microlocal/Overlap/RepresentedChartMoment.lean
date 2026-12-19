@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedChartRicci
-import AnalysisFormalization.Analysis.Microlocal.RicciDensityNullMoment
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedChartRicci
+public import AnalysisFormalization.Analysis.Microlocal.RicciDensityNullMoment
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 600000

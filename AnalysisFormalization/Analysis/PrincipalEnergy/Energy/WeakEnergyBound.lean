@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.SymmetricEnergy
-import Mathlib.Tactic.Positivity
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.SymmetricEnergy
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

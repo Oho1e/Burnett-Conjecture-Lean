@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientOverlap
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchCutoffRatios
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientOverlap
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchCutoffRatios
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 150000

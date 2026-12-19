@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+
+@[expose] public section
 
 /-!
 # Physical multiplier form of the transported gradient

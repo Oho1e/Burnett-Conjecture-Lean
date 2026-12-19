@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartWeightedLocalAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedCompactFourierBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualScalarPrincipalEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartWeightedLocalAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedCompactFourierBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualScalarPrincipalEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetRawChartSections
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderProjectedRows
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetRawChartSections
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderProjectedRows
+
+@[expose] public section
 
 /-! Read chart compatibility from one first-order action on actual compact sections. -/
 set_option autoImplicit false

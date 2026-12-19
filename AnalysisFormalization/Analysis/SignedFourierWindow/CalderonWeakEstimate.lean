@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonEnergy
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBadSum
-import Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonEnergy
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBadSum
+public import Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
+
+@[expose] public section
 
 /-! # Distribution estimates for good and bad outputs -/
 

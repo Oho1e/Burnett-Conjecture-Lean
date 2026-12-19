@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformTensorPatch
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCubicActualGaugeAssembly
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorVertexLink
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhysicalPhaseRecombination
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleUniformTensorPatch
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformTensorPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCubicActualGaugeAssembly
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorVertexLink
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhysicalPhaseRecombination
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleUniformTensorPatch
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200

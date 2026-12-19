@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalMeasureZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalMeasureZero
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5000

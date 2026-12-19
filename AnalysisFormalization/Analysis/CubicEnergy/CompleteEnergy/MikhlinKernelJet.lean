@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.MikhlinProfileJet
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.MikhlinProfileJet
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

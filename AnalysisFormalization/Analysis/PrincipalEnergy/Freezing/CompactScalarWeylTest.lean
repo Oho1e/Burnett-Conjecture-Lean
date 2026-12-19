@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullTestConsumer
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullTestConsumer
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardActualThinSpectrum
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardActualThinSpectrum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6600

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFixedWindowFreezing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFixedWindowFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 

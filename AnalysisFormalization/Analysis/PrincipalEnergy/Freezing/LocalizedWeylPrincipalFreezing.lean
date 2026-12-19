@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingOrderZero
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullTestConsumer
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingOrderZero
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylFullTestConsumer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

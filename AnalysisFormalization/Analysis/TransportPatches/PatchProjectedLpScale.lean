@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
-import AnalysisFormalization.Analysis.TransportPatches.ActualPatchPhysicalGaugeLp
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
+public import AnalysisFormalization.Analysis.TransportPatches.ActualPatchPhysicalGaugeLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4400

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformFourierPatchEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylSymbolFreezeEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformFourierPatchEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

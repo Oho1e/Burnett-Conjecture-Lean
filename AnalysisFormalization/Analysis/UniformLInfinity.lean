@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Function.LpSpace.Basic
-import Mathlib.Topology.UniformSpace.UniformConvergence
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
+module
+
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.Topology.UniformSpace.UniformConvergence
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+
+@[expose] public section
 
 /-! # From uniform bounds to the norm of restricted L∞ -/
 

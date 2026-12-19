@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AngularDifferential
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AngularDifferential
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000
@@ -11,7 +15,7 @@ namespace AnalysisFormalization.A03
 open Filter MeasureTheory Metric AnalysisFormalization.RicciSymbol AnalysisFormalization.A02.FrequencySplit
 open scoped ContDiff ENNReal FourierTransform RealInnerProductSpace
 
-private theorem frequency_translate_temperate (q : E) :
+theorem ModulatedAngularActionAux.frequency_translate_temperate (q : E) :
     Function.HasTemperateGrowth (fun ξ : E => ξ - q) := by
   apply Function.HasTemperateGrowth.of_fderiv ?_ (differentiable_id.sub_const q)
     (k := 1) (C := 1 + ‖q‖)
@@ -26,7 +30,9 @@ private theorem frequency_translate_temperate (q : E) :
     rw [eq]
     exact Function.HasTemperateGrowth.const _
 
-private def translatedSpectrum (q : E) : SchwartzMap E ℂ →L[ℂ] SchwartzMap E ℂ :=
+open ModulatedAngularActionAux
+
+def ModulatedAngularActionAux.translatedSpectrum (q : E) : SchwartzMap E ℂ →L[ℂ] SchwartzMap E ℂ :=
   SchwartzMap.compCLM ℂ (frequency_translate_temperate q) ⟨1, 1 + ‖q‖, fun ξ => by
     have tri := norm_add_le (ξ - q) q
     rw [sub_add_cancel] at tri

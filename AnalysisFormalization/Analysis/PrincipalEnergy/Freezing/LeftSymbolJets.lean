@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalKernelAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalKernelAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

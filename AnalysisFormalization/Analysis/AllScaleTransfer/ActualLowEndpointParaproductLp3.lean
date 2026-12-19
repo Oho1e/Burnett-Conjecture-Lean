@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointWindowLp3
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowEndpointParaproduct
-import Mathlib.MeasureTheory.Function.Holder
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointWindowLp3
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowEndpointParaproduct
+public import Mathlib.MeasureTheory.Function.Holder
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000
@@ -17,8 +21,10 @@ open AnalysisFormalization.Analysis.CapFourier (radialBallBump)
 open AnalysisFormalization.A02.FrequencySplit.CMBilinearDual (schwartz_toLp_denseRange)
 open scoped ENNReal
 
-private abbrev p3 := ENNReal.ofReal (3 : ℝ)
-private abbrev p32 := (p3⁻¹ + p3⁻¹)⁻¹
+abbrev ActualLowEndpointParaproductLp3Aux.p3 := ENNReal.ofReal (3 : ℝ)
+open ActualLowEndpointParaproductLp3Aux
+
+abbrev ActualLowEndpointParaproductLp3Aux.p32 := (p3⁻¹ + p3⁻¹)⁻¹
 
 local instance : Fact (1 ≤ p3) := ⟨by norm_num⟩
 local instance : ENNReal.HolderTriple p3 p3 p32 := ENNReal.HolderTriple.of _ _
@@ -35,7 +41,7 @@ local instance : ENNReal.HolderConjugate p32 p3 := ⟨by
 
 local instance : Fact (1 ≤ p32) := ⟨ENNReal.HolderConjugate.one_le p32 p3⟩
 
-private def endpointCubicIntegral (f g w : EndpointLp3) : ℂ :=
+def ActualLowEndpointParaproductLp3Aux.endpointCubicIntegral (f g w : EndpointLp3) : ℂ :=
   let B := ContinuousLinearMap.mul ℂ ℂ
   (B.lpPairing volume p32 p3) ((B.holderL volume p3 p3 p32) f g) w
 
@@ -67,7 +73,7 @@ private theorem endpointCubic_integrable (f g w : EndpointLp3) :
 /-- Convert an integer radial scale to the window scale for the Fourier convention. -/
 def endpointScale (j : ℤ) : ℝ := (2 : ℝ)^(-j) * tau
 
-private theorem endpointScale_pos (j : ℤ) : 0 < endpointScale j :=
+theorem ActualLowEndpointParaproductLp3Aux.endpointScale_pos (j : ℤ) : 0 < endpointScale j :=
   mul_pos (by positivity) (mul_pos (by norm_num) Real.pi_pos)
 
 def endpointLowWindowLp3 (gap : ℕ) (j : ℤ) : EndpointLp3 →L[ℂ] EndpointLp3 :=

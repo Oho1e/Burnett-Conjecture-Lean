@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPlateauBaseWindow
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareWindowAssembly
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPlateauBaseWindow
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareWindowAssembly
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+
+@[expose] public section
 
 /-! Assemble the actual bounded receiving-chart operator across represented plateaus. -/
 

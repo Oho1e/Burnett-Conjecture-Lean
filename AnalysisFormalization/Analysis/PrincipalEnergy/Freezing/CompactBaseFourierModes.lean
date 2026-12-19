@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularRegularity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierReconstruction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
-import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
-import Mathlib.Analysis.Complex.Basic
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactBaseFourierModes
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularRegularity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierReconstruction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
+public import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
+public import Mathlib.Analysis.Complex.Basic
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactBaseFourierModes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

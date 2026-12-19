@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RealWindowCanceledKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairLinearity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.NearWaveletPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RealWindowCanceledKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairLinearity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.NearWaveletPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

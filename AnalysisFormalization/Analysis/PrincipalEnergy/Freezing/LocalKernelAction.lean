@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLocalization
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLocalization
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

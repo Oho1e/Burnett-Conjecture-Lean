@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.UniformOriginalThinCubicFamily
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.UniformOriginalThinCubicFamily
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5300
@@ -32,19 +36,21 @@ private theorem normalizedFrozenPhase_even (m : Tensor2) (ξ : E) :
     normalizedFrozenPhase m (-ξ) = normalizedFrozenPhase m ξ := by
   simp only [normalizedFrozenPhase, quadratic_neg, norm_neg]
 
-private def thinPhaseAngular (m : Tensor2) (wi wo : ℝ) (hm : WideScreenFrequencySmooth wi wo m)
+def ActualWardPhaseSchwartzAux.thinPhaseAngular (m : Tensor2) (wi wo : ℝ) (hm : WideScreenFrequencySmooth wi wo m)
     {η : ℝ} (hη : 0 < η) (i o : ℝ) : RealOrderedAngularMatrix where
   matrix ξ := normalizedFrozenPhase m ξ • (thinScreenAngular m wi wo hm hη i o).matrix ξ
   smooth k j := (normalizedFrozenPhase_contDiffOn m).mul ((thinScreenAngular m wi wo hm hη i o).smooth k j)
   degree t ht ξ := by rw [normalizedFrozenPhase_degreeZero m t ht ξ,
     (thinScreenAngular m wi wo hm hη i o).degree t ht ξ]
 
+open ActualWardPhaseSchwartzAux
+
 private theorem thinPhaseAngular_even (m : Tensor2) (wi wo : ℝ) (hm : WideScreenFrequencySmooth wi wo m)
     {η : ℝ} (hη : 0 < η) (i o : ℝ) (ξ : E) :
     (thinPhaseAngular m wi wo hm hη i o).matrix (-ξ) = (thinPhaseAngular m wi wo hm hη i o).matrix ξ := by
   simp only [thinPhaseAngular, normalizedFrozenPhase_even, thinScreenAngular_even]
 
-private def phaseMultiplierAfterThinScreen (m : Tensor2) (wi wo : ℝ)
+def ActualWardPhaseSchwartzAux.phaseMultiplierAfterThinScreen (m : Tensor2) (wi wo : ℝ)
     (hm : WideScreenFrequencySmooth wi wo m) {η : ℝ} (hη : 0 < η) (i o : ℝ) :
     ClassicalMatrixMultiplier OrderedPair :=
   (thinPhaseAngular m wi wo hm hη i o).afterOriginalProjection
@@ -82,7 +88,7 @@ private theorem phaseMultiplierAfterThinScreen_entry (m : Tensor2) (wi wo : ℝ)
     smul_eq_mul, Complex.ofReal_mul, mul_assoc, ← Finset.mul_sum]
   ring
 
-private theorem phaseMultiplierAfterThinScreen_hasTemperateGrowth
+theorem ActualWardPhaseSchwartzAux.phaseMultiplierAfterThinScreen_hasTemperateGrowth
     (m : Tensor2) (wi wo : ℝ) (hm : WideScreenFrequencySmooth wi wo m)
     {η : ℝ} (hη : 0 < η) (i o : ℝ) :
     ∀ k j, Function.HasTemperateGrowth

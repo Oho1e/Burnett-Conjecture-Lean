@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

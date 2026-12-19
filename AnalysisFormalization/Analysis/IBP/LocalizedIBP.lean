@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.IBP.CompactIBP
+module
+
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+
+@[expose] public section
 
 /-! # Localization of a directional derivative and a divergence -/
 
@@ -26,7 +30,7 @@ theorem integral_localized_directional {χ φ F : Space → ℝ}
       hcχ.mul_right.mul_right
   have dtest (x : Space) : fderiv ℝ (fun y => χ y * φ y) x v = fderiv ℝ χ x v * φ x + χ x * fderiv ℝ φ x v := by
     rw [fderiv_fun_mul (hχ.differentiable (by simp) x) (hφ.differentiable (by simp) x)]
-    simp only [ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply, smul_eq_mul]
+    simp only [add_apply, smul_apply, smul_eq_mul]
     ring
   calc
     _ = ∫ x, (χ x * φ x) * fderiv ℝ F x v := by

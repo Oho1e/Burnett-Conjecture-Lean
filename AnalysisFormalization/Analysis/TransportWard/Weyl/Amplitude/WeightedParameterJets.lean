@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

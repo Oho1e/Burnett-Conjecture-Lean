@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFixedWindowFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFixedWindowFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJointClassicalTransport
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralToLocal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJointClassicalTransport
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralMixing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalBilateralToLocal
+
+@[expose] public section
 
 /-! Keep the cutoff principal and its regularity in an actual chart transport. -/
 set_option autoImplicit false

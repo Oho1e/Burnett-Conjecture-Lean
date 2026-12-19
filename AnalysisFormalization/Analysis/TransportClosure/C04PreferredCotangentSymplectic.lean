@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.C04FixedCotangentSymplectic
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.C04FixedCotangentSymplectic
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+
+@[expose] public section
 
 /-! Compatibility with the actual preferred cotangent atlas. -/
 

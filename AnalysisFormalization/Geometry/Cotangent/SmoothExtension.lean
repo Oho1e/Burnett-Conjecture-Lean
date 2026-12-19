@@ -1,7 +1,13 @@
-import AnalysisFormalization.Geometry.Cotangent.Core
-import AnalysisFormalization.Geometry.Cotangent.LocalAngular
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Mathlib.Geometry.Manifold.VectorBundle.Hom
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.Core
+public import AnalysisFormalization.Geometry.Cotangent.LocalAngular
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+
+@[expose] public section
 
 set_option autoImplicit false
 

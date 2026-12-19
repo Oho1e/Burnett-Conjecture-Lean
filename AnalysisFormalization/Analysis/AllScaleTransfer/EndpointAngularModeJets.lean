@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+
+@[expose] public section
 
 /-! # Sphere derivative bounds for endpoint angular Fourier modes -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.RealChartFourierReflection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.RealChartFourierReflection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
+
+@[expose] public section
 
 /-! Reflection is a conjugating symmetry of the original chart covariance entries. -/
 set_option autoImplicit false

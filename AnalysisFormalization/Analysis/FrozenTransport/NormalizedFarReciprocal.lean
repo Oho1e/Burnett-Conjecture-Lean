@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.FarAngularPhase
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.FarAngularPhase
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3700

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCubicGeometry
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWeylRetestedPatchLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartOrderedPrincipalLimit
-import AnalysisFormalization.Analysis.TransportPatches.OriginalTransportPatchFamily
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCubicGeometry
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWeylRetestedPatchLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartOrderedPrincipalLimit
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalTransportPatchFamily
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 14000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchInputs
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchInputs
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
+
+@[expose] public section
 
 /-! The small windows include into their respective ambient round phase spaces. -/
 

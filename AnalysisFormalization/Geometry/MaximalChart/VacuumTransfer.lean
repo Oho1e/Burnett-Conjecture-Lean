@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.MaximalChart.CurvatureTransfer
-import AnalysisFormalization.Counterexamples.Bianchi.Geometry
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.CurvatureTransfer
+public import AnalysisFormalization.Counterexamples.Bianchi.Geometry
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

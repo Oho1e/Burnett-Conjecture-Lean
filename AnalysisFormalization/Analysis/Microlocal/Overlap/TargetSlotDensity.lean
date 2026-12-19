@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

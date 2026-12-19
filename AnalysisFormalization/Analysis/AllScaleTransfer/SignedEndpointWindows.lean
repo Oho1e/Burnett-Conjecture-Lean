@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -77,10 +81,12 @@ private theorem exists_capSignWindow_sphere_bound (α : ℝ) (sign : Bool) :
 def EndpointFiniteAnnulus (f : SchwartzMap E ℂ) : Prop :=
   ∃ a b : ℝ, 0 < a ∧ ∀ ξ, 𝓕 (f : E → ℂ) ξ ≠ 0 → a ≤ ‖ξ‖ ∧ ‖ξ‖ ≤ b
 
-private def signedEndpointSpectrum (α : ℝ) (sign : Bool) (f : SchwartzMap E ℂ) (ξ : E) : ℂ :=
+def SignedEndpointWindowsAux.signedEndpointSpectrum (α : ℝ) (sign : Bool) (f : SchwartzMap E ℂ) (ξ : E) : ℂ :=
   (capSignWindow α sign ξ : ℂ) * 𝓕 (f : E → ℂ) ξ
 
-private theorem signedEndpointSpectrum_smooth (α : ℝ) (sign : Bool)
+open SignedEndpointWindowsAux
+
+theorem SignedEndpointWindowsAux.signedEndpointSpectrum_smooth (α : ℝ) (sign : Bool)
     (f : SchwartzMap E ℂ) (hf : EndpointFiniteAnnulus f) :
     ContDiff ℝ ∞ (signedEndpointSpectrum α sign f) := by
   obtain ⟨a,_,ha,hann⟩ := hf
@@ -100,7 +106,7 @@ private theorem signedEndpointSpectrum_smooth (α : ℝ) (sign : Bool)
     exact (Complex.ofRealCLM.contDiff.contDiffAt.comp ξ hm).mul
       ((FourierTransform.fourierCLE ℂ (SchwartzMap E ℂ) f).smooth ⊤).contDiffAt
 
-private theorem signedEndpointSpectrum_compact (α : ℝ) (sign : Bool)
+theorem SignedEndpointWindowsAux.signedEndpointSpectrum_compact (α : ℝ) (sign : Bool)
     (f : SchwartzMap E ℂ) (hf : EndpointFiniteAnnulus f) :
     HasCompactSupport (signedEndpointSpectrum α sign f) := by
   obtain ⟨_,b,_,hann⟩ := hf

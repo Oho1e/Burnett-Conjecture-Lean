@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OriginalCubicFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OriginalCubicFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6900000

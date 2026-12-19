@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import Mathlib.LinearAlgebra.Multilinear.Curry
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import Mathlib.LinearAlgebra.Multilinear.Curry
+
+@[expose] public section
 
 /-! The intrinsic jet covariance tensor obtained by inserting the covector in both slots. -/
 

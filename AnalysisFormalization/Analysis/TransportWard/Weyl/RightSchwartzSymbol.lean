@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichFrequency
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichFrequency
+
+@[expose] public section
 
 /-! Exact right multiplication on the same physical left Fourier action. -/
 

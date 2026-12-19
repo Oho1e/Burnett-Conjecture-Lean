@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPhysicalKernelTransport
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPhysicalKernelTransport
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-! The same global bundle pairing gives finite separated chart kernel pairings. -/
 

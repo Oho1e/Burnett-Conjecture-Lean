@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.CommonFarGaugePatchBudget
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarSelectedGuard
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.CommonFarGaugePatchBudget
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarSelectedGuard
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

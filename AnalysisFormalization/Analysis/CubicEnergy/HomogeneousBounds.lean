@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSymbols
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSymbols
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

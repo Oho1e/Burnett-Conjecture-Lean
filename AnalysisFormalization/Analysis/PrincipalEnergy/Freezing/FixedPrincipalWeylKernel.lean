@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylOrderOneLimit
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylOrderOneLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

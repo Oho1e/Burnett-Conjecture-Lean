@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 /-! The exact connection and curvature constructions use the same ordered
 index contractions as F06. The quadratic Ricci correction is minus B. -/

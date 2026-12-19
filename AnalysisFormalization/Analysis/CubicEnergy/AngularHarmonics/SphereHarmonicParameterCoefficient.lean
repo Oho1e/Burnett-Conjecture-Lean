@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicAngularJets
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicAngularJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

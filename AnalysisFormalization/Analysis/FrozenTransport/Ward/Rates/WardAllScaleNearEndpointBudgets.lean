@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearPhysicalRatio
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionTrace
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearPhysicalRatio
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionTrace
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8200

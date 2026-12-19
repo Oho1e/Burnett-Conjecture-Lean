@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongChartRestriction
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongVacuum
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousProjectionWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongChartRestriction
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongVacuum
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousProjectionWeakDerivative
+
+@[expose] public section
 
 /-! Strong convergence in the Euclidean norm for charts contained in the open region. -/
 set_option autoImplicit false

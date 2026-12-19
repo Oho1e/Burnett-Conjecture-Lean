@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MatrixCommutatorBound
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffCommutatorPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MatrixCommutatorBound
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffCommutatorPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

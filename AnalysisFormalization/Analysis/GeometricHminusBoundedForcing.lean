@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.VacuumWeakRicci
-import AnalysisFormalization.Analysis.CompactRellich
-import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+module
+
+public import AnalysisFormalization.Analysis.VacuumWeakRicci
+public import AnalysisFormalization.Analysis.CompactRellich
+public import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option synthInstance.maxHeartbeats 200000

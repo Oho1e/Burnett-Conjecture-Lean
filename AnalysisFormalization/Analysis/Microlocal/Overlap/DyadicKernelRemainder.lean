@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

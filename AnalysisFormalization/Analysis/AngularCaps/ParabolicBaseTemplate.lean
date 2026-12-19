@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
+
+@[expose] public section
 
 /-! # Smooth base cap profiles with a finite list of neighbors -/
 
@@ -30,13 +34,15 @@ def parabolicBaseProfile {N : ℕ} (F : NullCoordinateMap) (a δ inner outer : �
     (parabolicAngularFactor F δ (3 / 4) 1 u nullAxis /
       regularizedAngularSum (parabolicBaseAngularSum F δ v u))
 
-private def forgetNeighbors {N : ℕ} (z : BaseCapProfileData N) : ParabolicProfileData := (z.1.1, z.2)
+def ParabolicBaseTemplateAux.forgetNeighbors {N : ℕ} (z : BaseCapProfileData N) : ParabolicProfileData := (z.1.1, z.2)
 
-private def baseCapFrequencyDomain (N : ℕ) : Set (BaseCapProfileData N) :=
+open ParabolicBaseTemplateAux
+
+def ParabolicBaseTemplateAux.baseCapFrequencyDomain (N : ℕ) : Set (BaseCapProfileData N) :=
   forgetNeighbors ⁻¹' parabolicEnlargedDomain ∩
     ⋂ i : Fin N, {z | z.1.1.1 (parabolicDilation z.1.1.2.2 (z.1.2 i).2) ≠ 0}
 
-private def profileDenominator {N : ℕ} (z : BaseCapProfileData N) : ℝ :=
+def ParabolicBaseTemplateAux.profileDenominator {N : ℕ} (z : BaseCapProfileData N) : ℝ :=
   regularizedAngularSum (parabolicBaseAngularSum z.1.1.1 z.1.1.2.2 z.1.2 z.2)
 
 def baseCapProfileDomain (N : ℕ) : Set (BaseCapProfileData N) :=

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.NestedPatchCutoffs
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedCoefficientDifference
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.NestedPatchCutoffs
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedCoefficientDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

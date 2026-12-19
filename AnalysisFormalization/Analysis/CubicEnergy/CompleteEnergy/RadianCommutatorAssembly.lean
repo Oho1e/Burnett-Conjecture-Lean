@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorSlots
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputPairing
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorSlots
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

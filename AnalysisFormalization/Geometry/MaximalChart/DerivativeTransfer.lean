@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.MaximalChart.ConnectionTransfer
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.ConnectionTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

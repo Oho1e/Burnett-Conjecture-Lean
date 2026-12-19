@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerPrincipal
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerPrincipal
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradientBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradientBound
+
+@[expose] public section
 
 /-! # Spectra of the angular and radial multiplier inputs -/
 

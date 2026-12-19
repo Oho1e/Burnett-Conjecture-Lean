@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

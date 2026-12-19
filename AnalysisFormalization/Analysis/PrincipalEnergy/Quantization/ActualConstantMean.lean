@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteMeasureMean
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteMeasureMean
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

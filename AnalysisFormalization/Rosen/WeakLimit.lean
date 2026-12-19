@@ -1,10 +1,14 @@
-import AnalysisFormalization.Rosen.Screen
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-import Mathlib.Analysis.Calculus.Deriv.Support
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.LinearAlgebra.Matrix.Trace
+module
+
+public import AnalysisFormalization.Rosen.Screen
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import Mathlib.Analysis.Calculus.Deriv.Support
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.LinearAlgebra.Matrix.Trace
+
+@[expose] public section
 
 /-! # Lower semicontinuity of the screen energy and the vacuum trace equation -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientGeometry
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientGeometry
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

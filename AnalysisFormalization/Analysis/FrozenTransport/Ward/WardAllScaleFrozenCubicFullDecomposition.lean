@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhysicalPhaseRecombination
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhysicalPhaseRecombination
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

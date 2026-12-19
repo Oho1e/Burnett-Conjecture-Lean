@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-! Smooth compact source cutoffs for every ordered receiving jet slot. -/
 

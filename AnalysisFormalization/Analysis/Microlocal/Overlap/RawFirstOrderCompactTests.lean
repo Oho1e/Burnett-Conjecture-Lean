@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderIntrinsicSymbol
-import Mathlib.Analysis.Calculus.BumpFunction.Basic
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderIntrinsicSymbol
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+
+@[expose] public section
 
 /-! Compactly supported tests suffice to read back the actual first-order symbol. -/
 set_option autoImplicit false

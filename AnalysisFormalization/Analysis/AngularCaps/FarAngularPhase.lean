@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
-import AnalysisFormalization.Analysis.AngularCaps.UniformLorentzAngle
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
+public import AnalysisFormalization.Analysis.AngularCaps.UniformLorentzAngle
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 600000

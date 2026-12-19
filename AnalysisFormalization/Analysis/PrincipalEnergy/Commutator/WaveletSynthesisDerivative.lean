@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzWaveletAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzWaveletAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

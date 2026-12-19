@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderJetTransition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderJetTransition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
+
+@[expose] public section
 
 /-! Actual ordered-coordinate symmetrization commutes with the chart change. -/
 set_option autoImplicit false

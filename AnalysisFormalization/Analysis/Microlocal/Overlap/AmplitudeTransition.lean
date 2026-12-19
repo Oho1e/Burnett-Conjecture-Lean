@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
-import Mathlib.LinearAlgebra.Matrix.Kronecker
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-!
 # Transforming the ordered components of an amplitude

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SmoothSymbolDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SmoothSymbolDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

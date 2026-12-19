@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ClassicalSymbolSmoothingAddition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalSmoothKernelCutoff
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetWindowAdmission
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ClassicalSymbolSmoothingAddition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalSmoothKernelCutoff
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetWindowAdmission
+
+@[expose] public section
 
 /-! Ordinary local classical expansions with smooth kernels for the same bundle operator. -/
 set_option autoImplicit false

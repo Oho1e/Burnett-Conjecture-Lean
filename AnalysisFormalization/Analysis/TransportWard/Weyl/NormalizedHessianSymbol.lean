@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.SymmetricFieldNormalization
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerPrincipal
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenKineticHessian
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.SymmetricFieldNormalization
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerPrincipal
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenKineticHessian
+
+@[expose] public section
 
 /-! The Fourier principal quadratic form of the same ΓΓ Euler derivative
 in the Euclidean orthonormal coordinates on symmetric fields. -/

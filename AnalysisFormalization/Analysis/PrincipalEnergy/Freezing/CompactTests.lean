@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalTestRecovery
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformRates
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalTestRecovery
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformRates
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

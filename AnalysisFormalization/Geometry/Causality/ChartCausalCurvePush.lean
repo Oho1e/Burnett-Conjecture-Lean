@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ChartCausalPushUp
-import Mathlib.Analysis.Calculus.Deriv.Mul
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartCausalPushUp
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5100000

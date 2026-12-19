@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioRemainderBudget
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioRemainderBudget
+
+@[expose] public section
 
 set_option autoImplicit false
 

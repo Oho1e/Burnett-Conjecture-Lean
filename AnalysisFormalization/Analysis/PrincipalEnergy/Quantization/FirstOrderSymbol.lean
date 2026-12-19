@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000

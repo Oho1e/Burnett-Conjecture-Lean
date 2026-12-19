@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartCompression
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartCompression
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+
+@[expose] public section
 
 /-! The near limit of the actual bundle form follows directly from its chart symbols. -/
 set_option autoImplicit false

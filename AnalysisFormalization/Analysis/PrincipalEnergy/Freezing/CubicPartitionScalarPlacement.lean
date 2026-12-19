@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

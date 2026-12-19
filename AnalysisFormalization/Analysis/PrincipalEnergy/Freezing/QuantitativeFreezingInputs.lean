@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HighFrequencyTailAtOne
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HighFrequencyTailCoordinates
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowAmplitudeBudgets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowOperatorGap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HighFrequencyTailAtOne
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HighFrequencyTailCoordinates
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowAmplitudeBudgets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowOperatorGap
+
+@[expose] public section
 
 set_option autoImplicit false
 

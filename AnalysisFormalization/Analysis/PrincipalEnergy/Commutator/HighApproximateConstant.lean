@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

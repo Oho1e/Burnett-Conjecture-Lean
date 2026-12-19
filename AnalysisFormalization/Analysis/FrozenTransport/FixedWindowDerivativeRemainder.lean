@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
-import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+module
+
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+public import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3600

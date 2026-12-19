@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientTaylorIntegrandJoint
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientTaylorIntegrandJoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 800000

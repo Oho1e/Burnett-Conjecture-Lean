@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowKernels
-import AnalysisFormalization.Analysis.SignedFourierWindow.HormanderBands
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowKernels
+public import AnalysisFormalization.Analysis.SignedFourierWindow.HormanderBands
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianSchwartzTrilinear
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import Mathlib.Analysis.Normed.Module.Multilinear.Curry
-import Mathlib.Analysis.Normed.Operator.Extend
-import Mathlib.MeasureTheory.Function.LpSpace.Complete
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianSchwartzTrilinear
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import Mathlib.Analysis.Normed.Module.Multilinear.Curry
+public import Mathlib.Analysis.Normed.Operator.Extend
+public import Mathlib.MeasureTheory.Function.LpSpace.Complete
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000
@@ -28,10 +32,12 @@ local instance : NormedSpace ℂ RadianLp3 := Lp.instNormedSpace
 abbrev RadianTrilinearLp3 :=
   RadianLp3 →L[ℂ] RadianLp3 →L[ℂ] RadianLp3 →L[ℂ] ℂ
 
-private def schwartzLp3 : SchwartzMap Space ℂ →L[ℂ] RadianLp3 :=
+def RadianTrilinearL3ExtensionAux.schwartzLp3 : SchwartzMap Space ℂ →L[ℂ] RadianLp3 :=
   SchwartzMap.toLpCLM ℂ ℂ (ENNReal.ofReal 3) volume
 
-private def schwartzLp3Range : Submodule ℂ RadianLp3 :=
+open RadianTrilinearL3ExtensionAux
+
+def RadianTrilinearL3ExtensionAux.schwartzLp3Range : Submodule ℂ RadianLp3 :=
   LinearMap.range schwartzLp3.toLinearMap
 
 local instance : NormedSpace ℂ schwartzLp3Range := Submodule.normedSpace schwartzLp3Range

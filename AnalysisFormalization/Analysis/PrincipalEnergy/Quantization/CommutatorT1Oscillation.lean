@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullApproximateConstant
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowActionSup
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighMeanOscillation
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullApproximateConstant
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowActionSup
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighMeanOscillation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000

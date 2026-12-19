@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Analysis.Microlocal.PositiveKernel
-import AnalysisFormalization.Algebra.RicciSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Analysis.Microlocal.PositiveKernel
+public import AnalysisFormalization.Algebra.RicciSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleScalarTestPlacements
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleOrderedVertex
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleScalarTestPlacements
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleOrderedVertex
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6800

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Phase
-import AnalysisFormalization.Algebra.HermitianScreen
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Phase
+public import AnalysisFormalization.Algebra.HermitianScreen
+
+@[expose] public section
 
 /-! Exact mixed Hermitian contraction of the weighted Einstein principal symbol. -/
 

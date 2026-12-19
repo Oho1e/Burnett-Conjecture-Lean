@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
+
+@[expose] public section
 
 /-! # Products of finite families of annular windows -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensityKernelTransport
-import AnalysisFormalization.Geometry.MetricJetNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensityKernelTransport
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

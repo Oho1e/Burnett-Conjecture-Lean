@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+
+@[expose] public section
 
 /-! # Schwartz factors for finite weighted integer radial windows -/
 
@@ -18,7 +22,9 @@ open scoped ENNReal FourierTransform
 
 private theorem tau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def windowScale (j : ℤ) : ℝ := tau * (2 : ℝ) ^ (-j)
+def WeightedIntegerRadialFactorAux.windowScale (j : ℤ) : ℝ := tau * (2 : ℝ) ^ (-j)
+
+open WeightedIntegerRadialFactorAux
 
 private theorem windowScale_pos (j : ℤ) : 0 < windowScale j :=
   mul_pos tau_pos (by positivity)

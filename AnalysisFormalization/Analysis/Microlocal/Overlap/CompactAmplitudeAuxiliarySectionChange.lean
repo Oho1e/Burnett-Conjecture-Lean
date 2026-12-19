@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeAuxiliarySectionChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeAuxiliarySectionChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

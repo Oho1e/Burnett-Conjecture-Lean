@@ -1,11 +1,15 @@
-import AnalysisFormalization.Counterexamples.Rosen.Kinetic
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.Topology.Algebra.Module.Equiv.Pi
-import Mathlib.Topology.ContinuousMap.CompactlySupported
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Kinetic
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Topology.Algebra.Module.Equiv.Pi
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+
+@[expose] public section
 
 /-! # Compact-test transport of the null momentum graph -/
 

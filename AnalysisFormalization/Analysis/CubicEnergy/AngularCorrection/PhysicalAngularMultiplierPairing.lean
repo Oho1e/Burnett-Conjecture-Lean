@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicActualMultiplier
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoffLp
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicActualMultiplier
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoffLp
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

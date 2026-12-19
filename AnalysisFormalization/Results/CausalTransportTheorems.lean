@@ -1,5 +1,9 @@
-import AnalysisFormalization.Results.CausalTransportStatements
-import AnalysisFormalization.Results.OriginalForwardKineticResult
+module
+
+public import AnalysisFormalization.Results.CausalTransportStatements
+public import AnalysisFormalization.Results.OriginalForwardKineticResult
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

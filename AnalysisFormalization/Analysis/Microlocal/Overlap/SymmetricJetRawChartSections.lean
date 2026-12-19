@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
+
+@[expose] public section
 
 /-! Realize unweighted compact coordinate tests as actual symmetric sections. -/
 set_option autoImplicit false

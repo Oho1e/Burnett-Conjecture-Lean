@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeSpectralAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeSpectralAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6300000
@@ -53,7 +57,7 @@ theorem radian_fourier_phase_neg_integral (u : SchwartzMap E ℂ) (ξ : E) :
   apply integral_congr_ae
   filter_upwards with y
   simp only [AnalysisFormalization.Microlocal.Overlap.baseFourierPhase,inner_neg_left,smul_eq_mul,real_inner_comm ξ y]
-  congr 3; ring
+  congr 3; ring_nf
 
 private theorem radian_amplitude_physical_inner
     (F : E → E → E → ℂ) (w : E → ℝ) (H : RadianAmplitudeFourierBounds F w)

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MatchingCutoffDensityPairings
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactInteriorEntryMeasures
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MatchingCutoffDensityPairings
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactInteriorEntryMeasures
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

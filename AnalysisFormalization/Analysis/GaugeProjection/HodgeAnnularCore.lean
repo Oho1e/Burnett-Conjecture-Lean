@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

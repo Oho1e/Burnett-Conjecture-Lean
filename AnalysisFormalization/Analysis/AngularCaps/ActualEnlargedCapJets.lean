@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+
+@[expose] public section
 
 /-! # Derivative estimates for actual enlarged cap multipliers -/
 

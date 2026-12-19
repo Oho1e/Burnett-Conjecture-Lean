@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputs
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSpectrum
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputs
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSpectrum
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+
+@[expose] public section
 
 /-! # A linear multiplier acting at the bilinear output frequency -/
 

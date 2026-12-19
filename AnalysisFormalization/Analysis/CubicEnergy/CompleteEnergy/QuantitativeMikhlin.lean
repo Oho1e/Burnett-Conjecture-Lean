@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowLp
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinIntersection
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowLp
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinIntersection
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

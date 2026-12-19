@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

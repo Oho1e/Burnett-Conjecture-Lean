@@ -1,10 +1,14 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SymbolProduct
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Calculus.SmoothSeries
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SymbolProduct
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Calculus.SmoothSeries
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -215,12 +219,14 @@ def boundedRadialCore (s : ℝ) : BoundedSymbol E where
     rw [Complex.norm_real, Real.norm_of_nonneg (radialCore_nonneg _)]
     exact radialCore_le_one _
 
-private def unitSymbol : BoundedSymbol E where
+def DyadicKernelAux.unitSymbol : BoundedSymbol E where
   toFun := fun _ => 1
   measurable := aestronglyMeasurable_const
   bound := 1
   bound_nonneg := zero_le_one
   norm_le := by simp
+
+open DyadicKernelAux
 
 /-- The original angular multiplier with one fixed smooth infrared cutoff. -/
 def normalizedAngularSymbol (m : BoundedSymbol E) : BoundedSymbol E :=
@@ -264,6 +270,8 @@ noncomputable section
 
 namespace AnalysisFormalization.Microlocal.AngularDyadicKernel
 
+open DyadicKernelAux
+
 open Filter Finset
 open scoped Topology BigOperators
 
@@ -271,7 +279,7 @@ private theorem scale_pos (j : ℕ) : 0 < dyadicScale j := by
   unfold dyadicScale
   positivity
 
-private theorem first_large_scale_exists (r : ℝ) (hr : 0 < r) :
+theorem DyadicKernelAux.first_large_scale_exists (r : ℝ) (hr : 0 < r) :
     ∃ J : ℕ, 1 ≤ dyadicScale J * r := by
   have h : ∀ᶠ J : ℕ in atTop, r⁻¹ ≤ (2 : ℝ) ^ J :=
     (tendsto_pow_atTop_atTop_of_one_lt (by norm_num : (1 : ℝ) < 2)).eventually
@@ -589,12 +597,14 @@ noncomputable section
 
 namespace AnalysisFormalization.Microlocal.AngularDyadicKernel
 
+open DyadicKernelAux
+
 open MeasureTheory Filter Set AnalysisFormalization.Fourier
 open AnalysisFormalization.Microlocal.AngularCommutator
   (DegreeZero fourier_mul_inverse_eq_integral fourierL2Equiv_symm_eq_inverse_ae_of_integrable)
 open scoped FourierTransform InnerProduct ContDiff Topology BigOperators
 
-private def dilationEquiv (s : ℝ) (hs : s ≠ 0) : E ≃L[ℝ] E where
+def DyadicKernelAux.dilationEquiv (s : ℝ) (hs : s ≠ 0) : E ≃L[ℝ] E where
   toLinearEquiv :=
     { toFun := fun x => s • x
       invFun := fun x => s⁻¹ • x
@@ -605,7 +615,7 @@ private def dilationEquiv (s : ℝ) (hs : s ≠ 0) : E ≃L[ℝ] E where
   continuous_toFun := (s • ContinuousLinearMap.id ℝ E).continuous
   continuous_invFun := (s⁻¹ • ContinuousLinearMap.id ℝ E).continuous
 
-private def shellFrequencySchwartz (m : BoundedSymbol E)
+def DyadicKernelAux.shellFrequencySchwartz (m : BoundedSymbol E)
     (hm : ContDiffOn ℝ ∞ (m : E → ℂ) ({0}ᶜ : Set E)) (j : ℕ) : SchwartzMap E ℂ :=
   SchwartzMap.compCLMOfContinuousLinearEquiv ℂ
     (dilationEquiv (dyadicScale j)⁻¹ (by unfold dyadicScale; positivity)) (annularSchwartz m hm)

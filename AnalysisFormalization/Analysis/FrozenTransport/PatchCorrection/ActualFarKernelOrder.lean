@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualFarHighAdjoint
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualFarHighAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

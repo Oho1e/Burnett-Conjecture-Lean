@@ -1,7 +1,11 @@
-import AnalysisFormalization.Algebra.RealPolarization
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
+module
+
+public import AnalysisFormalization.Algebra.RealPolarization
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 noncomputable section
 

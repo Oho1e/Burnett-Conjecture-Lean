@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletDyadicSquare
-import Mathlib.MeasureTheory.Covering.Vitali
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletDyadicSquare
+public import Mathlib.MeasureTheory.Covering.Vitali
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

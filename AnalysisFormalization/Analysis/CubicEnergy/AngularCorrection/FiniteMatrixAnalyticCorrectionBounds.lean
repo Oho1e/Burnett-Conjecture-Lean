@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -12,10 +16,12 @@ open scoped ComplexConjugate ContDiff ENNReal NNReal BigOperators
 local instance finiteMatrixCorrectionOneLeTwo : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance finiteMatrixCorrectionOneLeFour : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev lp4 (u : Test) : ℝ := ‖u.toLp 4 volume‖
-private abbrev grad4 (u : Test) : ℝ := schwartzGradientNorm 4 u
+abbrev FiniteMatrixAnalyticCorrectionBoundsAux.Test := SchwartzMap E ℂ
+open FiniteMatrixAnalyticCorrectionBoundsAux
+
+abbrev FiniteMatrixAnalyticCorrectionBoundsAux.LP2 := FirstOrderLp 2
+abbrev FiniteMatrixAnalyticCorrectionBoundsAux.lp4 (u : Test) : ℝ := ‖u.toLp 4 volume‖
+abbrev FiniteMatrixAnalyticCorrectionBoundsAux.grad4 (u : Test) : ℝ := schwartzGradientNorm 4 u
 
 variable {L I J : Type*} [Fintype L] [Fintype I] [Fintype J]
 

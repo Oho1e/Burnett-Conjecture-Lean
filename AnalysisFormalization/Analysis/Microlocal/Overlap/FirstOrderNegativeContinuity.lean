@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+
+@[expose] public section
 
 /-! A smooth first-order row maps a strongly vanishing L² error to a strongly vanishing negative-energy error. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedMeasureZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedMeasureZero
+
+@[expose] public section
 
 /-! A nonnegative integrated projected energy detects exactly its positive-weight window. -/
 set_option autoImplicit false

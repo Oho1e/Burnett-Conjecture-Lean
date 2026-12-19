@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalScalarSymbolFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalScalarSymbolFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

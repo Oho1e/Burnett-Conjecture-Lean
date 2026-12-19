@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalQuadraticTheorem
-import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
-import AnalysisFormalization.Analysis.TransportClosure.ActualTransportRepresentation
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalQuadraticTheorem
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
+public import AnalysisFormalization.Analysis.TransportClosure.ActualTransportRepresentation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6300000

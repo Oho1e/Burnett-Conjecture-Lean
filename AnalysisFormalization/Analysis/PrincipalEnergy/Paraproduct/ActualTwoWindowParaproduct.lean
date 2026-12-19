@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductConstantTruncations
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.WaveletSynthesis
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualParaproduct
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductConstantTruncations
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.WaveletSynthesis
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualParaproduct
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedModeEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianSkewDifferentiation
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Topology.Algebra.InfiniteSum.Module
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedModeEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianSkewDifferentiation
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Topology.Algebra.InfiniteSum.Module
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1850000

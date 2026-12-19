@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

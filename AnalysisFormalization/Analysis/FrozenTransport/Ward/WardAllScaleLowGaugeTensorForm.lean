@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePatch
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6700
@@ -15,7 +19,9 @@ open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open AnalysisFormalization.C03 (ProjectedPatchLpBounds projectedGaugeComplement)
 open scoped ContDiff Topology
 
-private abbrev WardOrderedTriple := OrderedPair × OrderedPair × OrderedPair
+abbrev WardAllScaleLowGaugeTensorFormAux.WardOrderedTriple := OrderedPair × OrderedPair × OrderedPair
+
+open WardAllScaleLowGaugeTensorFormAux
 
 /-- The original two-frequency integral of the recombined tensor weight. -/
 def wardLowGaugeMiddleTensorForm (ϑ : ℝ → ℝ) (κ : ℝ) (m : Tensor2) (w : ℝ) (a : E → ℝ)

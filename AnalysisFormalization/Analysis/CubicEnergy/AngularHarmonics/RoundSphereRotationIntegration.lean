@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereRotations
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereRotations
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

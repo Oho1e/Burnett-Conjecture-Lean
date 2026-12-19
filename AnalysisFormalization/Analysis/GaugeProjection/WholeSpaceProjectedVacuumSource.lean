@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceBound
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceBound
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

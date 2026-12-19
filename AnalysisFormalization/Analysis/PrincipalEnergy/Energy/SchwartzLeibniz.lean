@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.LeibnizEnergyBound
-import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
-import Mathlib.Analysis.Calculus.FDeriv.CompCLM
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-import Mathlib.MeasureTheory.Function.L2Space
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.LeibnizEnergyBound
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import Mathlib.MeasureTheory.Function.L2Space
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

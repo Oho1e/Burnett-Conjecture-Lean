@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignAverage
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignAverage
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+
+@[expose] public section
 
 /-! # A finite signed sum of the individual annular convolutions -/
 

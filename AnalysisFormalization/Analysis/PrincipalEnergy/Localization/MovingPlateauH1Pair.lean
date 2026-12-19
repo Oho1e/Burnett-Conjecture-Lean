@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

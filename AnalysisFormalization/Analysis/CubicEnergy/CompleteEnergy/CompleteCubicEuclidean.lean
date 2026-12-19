@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.EuclideanFieldGradient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.EuclideanFieldGradient
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

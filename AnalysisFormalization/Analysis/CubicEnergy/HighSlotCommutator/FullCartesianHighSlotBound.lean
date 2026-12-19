@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianNarrowHighSum
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianInfraredKernel
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianNarrowHighSum
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianInfraredKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

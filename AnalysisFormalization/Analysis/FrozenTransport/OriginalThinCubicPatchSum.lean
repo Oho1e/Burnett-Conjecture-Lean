@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFamily
-import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFamily
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4000

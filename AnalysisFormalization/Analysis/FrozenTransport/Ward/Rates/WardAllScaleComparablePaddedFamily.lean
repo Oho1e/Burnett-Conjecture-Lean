@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200
@@ -28,8 +32,10 @@ theorem wardComparableSymbol_eq (ϑ : ℝ → ℝ) (κ : ℝ) (F : Joint → ℂ
     wardComparableSymbol ϑ κ F x = (comparableSlotWeight ϑ κ x.1 x.2 (wardSignedThird x) : ℂ) *
       wardExtendedTriadSymbol F x := rfl
 
-private def wardComparableBump (κ : ℝ) (p : E) : ℝ :=
+def WardAllScaleComparablePaddedFamilyAux.wardComparableBump (κ : ℝ) (p : E) : ℝ :=
   1 - descendingProfile (κ^2 / 64) (κ^2 / 16) (‖p‖^2)
+
+open WardAllScaleComparablePaddedFamilyAux
 
 theorem wardComparableBump_smooth (κ : ℝ) : ContDiff ℝ ∞ (wardComparableBump κ) :=
   contDiff_const.sub ((descendingProfile_contDiff _ _).comp (contDiff_norm_sq ℝ))

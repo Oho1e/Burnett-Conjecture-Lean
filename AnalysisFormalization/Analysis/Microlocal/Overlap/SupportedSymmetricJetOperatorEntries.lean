@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetActualLocalSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetOverlapWeights
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetActualLocalSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetOverlapWeights
+
+@[expose] public section
 
 /-! The mixed chart identity needs agreement only on the two compact test windows. -/
 set_option autoImplicit false

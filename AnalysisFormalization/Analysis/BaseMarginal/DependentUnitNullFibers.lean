@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularPointwiseMoments
-import Mathlib.MeasureTheory.Measure.GiryMonad
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularPointwiseMoments
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+
+@[expose] public section
 
 /-! Positive angular measures on the actual dependent unit null fibers. -/
 

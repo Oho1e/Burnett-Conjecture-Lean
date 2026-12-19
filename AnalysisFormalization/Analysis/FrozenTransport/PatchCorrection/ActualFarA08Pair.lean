@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualFarHighAdjoint
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.OriginalAngularExpansion
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualFarHighAdjoint
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.OriginalAngularExpansion
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

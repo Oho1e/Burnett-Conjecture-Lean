@@ -1,7 +1,11 @@
-import AnalysisFormalization.Counterexamples.HarmonicShear.Bounds
-import AnalysisFormalization.Results.MinkowskiCausalCone
-import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalPaths
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+module
+
+public import AnalysisFormalization.Counterexamples.HarmonicShear.Bounds
+public import AnalysisFormalization.Results.MinkowskiCausalCone
+public import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalPaths
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+
+@[expose] public section
 
 set_option autoImplicit false
 

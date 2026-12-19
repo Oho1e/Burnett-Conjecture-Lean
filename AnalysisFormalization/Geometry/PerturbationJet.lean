@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ConnectionError
+module
+
+public import AnalysisFormalization.Geometry.ConnectionError
+
+@[expose] public section
 
 /-! # Covariant perturbation jets from coordinate first derivatives -/
 
@@ -58,7 +62,7 @@ def backgroundConnectionOn (K : Set CoordinateSpace)
     (hn₀ : ∀ x ∈ K, (g₀ x).Nondegenerate) {x : CoordinateSpace} (hx : x ∈ K) :
     backgroundConnectionOn K g₀ hn₀ x = metricConnection g₀ x (hn₀ x hx) := by
   classical
-  exact dif_pos hx
+  exact dite_eq_left hx
 
 theorem exists_pos_bound_backgroundConnection (K : Set CoordinateSpace)
     (g₀ : CoordinateSpace → LinearMap.BilinForm ℝ CoordinateSpace)

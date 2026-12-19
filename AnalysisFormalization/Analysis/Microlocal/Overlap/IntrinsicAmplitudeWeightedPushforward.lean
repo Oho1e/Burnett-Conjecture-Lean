@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAmplitudeAuxiliaryPair
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAmplitudeAuxiliaryPair
+
+@[expose] public section
 
 /-! The weighted change of section for the amplitude covariance, tested
 linearly in the actual fiber over the unchanged physical base. -/

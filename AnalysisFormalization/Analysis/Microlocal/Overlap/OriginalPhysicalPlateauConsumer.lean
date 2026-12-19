@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalNormalizedEntryFromPlateau
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauTests
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalNormalizedEntryFromPlateau
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauTests
+
+@[expose] public section
 
 /-! Apply the physical scalar contraction to the original overlapping chart witnesses. -/
 

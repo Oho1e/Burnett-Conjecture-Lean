@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedSchwartzWindow
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedSchwartzWindow
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -48,8 +52,10 @@ theorem fixedRadianProfile_Lp (a : SchwartzMap E ℂ) (areal : ∀ ξ, ((a ξ).r
   rw [fixedRadianProfile_action a areal f]
   exact ⟨(fixedSchwartzFourierAction a f).memLp _ _, bound f⟩
 
-private def fixedRadianCoordinate (j : Index) : E →L[ℝ] ℂ :=
+def FixedInfraredAux.fixedRadianCoordinate (j : Index) : E →L[ℝ] ℂ :=
   Complex.ofRealCLM.comp (tau • EuclideanSpace.proj (𝕜 := ℝ) j)
+
+open FixedInfraredAux
 
 /-- In normalized frequencies the symbol for the fixed, smoothed coordinate
 derivative is exactly `(2π ξ_j) a(ξ)`. -/

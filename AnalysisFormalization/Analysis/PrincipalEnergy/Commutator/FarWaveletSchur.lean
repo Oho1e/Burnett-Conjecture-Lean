@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarWaveletPair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarWaveletPair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

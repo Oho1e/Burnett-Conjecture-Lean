@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactWaveletLocalization
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactWaveletLocalization
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

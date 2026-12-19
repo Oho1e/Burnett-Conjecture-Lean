@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

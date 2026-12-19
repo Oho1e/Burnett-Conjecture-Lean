@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedKernelBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CenteredWaveletPackets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedKernelBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

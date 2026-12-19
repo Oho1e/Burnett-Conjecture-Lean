@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearLimit
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormJoint
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearLimit
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormJoint
+
+@[expose] public section
 
 /-! # A finite sphere jet controls the full trilinear pairing -/
 

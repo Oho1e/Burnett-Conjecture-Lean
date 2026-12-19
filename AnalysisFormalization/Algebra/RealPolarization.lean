@@ -1,6 +1,10 @@
-import AnalysisFormalization.Algebra.NullQuadratic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Abel
+module
+
+public import AnalysisFormalization.Algebra.NullQuadratic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 noncomputable section
 

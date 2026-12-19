@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakType
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonFiniteKernel
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakType
+
+@[expose] public section
 
 /-! # A uniform weak type bound for signed finite window sums -/
 

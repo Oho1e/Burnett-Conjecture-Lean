@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
-import AnalysisFormalization.Algebra.HermitianScreen
-import Mathlib.Basic.Complex.BigOperators
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+public import AnalysisFormalization.Algebra.HermitianScreen
+public import Mathlib.Basic.Complex.BigOperators
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

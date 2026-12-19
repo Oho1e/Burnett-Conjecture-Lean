@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFixedJointScreen
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFixedJointScreen
+
+@[expose] public section
 
 set_option autoImplicit false
 

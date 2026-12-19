@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import AnalysisFormalization.Geometry.ConnectionCoordinateChange
-import AnalysisFormalization.Geometry.ManifoldTensorNorm
+module
+
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import AnalysisFormalization.Geometry.ConnectionCoordinateChange
+public import AnalysisFormalization.Geometry.ManifoldTensorNorm
+
+@[expose] public section
 
 /-!
 # Actual first metric jets under a smooth nonlinear chart transition

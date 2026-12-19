@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SpherePolynomialLaplacian
-import Mathlib.Data.Sym.Card
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SpherePolynomialLaplacian
+public import Mathlib.Data.Sym.Card
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000
@@ -17,11 +21,13 @@ abbrev SphereHomogeneous (d : ℕ) :=
 
 abbrev SphereMonomialIndex (d : ℕ) := {s : Fin 4 →₀ ℕ // s.degree = d}
 
-private def sphereMonomialIndexEquivSym (d : ℕ) : SphereMonomialIndex d ≃ Sym (Fin 4) d where
+def SphereHomogeneousMonomialBasisAux.sphereMonomialIndexEquivSym (d : ℕ) : SphereMonomialIndex d ≃ Sym (Fin 4) d where
   toFun m := ⟨Finsupp.toMultiset m.val, (Finsupp.card_toMultiset _).trans m.property⟩
   invFun s := ⟨Multiset.toFinsupp s.val, (Multiset.toFinsupp_sum_eq s.val).trans s.property⟩
   left_inv m := Subtype.ext (Finsupp.toMultiset_toFinsupp m.val)
   right_inv s := Subtype.ext (Multiset.toFinsupp_toMultiset s.val)
+
+open SphereHomogeneousMonomialBasisAux
 
 instance sphereMonomialIndexFintype (d : ℕ) : Fintype (SphereMonomialIndex d) :=
   Fintype.ofEquiv (Sym (Fin 4) d) (sphereMonomialIndexEquivSym d).symm

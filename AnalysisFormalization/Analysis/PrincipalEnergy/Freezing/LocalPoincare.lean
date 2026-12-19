@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.BallLineIntegral
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
-import Mathlib.MeasureTheory.Integral.MeanInequalities
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.BallLineIntegral
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+public import Mathlib.MeasureTheory.Integral.MeanInequalities
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

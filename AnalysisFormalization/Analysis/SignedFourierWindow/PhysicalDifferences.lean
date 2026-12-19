@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelTranslation
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelTranslation
+
+@[expose] public section
 
 /-! # Translation bounds for physically scaled kernels -/
 

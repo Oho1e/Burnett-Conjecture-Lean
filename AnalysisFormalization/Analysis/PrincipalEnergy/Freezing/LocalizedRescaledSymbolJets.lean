@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledDifferenceJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.NestedPatchCutoffs
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledDifferenceJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.NestedPatchCutoffs
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

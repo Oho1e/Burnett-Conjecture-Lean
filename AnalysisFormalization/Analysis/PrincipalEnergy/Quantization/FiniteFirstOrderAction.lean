@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

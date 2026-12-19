@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalSchwartzCoefficients
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalSchwartzCoefficients
+
+@[expose] public section
 
 /-! Actual chart density coefficients on one common compact plateau. -/
 

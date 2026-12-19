@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorAssembly
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleRawTrilinear
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowLieTrilinear
-import Mathlib.LinearAlgebra.Multilinear.Curry
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorAssembly
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleRawTrilinear
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowLieTrilinear
+public import Mathlib.LinearAlgebra.Multilinear.Curry
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7800

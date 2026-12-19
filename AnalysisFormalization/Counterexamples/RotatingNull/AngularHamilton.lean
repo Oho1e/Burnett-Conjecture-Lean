@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.MinkowskiNull
-import AnalysisFormalization.Analysis.Cubic.Explicit
+module
+
+public import AnalysisFormalization.Algebra.MinkowskiNull
+public import AnalysisFormalization.Analysis.Cubic.Explicit
+
+@[expose] public section
 
 /-! # A homogeneous angular test for the flat null Hamiltonian -/
 
@@ -141,7 +145,7 @@ theorem flatHamilton_separated (φ : CubicExplicit.Space → ℝ)
       ∑ i, raiseCovector NullScreen.minkowskiInverse ξ i * D i φ x := by
   unfold flatHamilton separatedTest D
   rw [fderiv_mul_const (hf x)]
-  simp only [ContinuousLinearMap.smul_apply, smul_eq_mul, Finset.mul_sum]
+  simp only [smul_apply, smul_eq_mul, Finset.mul_sum]
   exact Finset.sum_congr rfl (fun i _ => by ring)
 
 theorem flatHamilton_separated_coordinates (φ : CubicExplicit.Space → ℝ)

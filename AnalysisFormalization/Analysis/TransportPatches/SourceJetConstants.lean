@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.LocalizedSourceScale
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.LocalizedSourceScale
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
+
+@[expose] public section
 
 /-! Uniform constants for the fixed-background and gauge parts of the
 actual localized source, independent of the patch cutoff. -/

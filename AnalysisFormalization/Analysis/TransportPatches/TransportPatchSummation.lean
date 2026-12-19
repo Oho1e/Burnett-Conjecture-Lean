@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.TransportNumericalLimit
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.TransportNumericalLimit
+
+@[expose] public section
 
 /-! Taking the sequence limit in the full residual after fixed-parameter
 patch summation. The individual signed patch terms need only upper bounds. -/

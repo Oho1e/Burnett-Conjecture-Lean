@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.BaseMarginal.OriginalBaseMarginalPointwiseAssembly
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.OriginalBaseMarginalPointwiseAssembly
+
+@[expose] public section
 
 /-! Vanishing of the fixed physical measure gives pointwise vacuum on the open base set. -/
 

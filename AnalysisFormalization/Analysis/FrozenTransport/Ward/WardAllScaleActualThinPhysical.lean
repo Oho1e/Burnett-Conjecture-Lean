@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinTransversality
-import AnalysisFormalization.Analysis.FrozenScreen.Constraints
-import AnalysisFormalization.Analysis.FrozenScreen.Phase
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinTransversality
+public import AnalysisFormalization.Analysis.FrozenScreen.Constraints
+public import AnalysisFormalization.Analysis.FrozenScreen.Phase
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

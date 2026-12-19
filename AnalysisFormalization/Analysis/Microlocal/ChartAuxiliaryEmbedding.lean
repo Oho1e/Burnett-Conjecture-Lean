@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 

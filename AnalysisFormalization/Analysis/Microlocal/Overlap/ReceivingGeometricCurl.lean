@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantCurl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantCurl
+
+@[expose] public section
 
 /-! The chart row of the localized geometric covariant curl includes all
 three connection corrections in each of its two differentiations. -/
@@ -27,14 +31,16 @@ local notation "E" => CoordinateSpace
 
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace E M] [IsManifold Model ∞ M]
 
-private def tensorSlot (k : JetSlot) : Fin 3 → Index := ![k.1, k.2.1, k.2.2]
+def ReceivingGeometricCurlAux.tensorSlot (k : JetSlot) : Fin 3 → Index := ![k.1, k.2.1, k.2.2]
 
-private def replaceTensorSlot (k : JetSlot) (l : Index) : Fin 3 → JetSlot :=
+open ReceivingGeometricCurlAux
+
+def ReceivingGeometricCurlAux.replaceTensorSlot (k : JetSlot) (l : Index) : Fin 3 → JetSlot :=
   ![(l, k.2), (k.1, l, k.2.2), (k.1, k.2.1, l)]
 
-private def curlDerivativeIndex (s : CurlSlot) : Fin 2 → Index := ![s.1, s.2.1]
+def ReceivingGeometricCurlAux.curlDerivativeIndex (s : CurlSlot) : Fin 2 → Index := ![s.1, s.2.1]
 
-private def curlConnectionSign : Fin 2 → ℝ := ![-1, 1]
+def ReceivingGeometricCurlAux.curlConnectionSign : Fin 2 → ℝ := ![-1, 1]
 
 abbrev CurlConnectionTerm := Fin 2 × (Fin 3 × Index)
 

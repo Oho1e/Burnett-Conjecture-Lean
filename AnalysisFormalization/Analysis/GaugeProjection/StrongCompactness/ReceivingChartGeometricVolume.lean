@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+
+@[expose] public section
 
 /-! The original geometric volume in an arbitrary compatible receiving chart. -/
 

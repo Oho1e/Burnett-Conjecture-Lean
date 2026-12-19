@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixAnnularBound
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixAnnularApproximation
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixAnnularBound
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixAnnularApproximation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

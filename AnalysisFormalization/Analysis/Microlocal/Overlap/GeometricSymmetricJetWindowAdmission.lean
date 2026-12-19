@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetChartAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalSymmetricJetForm
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GeometricSymmetricJetChartAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WindowedClassicalSymmetricJetForm
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactLeftClassicalOperator
+
+@[expose] public section
 
 /-! Admit the ordinary pointwise chart representations of one geometric
 operator to the compact-window defect-test interface. -/

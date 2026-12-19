@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Hamilton
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CotangentHomeomorph
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Hamilton
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CotangentHomeomorph
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

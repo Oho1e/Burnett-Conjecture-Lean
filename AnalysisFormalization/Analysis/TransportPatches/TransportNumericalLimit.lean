@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import Mathlib.Topology.Order.LeftRightNhds
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+public import Mathlib.Topology.Order.LeftRightNhds
+
+@[expose] public section
 
 /-! The two auxiliary limits in the original transport estimate. -/
 set_option autoImplicit false

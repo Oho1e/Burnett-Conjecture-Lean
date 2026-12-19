@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
+
+@[expose] public section
 
 set_option autoImplicit false
 

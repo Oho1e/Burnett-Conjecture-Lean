@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.CoefficientCutoff
-import AnalysisFormalization.Analysis.GaugeProjection.SmoothLipschitzApproximation
-import AnalysisFormalization.Analysis.Sobolev.SchwartzHminusDual
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.CoefficientCutoff
+public import AnalysisFormalization.Analysis.GaugeProjection.SmoothLipschitzApproximation
+public import AnalysisFormalization.Analysis.Sobolev.SchwartzHminusDual
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

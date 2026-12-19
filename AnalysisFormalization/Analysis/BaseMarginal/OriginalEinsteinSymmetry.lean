@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.BaseMarginal.SmoothTests
-import AnalysisFormalization.Analysis.ScalarCurvatureFromMoments
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.SmoothTests
+public import AnalysisFormalization.Analysis.ScalarCurvatureFromMoments
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+
+@[expose] public section
 
 /-! Symmetry of the original Einstein tensor via the original weak Ricci identification. -/
 set_option autoImplicit false

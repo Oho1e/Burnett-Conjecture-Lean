@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotFixedTest
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotFixedTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

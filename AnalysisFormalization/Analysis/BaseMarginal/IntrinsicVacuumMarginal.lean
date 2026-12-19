@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+
+@[expose] public section
 
 /-! Absolute continuity and the restriction to an open vacuum region. -/
 set_option autoImplicit false

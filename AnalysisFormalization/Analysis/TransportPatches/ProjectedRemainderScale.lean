@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.QuantitativeSourceRemainder
-import AnalysisFormalization.Analysis.TransportPatches.ProjectedSourcePatchMeasure
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.QuantitativeSourceRemainder
+public import AnalysisFormalization.Analysis.TransportPatches.ProjectedSourcePatchMeasure
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+
+@[expose] public section
 
 /-! The exact C03 cutoff losses applied to the full-space projected raw
 source, with the outer patch measure kept explicit. -/

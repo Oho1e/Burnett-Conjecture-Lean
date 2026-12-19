@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchIntegralLpBound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchIntegralLpBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1750000

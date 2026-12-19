@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeTorusCoefficients
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeTorusCoefficients
+
+@[expose] public section
 
 /-! # Fourier reconstruction on the joint frequency box -/
 

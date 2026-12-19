@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudeBasisPositivity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudeBasisPositivity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

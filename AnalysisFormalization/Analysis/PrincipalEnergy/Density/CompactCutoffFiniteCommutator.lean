@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactFieldTransfer
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactFieldTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000

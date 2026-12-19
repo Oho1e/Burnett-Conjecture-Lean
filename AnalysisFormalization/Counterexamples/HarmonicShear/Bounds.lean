@@ -1,13 +1,17 @@
-import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
-import AnalysisFormalization.Counterexamples.HarmonicShear.L2
-import AnalysisFormalization.Counterexamples.HarmonicShear.EuclideanReference
-import AnalysisFormalization.Geometry.BackgroundConnection
-import AnalysisFormalization.Geometry.CovariantTensorNorm
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.Geometry.Manifold.LocalDiffeomorph
+module
+
+public import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
+public import AnalysisFormalization.Counterexamples.HarmonicShear.L2
+public import AnalysisFormalization.Counterexamples.HarmonicShear.EuclideanReference
+public import AnalysisFormalization.Geometry.BackgroundConnection
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+
+@[expose] public section
 
 set_option autoImplicit false
 

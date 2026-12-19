@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
-import AnalysisFormalization.Analysis.SignedFourierWindow.FiniteLowWindow
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
+public import AnalysisFormalization.Analysis.SignedFourierWindow.FiniteLowWindow
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -26,7 +30,7 @@ local instance : Fact (1 ≤ ENNReal.ofReal (3 : ℝ)) := ⟨by norm_num⟩
 def endpointWindowKernel (a : SchwartzMap E ℂ) (s : ℝ) : E → ℂ :=
   shiftedSpatialKernel ((fourierCLE ℂ (SchwartzMap E ℂ)).symm a) s 0
 
-private theorem endpointWindowKernel_regular (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s) :
+theorem EndpointWindowLp3Aux.endpointWindowKernel_regular (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s) :
     let K := endpointWindowKernel a s
     Continuous K ∧ Integrable K ∧ MemLp K 2 volume ∧ ∃ D : ℝ, ∀ z, ‖K z‖ ≤ D := by
   let φ := (fourierCLE ℂ (SchwartzMap E ℂ)).symm a
@@ -36,7 +40,9 @@ private theorem endpointWindowKernel_regular (a : SchwartzMap E ℂ) {s : ℝ} (
   rw [← singleton_kernel]
   exact finite_kernel_regular φ s hs 0 {0} (fun _ => 1)
 
-private theorem endpoint_kernel_eLpNorm_bound (a : SchwartzMap E ℂ) :
+open EndpointWindowLp3Aux
+
+theorem EndpointWindowLp3Aux.endpoint_kernel_eLpNorm_bound (a : SchwartzMap E ℂ) :
     ∃ B : ℝ≥0∞, B < ⊤ ∧ ∀ (s : ℝ), 0 < s → ∀ (f : E → ℂ),
       MemLp f (ENNReal.ofReal 3) volume →
       eLpNorm (kernelApply (endpointWindowKernel a s) f) (ENNReal.ofReal 3) volume ≤
@@ -75,14 +81,14 @@ private theorem endpoint_kernel_eLpNorm_bound (a : SchwartzMap E ℂ) :
   exact estimate.trans ((mul_le_mul_right (centeredMax_complex_Lp u hu 3 (by norm_num)) C).trans_eq
     (mul_assoc _ _ _).symm)
 
-private theorem endpointWindow_memLp (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s)
+theorem EndpointWindowLp3Aux.endpointWindow_memLp (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s)
     (f : E → ℂ) (hf : MemLp f (ENNReal.ofReal 3) volume) :
     MemLp (kernelApply (endpointWindowKernel a s) f) (ENNReal.ofReal 3) volume := by
   obtain ⟨B, B_finite, estimate⟩ := endpoint_kernel_eLpNorm_bound a
   exact memLp_iff.mpr
     ((estimate s hs f hf).trans_lt (ENNReal.mul_lt_top B_finite hf.eLpNorm_lt_top))
 
-private def endpointWindowLinear (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s) :
+def EndpointWindowLp3Aux.endpointWindowLinear (a : SchwartzMap E ℂ) {s : ℝ} (hs : 0 < s) :
     EndpointLp3 →ₗ[ℂ] EndpointLp3 where
   toFun f := (endpointWindow_memLp a hs f (Lp.memLp f)).toLp _
   map_add' f g := by

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.EinsteinMoments
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Transport
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.ActualPulseMomentumLift
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.EinsteinMoments
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Transport
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.ActualPulseMomentumLift
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

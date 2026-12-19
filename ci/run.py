@@ -10,7 +10,7 @@ import sys
 import time
 import zipfile
 
-SOURCE = 'f8dac1d91594e485ec4bf2e9e9c615f108c7e6415451584eb8133ced216a7e76'
+SOURCE = '4f1bae7b97a5815e43d23d865928e3653a4b5d86464c8f249231387eed32a7cb'
 ROOT = 'AnalysisFormalization'
 OUT = Path('.ci-run')
 BUILD = Path('.lake/build')
@@ -44,12 +44,13 @@ def source():
     # The manifest is ordered by relative path.
     manifest = ''.join(sorted(manifest.splitlines(True), key=lambda l: l[66:]))
     require(len(files) == 2297 and hashlib.sha256(manifest.encode()).hexdigest() == SOURCE, 'source identity')
-    names = re.findall(r'^import (\S+)', Path(ROOT + '.lean').read_text(), re.M) + [ROOT]
+    names = re.findall(r'^public import (\S+)', Path(ROOT + '.lean').read_text(), re.M) + [ROOT]
     require(len(names) == len(set(names)) == 2294, 'unexpected import order')
     seen, roots = set(), []
     for name in names:
         text = Path(name.replace('.', '/') + '.lean').read_text()
-        deps = set(re.findall(r'^import\s+(\S+)', text, re.M))
+        require(text.startswith('module\n'), 'missing module header: ' + name)
+        deps = set(re.findall(r'^public import\s+(\S+)', text, re.M))
         require(all(n.startswith('Mathlib.') or n in seen for n in deps), 'invalid dependency')
         if len(seen) == 22:
             require({names[10], names[21]} <= deps, 'no test boundary')
@@ -73,7 +74,10 @@ def expected_files(names):
     paths = set()
     for n in names:
         k = n.replace('.', '/')
-        paths.update('lib/lean/' + k + x for x in ('.olean', '.ilean', '.trace', '.olean.hash', '.ilean.hash'))
+        for suffix in ('.olean', '.olean.server', '.olean.private', '.ilean', '.ir', '.ir.sig'):
+            obj = 'lib/lean/' + k + suffix
+            paths.update((obj, obj + '.hash'))
+        paths.add('lib/lean/' + k + '.trace')
         paths.update('ir/' + k + x for x in ('.c', '.c.hash'))
     return paths
 
@@ -111,7 +115,7 @@ def run(cmd, label):
         status = sp.call(cmd, stdout=f, stderr=sp.STDOUT)
     log = (OUT / (label + '.log')).read_text(errors='replace')
     if status:
-        lines = [s for s in log.splitlines() if re.search(r'error|failed|fatal|exception|mismatch|no space', s, re.I)]
+        lines = [s for s in log.splitlines() if re.search(r'warning|error|failed|fatal|exception|mismatch|no space', s, re.I)]
         for line in (lines or log.splitlines())[-12:]:
             msg = re.sub(r'(\S+@|https?://|/home/|gh[pousr]_|github_pat_)\S+', '[redacted]', line[:320])
             print('diagnostic |', msg.replace('::', ': :'))
@@ -153,7 +157,7 @@ def build(step, names, start, end):
     warnings, times = 0, {}
     for i in range(start, end, 100):
         group = names[i:min(i + 100, end)]
-        cmd = ['lake', '--no-cache', '--no-ansi', '--fail-fast', '--rehash', 'build']
+        cmd = ['lake', '--no-cache', '--no-ansi', '--wfail', '--fail-fast', '--rehash', 'build']
         if group[-1] != ROOT:
             cmd.extend('+' + n for n in group)
         log = run(cmd, 'compile-' + str(i))
@@ -164,6 +168,7 @@ def build(step, names, start, end):
             if m:
                 times[m[1]] = m[2]
         warnings += sum(l.startswith('warning:') for l in log.splitlines())
+        require(warnings == 0, 'compilation produced warnings')
         done.update(group)
         require(objects() == done, 'object inventory')
         for n in group:

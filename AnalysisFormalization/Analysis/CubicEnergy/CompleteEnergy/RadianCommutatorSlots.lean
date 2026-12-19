@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

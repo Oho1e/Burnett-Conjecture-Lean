@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapSupport
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapSupport
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+
+@[expose] public section
 
 /-! # Uniform frequency derivatives of the enlarged parabolic profile -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartCompression
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartCompression
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+
+@[expose] public section
 
 /-! Genuine lifts of supported chart tests and exact removal of plateau cutoffs. -/
 set_option autoImplicit false

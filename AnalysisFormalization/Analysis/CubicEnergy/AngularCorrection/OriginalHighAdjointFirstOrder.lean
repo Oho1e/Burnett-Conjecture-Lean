@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularSecondExponent
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularDerivativeCommutator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularSecondExponent
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularDerivativeCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

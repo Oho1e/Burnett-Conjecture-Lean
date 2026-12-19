@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.MultilinearCoordinateBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WindowedHighFrequencyTail
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.MultilinearCoordinateBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WindowedHighFrequencyTail
+
+@[expose] public section
 
 /-! # Coordinate derivative bounds for the high-frequency diagonal tail
 
@@ -62,8 +66,10 @@ theorem tail_mixed_bound_of_coordinates
   push_cast
   ring
 
-private def maxCoordinateEntry {i j : ℕ} (C : (Fin i → Fin 4) → (Fin j → Fin 4) → ℝ≥0) : ℝ≥0 :=
+def HighFrequencyTailCoordinatesAux.maxCoordinateEntry {i j : ℕ} (C : (Fin i → Fin 4) → (Fin j → Fin 4) → ℝ≥0) : ℝ≥0 :=
   (Finset.univ : Finset ((Fin i → Fin 4) × (Fin j → Fin 4))).sup fun p => C p.1 p.2
+
+open HighFrequencyTailCoordinatesAux
 
 private theorem le_maxCoordinateEntry {i j : ℕ}
     (C : (Fin i → Fin 4) → (Fin j → Fin 4) → ℝ≥0) (c : Fin i → Fin 4) (d : Fin j → Fin 4) :

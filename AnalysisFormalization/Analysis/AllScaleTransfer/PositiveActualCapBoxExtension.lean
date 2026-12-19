@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveFixedChartGapExtension
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapSignedBoxes
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioRemainderBudget
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveFixedChartGapExtension
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapSignedBoxes
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioRemainderBudget
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

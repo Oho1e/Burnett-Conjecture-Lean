@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinSchwartz
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinExtension
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinSchwartz
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinExtension
+
+@[expose] public section
 
 /-! # Bounded realizations of homogeneous multipliers on Lᵖ -/
 

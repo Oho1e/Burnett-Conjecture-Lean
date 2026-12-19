@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualSupport
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualSupport
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8400

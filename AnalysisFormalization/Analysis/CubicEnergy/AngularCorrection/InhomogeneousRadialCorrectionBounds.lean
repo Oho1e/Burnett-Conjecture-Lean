@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

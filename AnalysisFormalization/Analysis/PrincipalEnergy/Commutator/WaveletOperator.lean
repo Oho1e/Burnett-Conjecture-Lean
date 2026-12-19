@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletDyadicSquare
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletDyadicSquare
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

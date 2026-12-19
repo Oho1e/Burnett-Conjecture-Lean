@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartKernelGeometry
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartKernelGeometry
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
+
+@[expose] public section
 
 /-! Actual kernel change of variables and frozen inverse-adjoint symbol
 for arbitrary compatible fixed charts. -/

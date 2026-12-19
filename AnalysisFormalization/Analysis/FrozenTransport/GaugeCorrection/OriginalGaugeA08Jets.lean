@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Profile
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeA08Profile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

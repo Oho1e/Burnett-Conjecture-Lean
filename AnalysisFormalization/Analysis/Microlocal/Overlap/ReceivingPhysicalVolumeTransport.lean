@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
-import AnalysisFormalization.Geometry.ManifoldVolume
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+public import AnalysisFormalization.Geometry.ManifoldVolume
+
+@[expose] public section
 
 /-! The actual geometric volume in every compatible receiving chart. -/
 

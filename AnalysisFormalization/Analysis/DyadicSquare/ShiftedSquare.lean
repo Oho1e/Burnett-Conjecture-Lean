@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
+module
+
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import AnalysisFormalization.Analysis.DyadicSquare.SquareEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -7,7 +11,9 @@ namespace AnalysisFormalization.Analysis.DyadicSquare
 open MeasureTheory AnalysisFormalization.Fourier Metric
 open scoped RealInnerProductSpace BigOperators
 
-private def linearWindow : ContDiffBump (0:Space) := ⟨1,2,by norm_num,by norm_num⟩
+def ShiftedSquareAux.linearWindow : ContDiffBump (0:Space) := ⟨1,2,by norm_num,by norm_num⟩
+
+open ShiftedSquareAux
 
 /-- A smooth annular symbol, including the Fourier-series modulation parameter. -/
 def shiftedAnnulus (q : Space) : BoundedSymbol Space where

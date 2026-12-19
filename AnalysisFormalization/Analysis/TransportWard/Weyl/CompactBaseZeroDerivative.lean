@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.BaseDerivativeBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.BaseDerivativeBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

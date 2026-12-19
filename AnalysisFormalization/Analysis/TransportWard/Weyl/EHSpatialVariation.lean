@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.MetricVariation
-import AnalysisFormalization.Geometry.ConnectionCoordinateChange
-import AnalysisFormalization.Geometry.SmoothMetricConnection
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.MetricVariation
+public import AnalysisFormalization.Geometry.ConnectionCoordinateChange
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+
+@[expose] public section
 
 /-! Actual spatial derivatives of the inverse metric and its volume density. -/
 

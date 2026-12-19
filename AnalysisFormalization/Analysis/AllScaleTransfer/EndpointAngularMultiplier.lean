@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

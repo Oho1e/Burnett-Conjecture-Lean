@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalFreezingAtGapBudget
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineAmplitudeBudgetExistence
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeDiagonalGap
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalPrincipalCutoff
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalFreezingAtGapBudget
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineAmplitudeBudgetExistence
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAmplitudeDiagonalGap
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalPrincipalCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

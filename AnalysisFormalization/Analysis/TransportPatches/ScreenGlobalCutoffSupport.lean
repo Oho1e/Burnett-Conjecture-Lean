@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ScreenSmoothSupport
-import AnalysisFormalization.Analysis.TransportPatches.ScreenWideSupport
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenSmoothSupport
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenWideSupport
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

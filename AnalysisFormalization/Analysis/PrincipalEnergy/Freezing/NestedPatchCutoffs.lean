@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledPatchCutoff
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledPatchCutoff
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

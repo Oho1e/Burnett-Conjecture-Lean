@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableSymbolBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualPartitionPairs
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableSymbolBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualPartitionPairs
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5300000

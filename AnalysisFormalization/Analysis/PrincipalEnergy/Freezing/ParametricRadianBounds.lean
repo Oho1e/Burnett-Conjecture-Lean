@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ParametricRadianFourier
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ProfileFourierMoment
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ParametricRadianFourier
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ProfileFourierMoment
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

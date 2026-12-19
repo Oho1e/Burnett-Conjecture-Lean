@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactWindowKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactWindowKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+
+@[expose] public section
 
 /-! The actual difference of the transported multiplier and its frozen
 principal action is an operator-norm sum of compact shell operators. -/

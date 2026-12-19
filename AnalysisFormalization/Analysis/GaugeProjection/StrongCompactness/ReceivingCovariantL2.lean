@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2Geometry
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingChartGeometricVolume
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2Geometry
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingChartGeometricVolume
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 /-! Strong intrinsic convergence controls the actual receiving covariant-gradient input. -/
 

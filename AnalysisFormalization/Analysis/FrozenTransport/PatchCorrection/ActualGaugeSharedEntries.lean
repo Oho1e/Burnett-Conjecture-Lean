@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualGaugeThreeTerms
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualGaugeThreeTerms
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000
@@ -12,8 +16,10 @@ open MeasureTheory Matrix AnalysisFormalization.A06 AnalysisFormalization.A07 An
 open AnalysisFormalization.A02.FrequencySplit (E)
 open scoped BigOperators ENNReal Matrix
 
-private abbrev Field := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev ActualGaugeSharedEntriesAux.Field := SchwartzMap E ℂ
+open ActualGaugeSharedEntriesAux
+
+abbrev ActualGaugeSharedEntriesAux.LP2 := FirstOrderLp 2
 
 private theorem inner_eq_of_schwartz {x y : LP2}
     (h : ∀ w : Field, inner ℂ (w.toLp 2 volume) x = inner ℂ (w.toLp 2 volume) y) : x = y := by

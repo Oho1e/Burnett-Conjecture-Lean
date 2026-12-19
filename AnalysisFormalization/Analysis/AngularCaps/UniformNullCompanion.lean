@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ThinConeRowBounds
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ThinConeRowBounds
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+
+@[expose] public section
 
 /-! # Uniform choice of a complementary null axis -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6300

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.PatchGradientMass
-import AnalysisFormalization.Analysis.TransportPatches.OriginalInverseJetControl
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.PatchGradientMass
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalInverseJetControl
+
+@[expose] public section
 
 /-! Patch-uniform C03 source budget for the original fixed high-pass
 physical projection on the whole coordinate space. -/

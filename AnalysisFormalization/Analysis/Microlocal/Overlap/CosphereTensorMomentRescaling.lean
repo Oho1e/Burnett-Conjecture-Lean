@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereAuxiliaryMeasureChange
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereAuxiliaryMeasureChange
+
+@[expose] public section
 
 set_option autoImplicit false
 

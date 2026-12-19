@@ -1,4 +1,8 @@
-import Mathlib.Analysis.Calculus.SmoothSeries
+module
+
+public import Mathlib.Analysis.Calculus.SmoothSeries
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

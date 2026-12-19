@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalNull
-import AnalysisFormalization.Geometry.Causality.TimelikeOrthogonalLevels
-import AnalysisFormalization.Geometry.ChartVectorField
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalNull
+public import AnalysisFormalization.Geometry.Causality.TimelikeOrthogonalLevels
+public import AnalysisFormalization.Geometry.ChartVectorField
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

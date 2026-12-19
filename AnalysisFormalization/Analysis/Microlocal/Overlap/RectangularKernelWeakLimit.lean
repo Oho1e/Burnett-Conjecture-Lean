@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
+
+@[expose] public section
 
 /-! Strong decay across two different windows and measures. -/
 set_option autoImplicit false

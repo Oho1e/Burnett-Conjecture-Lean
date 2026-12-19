@@ -1,10 +1,14 @@
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.FinCases
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-! # Explicit null-phase waves and their source flux -/
 
@@ -79,7 +83,7 @@ theorem D_waveF (lam μ : ℝ) (hlam : lam ≠ 0) (i : Index) (x : Space) :
       (μ / lam) * Real.sin (μ * v x) * Real.sin (lam * u x) * v (basis i) := by
   unfold D
   rw [(waveF_hasFDerivAt lam μ x).fderiv]
-  simp only [waveFGradient, ContinuousLinearMap.smul_apply, ContinuousLinearMap.add_apply, smul_eq_mul]
+  simp only [waveFGradient, smul_apply, add_apply, smul_eq_mul]
   field_simp [hlam]
   ring
 
@@ -87,7 +91,7 @@ theorem D_waveW (μ : ℝ) (hμ : μ ≠ 0) (i : Index) (x : Space) :
     D i (waveW μ) x = Real.cos (2 * μ * v x) * v (basis i) := by
   unfold D
   rw [(waveW_hasFDerivAt μ x).fderiv]
-  simp only [waveWGradient, ContinuousLinearMap.smul_apply, smul_eq_mul]
+  simp only [waveWGradient, smul_apply, smul_eq_mul]
   field_simp [hμ]
 
 theorem D_time_waveF (lam μ : ℝ) (hlam : lam ≠ 0) (x : Space) :
@@ -186,7 +190,7 @@ private theorem D_scaled_cos_sub_sin (c p lam μ : ℝ) (i : Index) (x : Space) 
   have derivative := (((cosCos_hasFDerivAt lam μ x).const_mul c).sub ((sinSin_hasFDerivAt lam μ x).const_mul p)).fderiv
   change fderiv ℝ (fun y => c * cosCos lam μ y - p * sinSin lam μ y) x = _ at derivative
   rw [derivative]
-  simp only [ContinuousLinearMap.sub_apply, ContinuousLinearMap.smul_apply, smul_eq_mul]
+  simp only [sub_apply, smul_apply, smul_eq_mul]
 
 theorem D_time_time_waveF (lam μ : ℝ) (hlam : lam ≠ 0) (x : Space) :
     D 0 (D 0 (waveF lam μ)) x =
@@ -196,8 +200,8 @@ theorem D_time_time_waveF (lam μ : ℝ) (hlam : lam ≠ 0) (x : Space) :
     funext y
     simpa only [cosCos, sinSin, one_mul, mul_assoc] using D_time_waveF lam μ hlam y
   rw [first, D_scaled_cos_sub_sin]
-  simp only [cosCosGradient, sinSinGradient, ContinuousLinearMap.add_apply,
-    ContinuousLinearMap.smul_apply, smul_eq_mul, u_basis, v_basis]
+  simp only [cosCosGradient, sinSinGradient, add_apply,
+    smul_apply, smul_eq_mul, u_basis, v_basis]
   norm_num
   field_simp [hlam]
   ring
@@ -210,8 +214,8 @@ theorem D_space_space_waveF (lam μ : ℝ) (hlam : lam ≠ 0) (x : Space) :
     funext y
     simpa only [cosCos, sinSin, neg_one_mul, mul_assoc, neg_mul, one_mul] using D_space_waveF lam μ hlam y
   rw [first, D_scaled_cos_sub_sin]
-  simp only [cosCosGradient, sinSinGradient, ContinuousLinearMap.add_apply,
-    ContinuousLinearMap.smul_apply, smul_eq_mul, u_basis, v_basis]
+  simp only [cosCosGradient, sinSinGradient, add_apply,
+    smul_apply, smul_eq_mul, u_basis, v_basis]
   norm_num
   field_simp [hlam]
   ring
@@ -238,7 +242,7 @@ theorem waveOperator_waveW (μ : ℝ) (hμ : μ ≠ 0) (x : Space) :
   have derivative (i : Index) : D i c x = -Real.sin (phase x) * (2 * μ) * v (basis i) := by
     unfold D c
     rw [((phase.hasFDerivAt (x := x)).cos).fderiv]
-    simp only [phase, ContinuousLinearMap.smul_apply, smul_eq_mul]
+    simp only [phase, smul_apply, smul_eq_mul]
     ring
   rw [waveOperator, time, space, y_zero, z_zero]
   simp only [derivative, v_basis]
@@ -258,13 +262,13 @@ theorem D_fluxComponent (lam μ : ℝ) (i j : Index) (x : Space) :
   unfold D
   rw [show fderiv ℝ (fluxComponent lam μ i) x =
     fluxCoefficient i • ((4*μ/lam) • sinSinGradient lam μ x) from h.fderiv]
-  simp [ContinuousLinearMap.smul_apply, smul_eq_mul, mul_assoc]
+  simp [smul_eq_mul, mul_assoc]
 
 theorem fluxDivergence_eq_wave_source (lam μ : ℝ) (hlam : lam ≠ 0) (x : Space) :
     fluxDivergence lam μ x = 4*μ*Real.sin (μ*v x)*Real.cos (lam*u x) := by
   simp only [fluxDivergence, D_fluxComponent]
   simp [Fin.sum_univ_succ, fluxCoefficient, sinSinGradient,
-    ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply, smul_eq_mul]
+    smul_eq_mul]
   field_simp [hlam]
   ring
 

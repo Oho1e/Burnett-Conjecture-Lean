@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeLeftRemainderW13
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeLeftRemainderW13
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRoundFrequency
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalReceivingChartJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRoundFrequency
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalReceivingChartJetMeasure
+
+@[expose] public section
 
 /-! Identify the finite sum of weighted source pairings with the
 receiving phase integral of the same original covariance. -/

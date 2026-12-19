@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TestExtension
-import AnalysisFormalization.Geometry.Cotangent.CosphereNullInclusion
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TestExtension
+public import AnalysisFormalization.Geometry.Cotangent.CosphereNullInclusion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

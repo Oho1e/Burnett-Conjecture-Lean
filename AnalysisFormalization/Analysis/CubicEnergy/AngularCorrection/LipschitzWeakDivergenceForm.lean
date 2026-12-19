@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000
@@ -12,8 +16,10 @@ open scoped BigOperators ComplexConjugate ENNReal
 
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev LipschitzWeakDivergenceFormAux.Test := SchwartzMap E ℂ
+open LipschitzWeakDivergenceFormAux
+
+abbrev LipschitzWeakDivergenceFormAux.LP2 := FirstOrderLp 2
 
 private theorem inner_right_schwartzDivergence (d : Fin 4 → Fin 4 → SchwartzMap E ℝ)
     (v : Test) (y : LP2) :

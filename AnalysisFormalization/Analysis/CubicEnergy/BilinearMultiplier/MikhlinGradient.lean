@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
-import AnalysisFormalization.Analysis.H1FourierEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+
+@[expose] public section
 
 /-! # Coordinate and radial derivatives in the radian Fourier convention -/
 

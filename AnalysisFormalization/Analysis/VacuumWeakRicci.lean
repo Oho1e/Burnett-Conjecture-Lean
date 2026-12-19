@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.LocalWeakRicciIdentification
-import AnalysisFormalization.Analysis.WeakTestCalculus
+module
+
+public import AnalysisFormalization.Analysis.LocalWeakRicciIdentification
+public import AnalysisFormalization.Analysis.WeakTestCalculus
+
+@[expose] public section
 
 set_option autoImplicit false
 

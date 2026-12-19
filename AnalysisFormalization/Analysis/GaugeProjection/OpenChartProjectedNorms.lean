@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedFiniteLp
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedUniformSmallness
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedFiniteLp
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedUniformSmallness
+
+@[expose] public section
 
 set_option autoImplicit false
 

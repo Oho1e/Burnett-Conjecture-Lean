@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

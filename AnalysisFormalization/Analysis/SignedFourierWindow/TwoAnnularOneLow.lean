@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SquareProduct
-import AnalysisFormalization.Analysis.SignedFourierWindow.FiniteLowWindow
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SquareProduct
+public import AnalysisFormalization.Analysis.SignedFourierWindow.FiniteLowWindow
+
+@[expose] public section
 
 /-! # Summed trilinear products of two annular and one low-pass window families -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualFrozenErrors
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualFrozenErrors
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
+
+@[expose] public section
 
 /-! The two genuine frozen errors compress the original ordered covariance quadratically. -/
 

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.ManifoldCov3Norm
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import AnalysisFormalization.Analysis.LocalAeBound
-import AnalysisFormalization.Analysis.UniformLInfinity
+module
+
+public import AnalysisFormalization.Geometry.ManifoldCov3Norm
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import AnalysisFormalization.Analysis.LocalAeBound
+public import AnalysisFormalization.Analysis.UniformLInfinity
+
+@[expose] public section
 
 /-!
 # IntrinsicDhMeasure

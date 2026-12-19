@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4300

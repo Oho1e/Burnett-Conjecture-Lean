@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

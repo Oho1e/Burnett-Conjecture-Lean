@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Normed.Operator.Completeness
-import Mathlib.Topology.MetricSpace.Cauchy
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.Normed.Operator.Completeness
+public import Mathlib.Topology.MetricSpace.Cauchy
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! A bounded linear pointwise limit from convergence on dense scalar tests
 and a uniform operator-norm bound. -/

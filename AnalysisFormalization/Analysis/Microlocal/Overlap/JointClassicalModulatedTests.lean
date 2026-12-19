@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Fourier.Modulation
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
-import Mathlib.Analysis.Fourier.RiemannLebesgueLemma
+module
+
+public import AnalysisFormalization.Analysis.Fourier.Modulation
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+public import Mathlib.Analysis.Fourier.RiemannLebesgueLemma
+
+@[expose] public section
 
 /-! Fixed compact profiles modulated along a ray are weakly zero in the actual whole-space L². -/
 set_option autoImplicit false

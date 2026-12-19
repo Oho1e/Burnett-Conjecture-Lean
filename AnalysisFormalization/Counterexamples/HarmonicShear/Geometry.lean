@@ -1,13 +1,17 @@
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Calculus.ContDiff.WithLp
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Geometry.Manifold.Diffeomorph
-import Mathlib.LinearAlgebra.BilinearForm.Hom
-import AnalysisFormalization.Geometry.MetricJetNaturality
-import AnalysisFormalization.Geometry.TensorCoordinateChange
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Calculus.ContDiff.WithLp
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Geometry.Manifold.Diffeomorph
+public import Mathlib.LinearAlgebra.BilinearForm.Hom
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+public import AnalysisFormalization.Geometry.TensorCoordinateChange
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 

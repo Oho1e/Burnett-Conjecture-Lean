@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighAnnularCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapActual
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighAnnularCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapActual
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4450000

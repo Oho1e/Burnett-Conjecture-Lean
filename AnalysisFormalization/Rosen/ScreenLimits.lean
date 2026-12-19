@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2Geometry
-import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
-import AnalysisFormalization.Results.CausalTransportStatements
-import AnalysisFormalization.Rosen.Closure
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2Geometry
+public import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+public import AnalysisFormalization.Results.CausalTransportStatements
+public import AnalysisFormalization.Rosen.Closure
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

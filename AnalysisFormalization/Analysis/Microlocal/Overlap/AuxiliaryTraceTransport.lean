@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+
+@[expose] public section
 
 /-! Auxiliary trace comparison in the two actual ordered coordinate representations. -/
 

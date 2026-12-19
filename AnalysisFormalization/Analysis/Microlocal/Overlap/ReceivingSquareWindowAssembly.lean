@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
+
+@[expose] public section
 
 /-! Finite assembly of local classical limits on one phase measure. -/
 

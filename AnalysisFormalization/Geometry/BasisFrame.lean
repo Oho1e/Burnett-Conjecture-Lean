@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.FiberMetric
-import AnalysisFormalization.Algebra.LorentzPhysical
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
+module
+
+public import AnalysisFormalization.Geometry.FiberMetric
+public import AnalysisFormalization.Algebra.LorentzPhysical
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+
+@[expose] public section
 
 /-!
 # From a metric-orthonormal fiber basis to the existing F06 frame

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-! Pull the smooth receiving base phase back to the tested compact
 interior, keeping a smooth cutoff in the larger transport window. -/

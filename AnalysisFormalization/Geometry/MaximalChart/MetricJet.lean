@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

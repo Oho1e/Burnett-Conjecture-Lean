@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ManifoldBilinear
+module
+
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+
+@[expose] public section
 
 /-!
 # The physical covariant-two norm on actual tangent fibers

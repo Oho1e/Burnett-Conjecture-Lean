@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetActualLocalSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetActualLocalSymbol
+
+@[expose] public section
 
 /-! The actual local limit only uses full symbols on its fixed compact window. -/
 set_option autoImplicit false

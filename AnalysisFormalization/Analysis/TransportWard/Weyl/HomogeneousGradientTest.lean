@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RegularizedGradientSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularBaseBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RegularizedGradientSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularBaseBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalGaugePatchEnvelope
-import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalGaugePatchEnvelope
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6400000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 40000

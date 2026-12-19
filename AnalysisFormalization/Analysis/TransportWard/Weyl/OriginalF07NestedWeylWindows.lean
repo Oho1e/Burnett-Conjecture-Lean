@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalF07NestedTestWindows
-import AnalysisFormalization.Analysis.Sobolev.TestJet
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalF07NestedTestWindows
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+
+@[expose] public section
 
 set_option autoImplicit false
 

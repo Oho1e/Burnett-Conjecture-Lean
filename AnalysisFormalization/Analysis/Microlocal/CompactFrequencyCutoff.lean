@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Fourier.Projection
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import Mathlib.Analysis.Normed.Group.Submodule
-import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.Fourier.Projection
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import Mathlib.Analysis.Normed.Group.Submodule
+public import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000
@@ -13,7 +17,9 @@ open Set Filter MeasureTheory Function AnalysisFormalization.Fourier
 open AnalysisFormalization.X02.SobolevTestJet (Space D test_smooth test_compactSupport)
 open scoped ContDiff Topology FourierTransform ComplexConjugate
 
-private abbrev E := Space
+abbrev CompactFrequencyCutoffAux.E := Space
+open CompactFrequencyCutoffAux
+
 abbrev Operator := ComplexL2 Space →L[ℂ] ComplexL2 Space
 
 private def wave (k y : E) : ℂ := Real.fourierChar (inner ℝ k y)
@@ -22,7 +28,7 @@ private theorem wave_continuous : Continuous (uncurry wave) :=
   continuous_subtype_val.comp
     (Real.continuous_fourierChar.comp (continuous_fst.inner continuous_snd))
 
-private theorem smoothCutoffSymbol_bound (a : D) :
+theorem CompactFrequencyCutoffAux.smoothCutoffSymbol_bound (a : D) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ x : Space, ‖((a : Space → ℝ) x : ℂ)‖ ≤ B := by
   obtain ⟨B, hB, h⟩ := ((test_compactSupport a).image (test_smooth a).continuous).isBounded.exists_pos_norm_le
   refine ⟨B, hB.le, fun x => ?_⟩

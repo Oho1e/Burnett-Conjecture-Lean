@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakQuarticBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakQuarticBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

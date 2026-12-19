@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparablePaddedFamily
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparablePaddedFamily
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6400

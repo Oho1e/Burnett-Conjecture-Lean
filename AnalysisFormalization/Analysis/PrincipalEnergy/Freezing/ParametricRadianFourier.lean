@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianShiftDifference
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianShiftDifference
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000
@@ -16,12 +20,14 @@ first derivative on the actual Schwartz inputs. -/
 def RadianAverageGrowth (m : E × E → ℝ) : Prop :=
   ∃ A : ℝ, 0 ≤ A ∧ ∀ η ξ : E, ‖m (η, tau • ξ)‖ ≤ A * (1 + ‖η‖) * (1 + ‖ξ‖)
 
-private def averageFrequencyPairing : (E × E) →L[ℝ] E →L[ℝ] ℝ :=
+def ParametricRadianFourierAux.averageFrequencyPairing : (E × E) →L[ℝ] E →L[ℝ] ℝ :=
   -((innerSL ℝ).comp (ContinuousLinearMap.fst ℝ E E + ContinuousLinearMap.snd ℝ E E))
 
-private def averageMeasure : Measure (E × E) := (volume : Measure E).prod volume
+open ParametricRadianFourierAux
 
-private def averageSpectrum (m : E × E → ℝ) (f u : SchwartzMap E ℂ) (z : E × E) : ℂ :=
+def ParametricRadianFourierAux.averageMeasure : Measure (E × E) := (volume : Measure E).prod volume
+
+def ParametricRadianFourierAux.averageSpectrum (m : E × E → ℝ) (f u : SchwartzMap E ℂ) (z : E × E) : ℂ :=
   (m (z.1, tau • z.2) : ℂ) * (𝓕 (f : E → ℂ) z.1 * 𝓕 (u : E → ℂ) z.2)
 
 /-- The joint Fourier integral carries the actual output frequency \(\eta+\xi\). -/

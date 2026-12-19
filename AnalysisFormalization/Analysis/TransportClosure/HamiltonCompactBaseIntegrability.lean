@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
-import AnalysisFormalization.Analysis.TransportClosure.AntipodalTransportReduction
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
+public import AnalysisFormalization.Analysis.TransportClosure.AntipodalTransportReduction
+
+@[expose] public section
 
 /-! Compact base support of genuine Hamilton derivatives and integrability on the null measure. -/
 set_option autoImplicit false

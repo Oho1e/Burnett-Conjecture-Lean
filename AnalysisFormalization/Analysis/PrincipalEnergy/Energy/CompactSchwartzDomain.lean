@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateMiddleTerm
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateMiddleTerm
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000
@@ -28,12 +32,14 @@ def compactComponentsToL2 (ι : Type*) [Fintype ι] :
 
 abbrev CompactMatrixTest (ι : Type*) [Fintype ι] := ↥(LinearMap.range (compactComponentsToL2 ι))
 
-private theorem compactComponentsToL2_injective (ι : Type*) [Fintype ι] :
+theorem CompactSchwartzDomainAux.compactComponentsToL2_injective (ι : Type*) [Fintype ι] :
     Injective (compactComponentsToL2 ι) := by
   intro f g h
   apply Subtype.ext
   funext i
   exact SchwartzMap.injective_toLp 2 volume (congrArg (fun v : PiLp 2 (fun _ : ι => ComplexL2 Space) => v i) h)
+
+open CompactSchwartzDomainAux
 
 def compactMatrixTestEquiv (ι : Type*) [Fintype ι] : CompactSchwartzComponents ι ≃ₗ[ℂ] CompactMatrixTest ι :=
   LinearEquiv.ofInjective (compactComponentsToL2 ι) (compactComponentsToL2_injective ι)

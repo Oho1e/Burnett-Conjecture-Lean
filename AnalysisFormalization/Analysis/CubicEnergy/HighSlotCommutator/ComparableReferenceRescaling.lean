@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientRadian
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientRadian
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3250000

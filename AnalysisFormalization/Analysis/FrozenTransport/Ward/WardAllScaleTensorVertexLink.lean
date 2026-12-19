@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorBranchBounds
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzActualSlots
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorBranchBounds
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzActualSlots
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

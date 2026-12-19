@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ChartDensitySymmetry
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ChartDensitySymmetry
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 set_option autoImplicit false
 

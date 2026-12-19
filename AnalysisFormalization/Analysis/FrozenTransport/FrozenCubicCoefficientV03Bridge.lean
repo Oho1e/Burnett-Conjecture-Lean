@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenDensityCubicVertex
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenDensityCubicVertex
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5400
@@ -13,7 +17,9 @@ open AnalysisFormalization.Analysis.TransportWardSymbol AnalysisFormalization.Ri
 open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open scoped BigOperators ContDiff Matrix.Norms.Elementwise
 
-private def orderedTensorBasis (k : OrderedPair) : Mat := Matrix.single k.1 k.2 1
+def FrozenCubicCoefficientV03BridgeAux.orderedTensorBasis (k : OrderedPair) : Mat := Matrix.single k.1 k.2 1
+
+open FrozenCubicCoefficientV03BridgeAux
 
 private def coordinateDerivativeBasis (a : Index) : Cov := Pi.single a 1
 

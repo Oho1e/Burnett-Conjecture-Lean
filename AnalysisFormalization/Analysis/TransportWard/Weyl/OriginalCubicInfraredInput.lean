@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualThinCubicReplacement
-import AnalysisFormalization.Analysis.FrozenTransport.FixedWindowDerivativeRemainder
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualThinCubicReplacement
+public import AnalysisFormalization.Analysis.FrozenTransport.FixedWindowDerivativeRemainder
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

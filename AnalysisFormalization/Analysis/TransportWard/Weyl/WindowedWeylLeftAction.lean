@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeJointReduction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DyadicWeylCompleteSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.GeneralWeylFiniteCutoff
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ProperLeftAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeJointReduction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DyadicWeylCompleteSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.GeneralWeylFiniteCutoff
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ProperLeftAction
+
+@[expose] public section
 
 /-! The exact A01 left action of the compact Weyl test, with the same two
 physical cutoffs and the same full fixed-infrared symbol. -/
@@ -20,11 +24,13 @@ open AnalysisFormalization.Microlocal.AngularDyadicKernel
 open AnalysisFormalization.Analysis.CarlesonEmbedding (ProperKernelRelation firstOrderKernelRelation)
 open scoped ContDiff FourierTransform Topology
 
-private theorem dyadic_weyl_cutoff_smooth (n : ℕ) : ContDiff ℝ ∞ (dyadicWeylCutoff n) := by
+theorem WindowedWeylLeftActionAux.dyadic_weyl_cutoff_smooth (n : ℕ) : ContDiff ℝ ∞ (dyadicWeylCutoff n) := by
   have scale : ContDiff ℝ ∞ (fun ξ : E => (dyadicScale n)⁻¹ • ξ) := contDiff_id.const_smul (dyadicScale n)⁻¹
   exact radialCore_contDiff.comp scale
 
-private theorem dyadic_weyl_cutoff_supported (n : ℕ) : HasCompactSupport (dyadicWeylCutoff n) := by
+open WindowedWeylLeftActionAux
+
+theorem WindowedWeylLeftActionAux.dyadic_weyl_cutoff_supported (n : ℕ) : HasCompactSupport (dyadicWeylCutoff n) := by
   have sn : 0 < dyadicScale n := by unfold dyadicScale; positivity
   apply HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) (2 * dyadicScale n))
   intro ξ hξ

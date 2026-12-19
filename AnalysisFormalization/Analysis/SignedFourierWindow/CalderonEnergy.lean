@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonSplit
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonSplit
+
+@[expose] public section
 
 /-! # L¹ and L² bounds for the good part of the decomposition -/
 

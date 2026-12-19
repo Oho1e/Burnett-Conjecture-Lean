@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJointClassicalTransport
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJointClassicalTransport
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+
+@[expose] public section
 
 /-! An actual compactly based classical full symbol transforms with its joint principal symbol. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+
+@[expose] public section
 
 /-! A common cutoff plateau as one subset of the actual cotangent bundle. -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartSections
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartSections
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymmetricProjection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+
+@[expose] public section
 
 /-! A physical chart lift represents the same actual symmetric section in an overlap. -/
 set_option autoImplicit false

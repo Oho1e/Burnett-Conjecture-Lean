@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralFreezingTestL3
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralFreezingTestL3
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

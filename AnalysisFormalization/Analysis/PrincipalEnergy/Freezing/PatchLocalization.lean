@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWindows
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWindows
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

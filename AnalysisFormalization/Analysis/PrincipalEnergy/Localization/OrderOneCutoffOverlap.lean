@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteCutoffEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteCutoffEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5900000

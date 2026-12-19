@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedCubeTorusCoefficients
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealCubeFourierModes
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedCubeTorusCoefficients
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealCubeFourierModes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

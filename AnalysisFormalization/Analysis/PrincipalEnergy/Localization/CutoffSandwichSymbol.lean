@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactBaseCommutatorL2
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactBaseCommutatorL2
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

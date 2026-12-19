@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySandwich
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichMixed
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichPureBase
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySandwich
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichMixed
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichPureBase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

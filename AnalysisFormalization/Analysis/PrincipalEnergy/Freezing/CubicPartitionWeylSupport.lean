@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicCutoffLocalization
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicPartitionScalarPlacement
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicCutoffLocalization
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicPartitionScalarPlacement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

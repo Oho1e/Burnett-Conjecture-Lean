@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.PrincipalGaugeProjectionAlgebra
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.PrincipalGaugeProjectionAlgebra
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000
@@ -12,7 +16,9 @@ open AnalysisFormalization.A02.FrequencySplit (E)
 open AnalysisFormalization.P01
 open scoped BigOperators Matrix
 
-private def castDirection (v : Index → ℝ) : Index → ℂ := fun a => (v a : ℂ)
+def ProjectedNullScreenSupportAux.castDirection (v : Index → ℝ) : Index → ℂ := fun a => (v a : ℂ)
+
+open ProjectedNullScreenSupportAux
 
 /-- The three coordinate constraints for a symmetric screen tensor. -/
 def IsScreenTensor (G : Tensor2) (ξ : E) (H : ComplexTensor2) : Prop :=

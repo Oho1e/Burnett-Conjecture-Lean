@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalMoment
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalMoment
+
+@[expose] public section
 
 /-! # Passing to measurable inputs by monotone truncation -/
 

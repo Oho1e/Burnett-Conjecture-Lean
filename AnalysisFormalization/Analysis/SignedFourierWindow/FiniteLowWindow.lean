@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+
+@[expose] public section
 
 /-! # Uniform control of finite families of low-pass windows -/
 
@@ -24,7 +28,7 @@ theorem measurable_finiteAmplitude {n : ℕ} (u : Fin n → Space → ℂ) (hm :
     | empty => simpa only [sup_empty] using (measurable_const (a := (⊥ : ℝ≥0)))
     | insert i I _ ih =>
       simp only [sup_insert]
-      exact (hm i).nnnorm.sup ih
+      exact (hm i).nnNorm.sup ih
   exact NNReal.continuous_coe.measurable.comp (finite_sup univ)
 
 theorem finite_low_domination {n : ℕ} (a f : SchwartzMap Space ℂ) (q : Space) (s : Fin n → ℝ)

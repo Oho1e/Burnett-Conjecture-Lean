@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
-import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
+public import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+
+@[expose] public section
 
 /-! The canonical symplectic form for the actual fixed-atlas cotangent transitions. -/
 

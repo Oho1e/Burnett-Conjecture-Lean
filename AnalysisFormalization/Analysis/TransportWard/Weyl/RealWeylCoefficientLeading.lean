@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianWeylDerivative
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianWeylDerivative
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
+
+@[expose] public section
 
 /-! The exact cancellation of the radian conversion in the leading
 symbol of the coefficient commutator. -/

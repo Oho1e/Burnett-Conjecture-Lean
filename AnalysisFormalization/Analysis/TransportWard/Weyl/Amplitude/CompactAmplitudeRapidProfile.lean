@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeProfileJointSmooth
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeProfileJointSmooth
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

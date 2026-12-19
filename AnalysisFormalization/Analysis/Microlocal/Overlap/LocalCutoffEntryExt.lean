@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
+
+@[expose] public section
 
 set_option autoImplicit false
 

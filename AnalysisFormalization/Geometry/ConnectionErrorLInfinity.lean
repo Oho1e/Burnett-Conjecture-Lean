@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.AuxiliaryConnection
-import AnalysisFormalization.Analysis.UniformLInfinity
-import AnalysisFormalization.Analysis.LocalAeBound
+module
+
+public import AnalysisFormalization.Geometry.AuxiliaryConnection
+public import AnalysisFormalization.Analysis.UniformLInfinity
+public import AnalysisFormalization.Analysis.LocalAeBound
+
+@[expose] public section
 
 /-! # Restricted L∞ convergence of the coordinate connection error -/
 

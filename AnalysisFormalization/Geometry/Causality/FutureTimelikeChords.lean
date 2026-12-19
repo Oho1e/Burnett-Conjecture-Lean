@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.ChartTimeOrientation
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartTimeOrientation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectHalfDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicCausalChartSegments
-import AnalysisFormalization.Geometry.Causality.ChartCausalConeMargin
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicCausalChartSegments
+public import AnalysisFormalization.Geometry.Causality.ChartCausalConeMargin
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

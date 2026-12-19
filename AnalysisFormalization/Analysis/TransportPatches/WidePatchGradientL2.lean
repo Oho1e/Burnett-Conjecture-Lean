@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
-import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
+public import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
+
+@[expose] public section
 
 /-! The actual wide errors have uniform whole-space L² slope on a compact convex window. -/
 

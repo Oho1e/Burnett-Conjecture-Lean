@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+
+@[expose] public section
 
 /-! # The dual power of a bounded integrable convolution output -/
 

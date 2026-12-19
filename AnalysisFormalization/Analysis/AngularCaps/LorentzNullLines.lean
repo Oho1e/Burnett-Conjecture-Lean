@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeGeometry
-import AnalysisFormalization.Algebra.TensorFrame
-import AnalysisFormalization.Algebra.MinkowskiNull
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeGeometry
+public import AnalysisFormalization.Algebra.TensorFrame
+public import AnalysisFormalization.Algebra.MinkowskiNull
+
+@[expose] public section
 
 /-! # Uniqueness of orthogonal null directions in a Lorentz frame -/
 

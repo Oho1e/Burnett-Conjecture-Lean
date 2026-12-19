@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
-import AnalysisFormalization.Analysis.TransportPatches.CompactFrequencyJets
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideJointWindow
+public import AnalysisFormalization.Analysis.TransportPatches.CompactFrequencyJets
+
+@[expose] public section
 
 /-! The two actual wide error symbols have one sphere-jet bound on the window. -/
 set_option autoImplicit false

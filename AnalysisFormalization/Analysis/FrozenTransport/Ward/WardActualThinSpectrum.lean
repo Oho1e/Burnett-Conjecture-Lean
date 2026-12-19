@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.ActualWardPhaseSchwartz
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardThinScreenAnnihilation
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.ActualWardPhaseSchwartz
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardThinScreenAnnihilation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

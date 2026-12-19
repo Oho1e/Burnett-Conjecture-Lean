@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.MaximalChart.MetricJet
-import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientL2
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.MetricJet
+public import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientL2
+
+@[expose] public section
 
 /-! The actual ordered coordinate jet and its Hessian error in compatible smooth charts. -/
 

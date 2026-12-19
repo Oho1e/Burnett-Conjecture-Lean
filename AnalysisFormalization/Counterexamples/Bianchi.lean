@@ -1,8 +1,12 @@
-import AnalysisFormalization.Counterexamples.Bianchi.Evolution
-import AnalysisFormalization.Counterexamples.Bianchi.Geometry
-import AnalysisFormalization.Counterexamples.Bianchi.Transport
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
-import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.Evolution
+public import AnalysisFormalization.Counterexamples.Bianchi.Geometry
+public import AnalysisFormalization.Counterexamples.Bianchi.Transport
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+public import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ChartAmplitudeMeasure
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ChartAmplitudeMeasure
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

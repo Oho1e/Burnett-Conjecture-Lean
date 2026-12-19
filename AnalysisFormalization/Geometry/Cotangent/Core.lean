@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.GlobalLeviCivita
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import AnalysisFormalization.Geometry.GramCoordinateBound
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.MetricSpace.ProperSpace
+module
+
+public import AnalysisFormalization.Geometry.GlobalLeviCivita
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import AnalysisFormalization.Geometry.GramCoordinateBound
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Topology.MetricSpace.ProperSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -273,10 +277,12 @@ private theorem covectorCLM_reconstruct (f : CotangentModel) :
       exact mul_comm _ _
     _ = _ := h
 
-private def frameBasis (c m : M) (hm : m ∈ (chartAt CoordinateSpace c).source) :
+def CoreAux.frameBasis (c m : M) (hm : m ∈ (chartAt CoordinateSpace c).source) :
     Basis Index ℝ (TangentSpace Model m) :=
   coordinateBasis.map
     ((trivializationAt CoordinateSpace (TangentSpace Model) c).continuousLinearEquivAt ℝ m hm).symm.toLinearEquiv
+
+open CoreAux
 
 private theorem frameBasis_apply (c m : M) (hm : m ∈ (chartAt CoordinateSpace c).source) (i : Index) :
     frameBasis c m hm i = tangentFrame c m (coordinateBasis i) := by
@@ -284,13 +290,13 @@ private theorem frameBasis_apply (c m : M) (hm : m ∈ (chartAt CoordinateSpace 
   exact congrFun (Trivialization.symm_continuousLinearEquivAt_eq (R := ℝ)
     (trivializationAt CoordinateSpace (TangentSpace Model) c) hm) (coordinateBasis i)
 
-private def fiberBilin (g : ManifoldBilinear.Field (M := M)) (m : M) :
+def CoreAux.fiberBilin (g : ManifoldBilinear.Field (M := M)) (m : M) :
     LinearMap.BilinForm ℝ (TangentSpace Model m) :=
   LinearMap.mk₂ ℝ (fun u v => g m u v)
     (by intros; simp [map_add]) (by intros; simp [map_smul])
     (by intros; simp [map_add]) (by intros; simp [map_smul])
 
-private theorem fiberBilin_nondegenerate (g : ManifoldBilinear.Field (M := M))
+theorem CoreAux.fiberBilin_nondegenerate (g : ManifoldBilinear.Field (M := M))
     (hn : ManifoldBilinear.IsNondegenerate g) (m : M) : (fiberBilin g m).Nondegenerate := by
   let : FiniteDimensional ℝ (TangentSpace Model m) :=
     (frameBasis m m (mem_chart_source CoordinateSpace m)).finiteDimensional_of_finite
@@ -517,6 +523,8 @@ theorem exists_scale_and_inverse_bounds_over_compact [T2Space M]
 end AnalysisFormalization.Geometry.UnitNullCompactness
 
 namespace AnalysisFormalization.Geometry.UnitNullCompactness
+
+open CoreAux
 
 open Bundle Set LinearMap
 open AnalysisFormalization.RicciSymbol AnalysisFormalization.Geometry.ConnectionDifference

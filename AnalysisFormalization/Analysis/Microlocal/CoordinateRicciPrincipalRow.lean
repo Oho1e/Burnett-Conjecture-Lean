@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GeometricPrincipalIdentity
-import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.GeometricPrincipalIdentity
+public import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-!
 # Coordinate coefficients and differential row for the linearized Ricci operator

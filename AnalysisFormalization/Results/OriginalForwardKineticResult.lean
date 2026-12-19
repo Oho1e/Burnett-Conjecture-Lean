@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalVariationalTransport
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.OriginalKineticRegionLift
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03Tail
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalVariationalTransport
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.OriginalKineticRegionLift
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalFrozenC03Tail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

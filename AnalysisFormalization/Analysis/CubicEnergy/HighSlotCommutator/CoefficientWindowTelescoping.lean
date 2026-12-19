@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000
@@ -10,10 +14,12 @@ open AnalysisFormalization.A02.FrequencySplit
 open Filter Finset
 open scoped FourierTransform Topology BigOperators
 
-private def coefficientDouble : E ≃L[ℝ] E :=
+def CoefficientWindowTelescopingAux.coefficientDouble : E ≃L[ℝ] E :=
   (LinearEquiv.smulOfNeZero (K := ℝ) (M := E) 2 (by norm_num)).toContinuousLinearEquiv
 
-private def coefficientDoubleWindow (χ : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
+open CoefficientWindowTelescopingAux
+
+def CoefficientWindowTelescopingAux.coefficientDoubleWindow (χ : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
   SchwartzMap.compCLMOfContinuousLinearEquiv ℂ coefficientDouble χ
 
 /-- The exact difference of two fixed dilations of the same low-pass profile. -/

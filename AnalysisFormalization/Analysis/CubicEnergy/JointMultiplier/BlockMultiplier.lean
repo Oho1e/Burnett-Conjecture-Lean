@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BilinearKernel
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BilinearKernel
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-! # The symbol of a dilated joint convolution kernel -/
 

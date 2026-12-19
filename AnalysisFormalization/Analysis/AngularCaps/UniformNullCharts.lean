@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-! # Uniform transversality on projective null charts for compact families -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.ScaledPicardPathIFT
-import AnalysisFormalization.Geometry.Cotangent.LocalFlowODEUniqueness
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.ScaledPicardPathIFT
+public import AnalysisFormalization.Geometry.Cotangent.LocalFlowODEUniqueness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

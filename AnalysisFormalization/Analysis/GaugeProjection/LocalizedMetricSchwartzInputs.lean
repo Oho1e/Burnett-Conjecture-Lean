@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
-import AnalysisFormalization.Geometry.ConnectionDifference
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+public import AnalysisFormalization.Geometry.ConnectionDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000
@@ -20,11 +24,13 @@ abbrev SmoothCoordinateComponents (g : CoordinateSpace → Tensor2) : Prop :=
 def localizedMetricEntry (g g₀ : CoordinateSpace → Tensor2) (χ : CoordinateSpace → ℝ)
     (i j : Index) (x : CoordinateSpace) : ℝ := χ x * (g x i j - g₀ x i j)
 
-private theorem localizedMetricEntry_smooth (g g₀ : CoordinateSpace → Tensor2)
+theorem LocalizedMetricSchwartzInputsAux.localizedMetricEntry_smooth (g g₀ : CoordinateSpace → Tensor2)
     (hg : SmoothCoordinateComponents g) (hg₀ : SmoothCoordinateComponents g₀)
     (χ : CoordinateSpace → ℝ) (hχ : ContDiff ℝ ∞ χ) (i j : Index) :
     ContDiff ℝ ∞ (localizedMetricEntry g g₀ χ i j) :=
   hχ.mul ((hg i j).sub (hg₀ i j))
+
+open LocalizedMetricSchwartzInputsAux
 
 /-- The original cutoff metric fluctuation on the Schwartz Fourier domain. -/
 def localizedMetricSchwartz (g g₀ : CoordinateSpace → Tensor2)

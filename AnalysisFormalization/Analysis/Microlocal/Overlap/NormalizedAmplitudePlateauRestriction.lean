@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPhysicalBasePlateau
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAmplitudePlateau
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPhysicalBasePlateau
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAmplitudePlateau
+
+@[expose] public section
 
 /-! Normalize the actual complex amplitude entries by the original chart cutoffs. -/
 

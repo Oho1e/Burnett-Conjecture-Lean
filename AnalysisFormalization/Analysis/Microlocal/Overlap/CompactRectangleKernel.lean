@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RectangularKernelWeakLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RectangularKernelWeakLimit
+
+@[expose] public section
 
 /-! Pairing across two compact coordinate windows without a common scalarization. -/
 set_option autoImplicit false

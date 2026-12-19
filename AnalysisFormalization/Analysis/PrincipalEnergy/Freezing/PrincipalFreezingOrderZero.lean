@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingWeakJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroCubicPlacements
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedOrderZeroJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingWeakJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroCubicPlacements
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedOrderZeroJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6300000

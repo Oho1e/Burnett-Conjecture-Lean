@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-!
 # Common local cutoffs inside two preferred-chart cutoffs

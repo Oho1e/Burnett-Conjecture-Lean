@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.NormalizedBaseIdentification
+public import Mathlib.MeasureTheory.Group.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

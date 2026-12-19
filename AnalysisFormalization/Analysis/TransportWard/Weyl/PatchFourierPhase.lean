@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

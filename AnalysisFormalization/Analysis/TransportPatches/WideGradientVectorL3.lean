@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.WidePatchErrorInterpolation
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WidePatchErrorInterpolation
+
+@[expose] public section
 
 /-! Whole-vector L³ norms for the ordered gradient, using the same coordinate fields. -/
 set_option autoImplicit false

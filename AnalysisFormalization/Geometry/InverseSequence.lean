@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.InverseField
+module
+
+public import AnalysisFormalization.Geometry.InverseField
+
+@[expose] public section
 
 /-! # Uniform convergence of genuine inverse metric fields on a compact set -/
 
@@ -22,7 +26,7 @@ theorem continuous_inverseMetric_restrict {X : Type*} [TopologicalSpace X]
   have eq : (fun x : K => matrixInverse (covariant (g x) b)) =
       (fun x : K => contravariant (g x) (hn x x.property) b) :=
     funext fun x => matrixInverse_covariant (g x) (hn x x.property) (hs x x.property) b
-  exact eq ▸ (continuousOn_inverseMetric g b K hc hn hs).restrict
+  exact eq ▸ (continuousOn_inverseMetric g b K hc hn hs).domRestrict
 
 /-- A single inverse bound works for the limit and for the eventual estimates on the approximants. -/
 theorem compact_uniform_inverseMetric {ι X : Type*} [TopologicalSpace X]

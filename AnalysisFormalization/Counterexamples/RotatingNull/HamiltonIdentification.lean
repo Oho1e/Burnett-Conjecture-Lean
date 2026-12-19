@@ -1,4 +1,9 @@
-import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
+module
+
+public import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
+public import Mathlib.Analysis.Calculus.FDeriv.Pow
+
+@[expose] public section
 
 /-! # Canonical partial derivatives of the flat quadratic Hamiltonian -/
 
@@ -55,8 +60,8 @@ theorem momentum_hasFDerivAt (x : Base) (ξ : Covector) :
     simp only [Pi.add_apply, Pi.neg_apply]
     ring
   · ext v
-    simp only [ContinuousLinearMap.smul_apply, ContinuousLinearMap.add_apply,
-      ContinuousLinearMap.neg_apply, smul_eq_mul]
+    simp only [smul_apply, add_apply,
+      neg_apply, smul_eq_mul]
     ring
 
 theorem momentumPartial_P (i : Index) (x : Base) (ξ : Covector) :

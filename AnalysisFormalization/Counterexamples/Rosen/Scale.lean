@@ -1,12 +1,16 @@
-import AnalysisFormalization.Counterexamples.Rosen.Phase
-import AnalysisFormalization.Counterexamples.Rosen.Coordinates
-import Mathlib.Analysis.SpecialFunctions.Exp
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Phase
+public import AnalysisFormalization.Counterexamples.Rosen.Coordinates
+public import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # Size and derivative bounds for the two-scale metric sequence -/
 

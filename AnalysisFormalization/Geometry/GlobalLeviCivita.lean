@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.GlobalCovariantDerivative
-import AnalysisFormalization.Geometry.ChartDifferential
-import AnalysisFormalization.Geometry.AffineConnection
-import AnalysisFormalization.Geometry.ChartLieBracket
+module
+
+public import AnalysisFormalization.Geometry.GlobalCovariantDerivative
+public import AnalysisFormalization.Geometry.ChartDifferential
+public import AnalysisFormalization.Geometry.AffineConnection
+public import AnalysisFormalization.Geometry.ChartLieBracket
+
+@[expose] public section
 
 /-!
 # The global metric connection preserves its metric and has zero torsion

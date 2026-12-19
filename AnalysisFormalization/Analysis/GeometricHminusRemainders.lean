@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.LocalWeakRicci
-import AnalysisFormalization.Analysis.StrongL2Hminus
+module
+
+public import AnalysisFormalization.Analysis.LocalWeakRicci
+public import AnalysisFormalization.Analysis.StrongL2Hminus
+
+@[expose] public section
 
 set_option autoImplicit false
 

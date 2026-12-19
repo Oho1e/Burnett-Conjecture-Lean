@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.SymmetricEnergy
-import Mathlib.Analysis.InnerProductSpace.Continuous
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.SymmetricEnergy
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+
+@[expose] public section
 
 /-! The fixed background pairing and the exact coefficient of the quadratic Euler limit. -/
 

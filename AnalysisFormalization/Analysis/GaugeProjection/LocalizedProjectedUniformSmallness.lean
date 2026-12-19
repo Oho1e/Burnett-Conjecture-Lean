@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedUniformSmallness
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedUniformSmallness
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 

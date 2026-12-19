@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFromTime
-import AnalysisFormalization.Geometry.Cotangent.CanonicalTestDerivative
-import AnalysisFormalization.Geometry.Cotangent.ActualWeightedLiftMoments
-import Mathlib.Geometry.Manifold.Algebra.LieGroup
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFromTime
+public import AnalysisFormalization.Geometry.Cotangent.CanonicalTestDerivative
+public import AnalysisFormalization.Geometry.Cotangent.ActualWeightedLiftMoments
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5900000

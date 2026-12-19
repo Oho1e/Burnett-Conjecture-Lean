@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.MetricJetNaturality
-import AnalysisFormalization.Geometry.ChartVectorField
+module
+
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+public import AnalysisFormalization.Geometry.ChartVectorField
+
+@[expose] public section
 
 /-!
 # Nonlinear connection terms on actual coordinate vectors

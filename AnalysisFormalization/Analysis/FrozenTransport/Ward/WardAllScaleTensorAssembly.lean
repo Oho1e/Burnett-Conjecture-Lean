@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualPhasePatch
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import Mathlib.LinearAlgebra.Multilinear.Basic
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualPhasePatch
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import Mathlib.LinearAlgebra.Multilinear.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6200

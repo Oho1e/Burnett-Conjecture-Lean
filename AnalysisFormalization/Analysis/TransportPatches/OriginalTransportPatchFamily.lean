@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
-import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
-import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Consumer
-import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalProjectedPatchSource
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Consumer
+public import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

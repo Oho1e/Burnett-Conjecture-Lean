@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactBaseFourierModes
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactBaseFourierModes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

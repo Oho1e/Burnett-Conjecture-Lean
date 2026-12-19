@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Curvature
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.LorentzVolume
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TensorTests
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Curvature
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.LorentzVolume
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TensorTests
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5300000

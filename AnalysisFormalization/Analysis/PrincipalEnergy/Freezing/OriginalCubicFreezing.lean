@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicPolarization
-import Mathlib.Tactic.Linarith
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicPolarization
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10500000

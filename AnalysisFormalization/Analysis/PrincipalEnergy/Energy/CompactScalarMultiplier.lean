@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalSmoothCoefficientL2
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactSchwartzDomain
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalSmoothCoefficientL2
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5700000

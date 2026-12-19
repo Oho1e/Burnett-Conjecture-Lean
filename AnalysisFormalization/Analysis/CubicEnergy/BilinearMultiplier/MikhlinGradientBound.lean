@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradient
+
+@[expose] public section
 
 /-! # Control of the radial multiplier by the Fréchet derivative -/
 

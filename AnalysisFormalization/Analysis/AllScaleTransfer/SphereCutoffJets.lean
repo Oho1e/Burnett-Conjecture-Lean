@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedJets
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowCyclicTest
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HomogeneousMultiplier
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedJets
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowCyclicTest
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HomogeneousMultiplier
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

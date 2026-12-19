@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdVariationCubicDensity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdVariationCubicDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

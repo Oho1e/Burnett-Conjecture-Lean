@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DirectionalAmplitudeSymbolBounds
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DirectionalAmplitudeSymbolBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

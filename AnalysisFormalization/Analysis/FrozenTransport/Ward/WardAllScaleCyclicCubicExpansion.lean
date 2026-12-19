@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThreeGauge
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinPhysical
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearSymmetry
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThreeGauge
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinPhysical
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearSymmetry
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200
@@ -15,7 +19,9 @@ open AnalysisFormalization.Analysis.TransportWardSymbol
 open AnalysisFormalization.P01 (ProjectionSchwartzMatrix)
 open AnalysisFormalization.V08 (originalGaugeSpectrum signedCyclicPhase)
 
-private abbrev WardSpectrum := E → ComplexTensor2
+abbrev WardAllScaleCyclicCubicExpansionAux.WardSpectrum := E → ComplexTensor2
+
+open WardAllScaleCyclicCubicExpansionAux
 
 /-- The genuine symmetric cyclic energy integrand, with the exact factor
 from the three original test placements. -/

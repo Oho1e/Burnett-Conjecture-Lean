@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CanonicalTrajectories
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

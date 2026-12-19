@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylOrderedKernel
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCovarianceContraction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylHomogeneousTail
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCovarianceKernel
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylOrderedKernel
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCovarianceContraction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylHomogeneousTail
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCovarianceKernel
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

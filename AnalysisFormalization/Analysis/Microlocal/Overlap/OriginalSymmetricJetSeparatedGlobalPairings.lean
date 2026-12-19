@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSeparatedChartPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactRectangleKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSeparatedChartPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactRectangleKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+
+@[expose] public section
 
 /-! Apply the actual global separated pairing to the original covariant jets. -/
 

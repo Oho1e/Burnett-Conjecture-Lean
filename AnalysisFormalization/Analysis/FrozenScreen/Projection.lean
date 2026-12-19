@@ -1,9 +1,13 @@
-import AnalysisFormalization.Algebra.RicciSymbol
-import Mathlib.LinearAlgebra.Matrix.DotProduct
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.NoncommRing
+module
+
+public import AnalysisFormalization.Algebra.RicciSymbol
+public import Mathlib.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

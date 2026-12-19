@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.AmplitudeJointMixedRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.PhasedJointProfileShift
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeRapidProfile
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeShiftIdentity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DirectionalAmplitudeSymbolBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.AmplitudeJointMixedRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.PhasedJointProfileShift
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeRapidProfile
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeShiftIdentity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DirectionalAmplitudeSymbolBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6900000

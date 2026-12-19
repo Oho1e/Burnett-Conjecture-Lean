@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakEstimate
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakEstimate
+
+@[expose] public section
 
 /-! # Splitting a convolution input at a positive level -/
 
@@ -51,16 +55,15 @@ theorem kernel_height_split (K : Space → ℂ) (hK : Continuous K) (D : ℝ) (h
       kernelApply K f x = ∫ y, (K (x - y) * h y + K (x - y) * l y) := by
         apply integral_congr_ae
         filter_upwards with y
-        change K (x - y) * f y = _
         rw [partition y, mul_add]
       _ = _ := integral_add (kernel_integrand K hK D hD hi x) (kernel_integrand K hK D hD li x)
   · refine lintegral_congr fun x => ?_
     change ‖h x‖ₑ = if ENNReal.ofReal t < ENNReal.ofReal ‖f x‖ then ENNReal.ofReal ‖f x‖ else 0
     by_cases hx : t < ‖f x‖
     · have above := (ENNReal.ofReal_lt_ofReal_iff (ht.trans hx)).mpr hx
-      rw [if_pos above, show h x = f x from indicator_of_mem (show x ∈ H from hx) f, ofReal_norm]
+      rw [ite_eq_left above, show h x = f x from indicator_of_mem (show x ∈ H from hx) f, ofReal_norm]
     · have below := not_lt_of_ge (ENNReal.ofReal_le_ofReal (not_lt.mp hx))
-      rw [if_neg below, show h x = 0 from indicator_of_notMem (show x ∉ H from hx) f, eNorm_zero]
+      rw [ite_eq_right below, show h x = 0 from indicator_of_notMem (show x ∉ H from hx) f, eNorm_zero]
   · have square : eLpNorm l 2 volume ^ 2 = ∫⁻ x, ‖l x‖ₑ ^ 2 := by
       simpa using eLpNorm_nnreal_pow_eq_lintegral (p := 2) (by norm_num) lm.aestronglyMeasurable
     rw [square, ← lintegral_indicator hL]

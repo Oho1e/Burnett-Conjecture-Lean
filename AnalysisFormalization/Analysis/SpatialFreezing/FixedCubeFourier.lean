@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Fourier.FourierTransform
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+
+@[expose] public section
 
 /-! # Spatial Fourier coefficients on a fixed coordinate cube -/
 

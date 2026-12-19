@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeMatrixSource
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeMatrixSource
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

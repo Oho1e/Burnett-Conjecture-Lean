@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ContravariantTensor
-import AnalysisFormalization.Analysis.MeasureWeakRicci
-import AnalysisFormalization.Analysis.Sobolev.TestJet
+module
+
+public import AnalysisFormalization.Geometry.ContravariantTensor
+public import AnalysisFormalization.Analysis.MeasureWeakRicci
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+
+@[expose] public section
 
 /-! Transport coordinate Ricci moments to genuine contravariant tensor tests on a chart. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityPrincipalPhase
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityPrincipalPhase
+
+@[expose] public section
 
 /-! The exact sign and radian normalization of the frozen Hessian's
 principal Poisson bracket with the same scalar symbol. -/

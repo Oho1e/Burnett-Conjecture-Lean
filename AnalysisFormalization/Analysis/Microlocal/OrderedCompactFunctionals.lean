@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactSquarePositivity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactSquarePositivity
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -15,8 +19,10 @@ open AnalysisFormalization.Microlocal.SeparableSupBound (eventually_finiteSepara
   offzero_symbol_bound_of_sphere norm_limit_le_of_eventually_le_add)
 open scoped InnerProduct BigOperators ContDiff Topology ComplexConjugate
 
-private def Q (A : ComplexL2 Space →L[ℂ] ComplexL2 Space) (x : ComplexL2 Space) : ℂ :=
+def OrderedCompactFunctionalsAux.Q (A : ComplexL2 Space →L[ℂ] ComplexL2 Space) (x : ComplexL2 Space) : ℂ :=
   inner ℂ x (A x)
+
+open OrderedCompactFunctionalsAux
 
 /-- Polarization for the operator-second pairing of an arbitrary complex-linear operator. -/
 theorem four_mul_orderedPairing_eq_quadratic (A : ComplexL2 Space →L[ℂ] ComplexL2 Space)

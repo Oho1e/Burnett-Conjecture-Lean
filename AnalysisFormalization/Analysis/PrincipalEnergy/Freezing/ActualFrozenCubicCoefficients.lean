@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenCoefficientPrincipalEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SharedLocalizedCoefficient
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenCoefficientPrincipalEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SharedLocalizedCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8000000

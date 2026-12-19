@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Sobolev.Pairing
-import AnalysisFormalization.Analysis.Sobolev.L2Bounds
-import AnalysisFormalization.Analysis.IBP.LocalizedIBP
-import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.Pairing
+public import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+public import AnalysisFormalization.Analysis.IBP.LocalizedIBP
+public import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+
+@[expose] public section
 
 /-! # Localized wave sources in the dual of the completed first jet -/
 

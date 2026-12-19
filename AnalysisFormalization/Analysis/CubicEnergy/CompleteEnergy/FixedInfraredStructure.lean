@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfrared
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfrared
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
+
+@[expose] public section
 
 /-! # Linear pullback on complex Lp spaces -/
 
@@ -47,19 +51,21 @@ theorem eLpNorm_comp_linearEquiv {p : ℝ≥0∞} (hp : p ≠ ∞) {f : Space �
   rw [← eLpNorm_map_measure mapped A.continuous.measurable.aemeasurable, map_linear_volume,
     eLpNorm_smul_measure_of_ne_top hp f _ hf, pullbackNormFactor, smul_eq_mul]
 
-private def pullbackRep {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) (f : ComplexLp p) : ComplexLp p :=
+def LinearLpPullbackAux.pullbackRep {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) (f : ComplexLp p) : ComplexLp p :=
   (memLp_comp_linearEquiv A (Lp.memLp f)).toLp (f ∘ A)
 
-private theorem pullbackRep_ae {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) (f : ComplexLp p) :
+open LinearLpPullbackAux
+
+theorem LinearLpPullbackAux.pullbackRep_ae {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) (f : ComplexLp p) :
     (pullbackRep A f : Space → ℂ) =ᵐ[volume] f ∘ A :=
   (memLp_comp_linearEquiv A (Lp.memLp f)).coeFn_toLp
 
-private theorem pullbackRep_norm {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : p ≠ ∞)
+theorem LinearLpPullbackAux.pullbackRep_norm {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : p ≠ ∞)
     (A : Space ≃L[ℝ] Space) (f : ComplexLp p) : ‖pullbackRep A f‖ = (pullbackNormFactor A p).toReal * ‖f‖ := by
   rw [Lp.norm_def (pullbackRep A f), eLpNorm_congr_ae (pullbackRep_ae A f),
     eLpNorm_comp_linearEquiv hp A (Lp.aestronglyMeasurable f), ENNReal.toReal_mul, ← Lp.norm_def f]
 
-private def pullbackLinear {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) : ComplexLp p →ₗ[ℂ] ComplexLp p where
+def LinearLpPullbackAux.pullbackLinear {p : ℝ≥0∞} (A : Space ≃L[ℝ] Space) : ComplexLp p →ₗ[ℂ] ComplexLp p where
   toFun := pullbackRep A
   map_add' := by
     intro f g

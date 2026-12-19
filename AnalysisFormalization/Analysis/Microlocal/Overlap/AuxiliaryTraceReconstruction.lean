@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTracePositive
-import Mathlib.MeasureTheory.VectorMeasure.WithDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTracePositive
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
+
+@[expose] public section
 
 /-! The positive auxiliary trace gives a normalized density of the same entry measures. -/
 

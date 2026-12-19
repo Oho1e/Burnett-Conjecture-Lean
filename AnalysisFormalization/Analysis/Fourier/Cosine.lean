@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Fourier.Modulation
+module
+
+public import AnalysisFormalization.Analysis.Fourier.Modulation
+
+@[expose] public section
 
 /-! # Fourier transforms of cosine-modulated functions -/
 

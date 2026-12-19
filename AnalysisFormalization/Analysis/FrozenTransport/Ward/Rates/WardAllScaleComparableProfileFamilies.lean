@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableBrackets
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableBrackets
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7300
@@ -22,7 +26,9 @@ open AnalysisFormalization.C02.WardAllScaleComparableFactorsSupport (wardCompara
 open AnalysisFormalization.C02.WardAllScaleHighGaugePowersSupport (raisedWardScreenEntry raisedWardGaugeComponent)
 open AnalysisFormalization.C02.WardAllScaleTwoGaugePowersSupport (wardTwoGaugePair raisedScreenBilinear)
 
-private abbrev WardJointComparable := E × Joint
+abbrev WardAllScaleComparableProfileFamiliesAux.WardJointComparable := E × Joint
+
+open WardAllScaleComparableProfileFamiliesAux
 
 /-- The actual comparable Ward phase factors are smooth jointly in the
 frozen center and all nonzero signed-frequency variables. -/

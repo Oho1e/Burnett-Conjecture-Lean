@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+
+@[expose] public section
 
 /-! # Smoothness of the divided cap profiles -/
 

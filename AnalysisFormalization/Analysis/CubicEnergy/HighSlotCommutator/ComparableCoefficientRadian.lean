@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableTestedSum
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableTestedSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

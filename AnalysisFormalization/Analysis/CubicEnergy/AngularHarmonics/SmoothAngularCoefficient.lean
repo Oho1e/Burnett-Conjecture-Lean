@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointAngularComplexCoefficient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointAngularComplexCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

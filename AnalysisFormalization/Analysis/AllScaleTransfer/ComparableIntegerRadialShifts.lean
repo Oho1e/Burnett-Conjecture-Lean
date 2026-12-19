@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
-import AnalysisFormalization.Analysis.AllScaleTransfer.ComparableThirdAnnulus
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioAnnularShifts
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ComparableThirdAnnulus
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioAnnularShifts
+
+@[expose] public section
 
 set_option autoImplicit false
 

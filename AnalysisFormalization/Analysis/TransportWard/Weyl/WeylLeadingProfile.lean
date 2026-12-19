@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylResidualBound
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylResidualBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

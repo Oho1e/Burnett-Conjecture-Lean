@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

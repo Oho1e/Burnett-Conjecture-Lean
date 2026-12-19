@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormDecay
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormDecay
+
+@[expose] public section
 
 /-! # Bounds for homogeneous jets on compact annuli -/
 

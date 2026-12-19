@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.HormanderOrderOne
-import AnalysisFormalization.Analysis.PrincipalEnergy
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.HormanderOrderOne
+public import AnalysisFormalization.Analysis.PrincipalEnergy
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+
+@[expose] public section
 
 set_option autoImplicit false
 

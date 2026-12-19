@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000
@@ -38,8 +42,10 @@ theorem gaugeDyadicAngularSymbol_degreeZero (a b c d : Fin 4) :
 
 private theorem tau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def projectionInfraredDifference (ν : E) : ℝ :=
+def ProjectedCutoffActionAux.projectionInfraredDifference (ν : E) : ℝ :=
   gaugeProjectionInfrared (tau * ‖ν‖) - (1 - radialCore ν)
+
+open ProjectedCutoffActionAux
 
 private theorem projectionInfraredDifference_eq_zero_near (ν : E)
     (hν : tau * ‖ν‖ < 1) (hν' : ‖ν‖ < 1) :
@@ -52,10 +58,10 @@ private theorem projectionInfraredDifference_eq_zero_far (ν : E) (hν : 2 ≤ t
   simp [projectionInfraredDifference, gaugeProjectionInfrared_one hν,
     radialCore_eq_zero ν hν']
 
-private def projectionCorrectionSymbol (m : BoundedSymbol E) (ν : E) : ℂ :=
+def ProjectedCutoffActionAux.projectionCorrectionSymbol (m : BoundedSymbol E) (ν : E) : ℂ :=
   (projectionInfraredDifference ν : ℂ) * m ν
 
-private theorem projectionCorrectionSymbol_smooth (m : BoundedSymbol E)
+theorem ProjectedCutoffActionAux.projectionCorrectionSymbol_smooth (m : BoundedSymbol E)
     (hm : ContDiffOn ℝ ∞ (m : E → ℂ) ({0}ᶜ : Set E)) :
     ContDiff ℝ ∞ (projectionCorrectionSymbol m) := by
   refine contDiff_iff_contDiffAt.mpr fun ν => ?_
@@ -75,7 +81,7 @@ private theorem projectionCorrectionSymbol_smooth (m : BoundedSymbol E)
     exact (Complex.ofRealCLM.contDiff.contDiffAt.comp ν hdiff).mul
       (hm.contDiffAt (isOpen_compl_singleton.mem_nhds hν))
 
-private theorem projectionCorrectionSymbol_compact (m : BoundedSymbol E) :
+theorem ProjectedCutoffActionAux.projectionCorrectionSymbol_compact (m : BoundedSymbol E) :
     HasCompactSupport (projectionCorrectionSymbol m) := by
   let R := max 2 (2 / tau)
   have hsupport : Function.support (projectionCorrectionSymbol m) ⊆

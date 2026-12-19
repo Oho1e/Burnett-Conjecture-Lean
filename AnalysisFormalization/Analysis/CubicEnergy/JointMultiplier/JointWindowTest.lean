@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearFourier
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearFourier
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
+
+@[expose] public section
 
 /-! # Schwartz tests given by a dilated Fourier window -/
 
@@ -12,13 +16,15 @@ open AnalysisFormalization.Analysis.ShiftedFourierWindow
 open FourierTransform MeasureTheory
 open scoped FourierTransform RealInnerProductSpace
 
-private theorem dilated_temp (a : SchwartzMap E ℂ) (s : ℝ) :
+theorem JointWindowTestAux.dilated_temp (a : SchwartzMap E ℂ) (s : ℝ) :
     (fun z : E => a (s • z)).HasTemperateGrowth := by
   by_cases hs : s = 0
   · simp only [hs, zero_smul]
     exact Function.HasTemperateGrowth.const _
   · let scale := (LinearEquiv.smulOfNeZero (K := ℝ) (M := E) s hs).toContinuousLinearEquiv
     exact (SchwartzMap.compCLMOfContinuousLinearEquiv ℂ scale a).hasTemperateGrowth
+
+open JointWindowTestAux
 
 /-- Multiply the Fourier transform of a Schwartz function by the dilated window. -/
 def windowTest (a f : SchwartzMap E ℂ) (s : ℝ) : SchwartzMap E ℂ :=

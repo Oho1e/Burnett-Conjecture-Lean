@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

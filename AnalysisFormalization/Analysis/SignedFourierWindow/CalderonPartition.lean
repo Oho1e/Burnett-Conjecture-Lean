@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBalls
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBalls
+
+@[expose] public section
 
 /-! # Measurable regions between the selected balls and their enlargements -/
 

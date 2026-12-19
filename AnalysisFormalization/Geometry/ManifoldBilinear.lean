@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ManifoldMetricTransition
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetricTransition
+
+@[expose] public section
 
 /-!
 # Global bilinear sections supply actual chart data

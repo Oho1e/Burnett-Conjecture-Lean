@@ -1,4 +1,8 @@
-import AnalysisFormalization.Rosen.Closure
+module
+
+public import AnalysisFormalization.Rosen.Closure
+
+@[expose] public section
 
 /-! # Weak-star limits from the physical hypotheses -/
 

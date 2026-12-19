@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalIntrinsicPhysicalReflection
-import AnalysisFormalization.Analysis.TransportClosure.C04OddChartPartition
-import AnalysisFormalization.Analysis.TransportPatches.TransportNumericalLimit
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalIntrinsicPhysicalReflection
+public import AnalysisFormalization.Analysis.TransportClosure.C04OddChartPartition
+public import AnalysisFormalization.Analysis.TransportPatches.TransportNumericalLimit
+
+@[expose] public section
 
 /-! From the local two-scale inequality to global transport for
 the particular measure of the original quadratic construction. -/

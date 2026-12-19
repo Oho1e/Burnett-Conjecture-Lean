@@ -1,4 +1,8 @@
-import AnalysisFormalization.Algebra.LorentzPhysical
+module
+
+public import AnalysisFormalization.Algebra.LorentzPhysical
+
+@[expose] public section
 
 noncomputable section
 

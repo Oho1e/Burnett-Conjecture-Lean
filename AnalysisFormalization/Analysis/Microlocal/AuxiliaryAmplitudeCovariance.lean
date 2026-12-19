@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

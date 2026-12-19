@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelSummation
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSlotExpansion
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelSummation
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSlotExpansion
+
+@[expose] public section
 
 /-! # Dyadic bounds for the three placements of the low window -/
 

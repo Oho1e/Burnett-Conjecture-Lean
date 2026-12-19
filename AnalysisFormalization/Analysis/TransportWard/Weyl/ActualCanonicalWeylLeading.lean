@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualDensityBaseSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalBracketDecomposition
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualDensityBaseSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalBracketDecomposition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 340000

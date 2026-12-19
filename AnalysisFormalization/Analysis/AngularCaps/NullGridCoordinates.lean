@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.NullChartGraph
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.NullChartGraph
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-! # Finite grid labels for projective null sectors -/
 

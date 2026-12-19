@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniSmoothPath
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniSmoothPath
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 /-! Differentiation under a fixed compact coordinate integral. -/
 

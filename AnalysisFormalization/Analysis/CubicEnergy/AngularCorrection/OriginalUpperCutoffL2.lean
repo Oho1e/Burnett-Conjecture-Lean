@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.UpperFrequencyCutoffCanonical
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHermitianWeakEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.UpperFrequencyCutoffCanonical
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHermitianWeakEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -23,9 +27,11 @@ private theorem inner_eq_of_schwartz {x y : FirstOrderLp 2}
   exact (CMBilinearDual.schwartz_toLp_denseRange 2 (by norm_num)).induction_on v
     (isClosed_eq (continuous_id.inner continuous_const) (continuous_id.inner continuous_const)) h
 
-private def radialBallBump : ContDiffBump (0 : E) := ⟨1, 2, by norm_num, by norm_num⟩
+def OriginalUpperCutoffL2Aux.radialBallBump : ContDiffBump (0 : E) := ⟨1, 2, by norm_num, by norm_num⟩
 
-private def radialLowCutoff (r : ℝ) (x : E) : ℝ := radialBallBump (r⁻¹ • x)
+open OriginalUpperCutoffL2Aux
+
+def OriginalUpperCutoffL2Aux.radialLowCutoff (r : ℝ) (x : E) : ℝ := radialBallBump (r⁻¹ • x)
 
 private theorem radialLowCutoff_eq_one {r : ℝ} (hr : 0 < r) {x : E} (hx : ‖x‖ ≤ r) :
     radialLowCutoff r x = 1 := by
@@ -34,9 +40,9 @@ private theorem radialLowCutoff_eq_one {r : ℝ} (hr : 0 < r) {x : E} (hx : ‖x
     ← div_eq_inv_mul]
   exact (div_le_one hr).2 hx
 
-private abbrev Test := SchwartzMap E ℂ
+abbrev OriginalUpperCutoffL2Aux.Test := SchwartzMap E ℂ
 
-private def upperFrequencySymbol (Λ : ℝ) : BoundedSymbol E where
+def OriginalUpperCutoffL2Aux.upperFrequencySymbol (Λ : ℝ) : BoundedSymbol E where
   toFun ξ := radialLowCutoff Λ (tau • ξ)
   measurable := by
     have hscale : Continuous (fun ξ : E => Λ⁻¹ • (tau • ξ)) :=

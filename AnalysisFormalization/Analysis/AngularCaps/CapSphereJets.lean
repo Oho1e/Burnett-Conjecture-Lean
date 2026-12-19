@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
-import AnalysisFormalization.Analysis.AngularCaps.UniformNullCapCharts
-import AnalysisFormalization.Analysis.AngularCaps.ActualBaseCapJets
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+public import AnalysisFormalization.Analysis.AngularCaps.UniformNullCapCharts
+public import AnalysisFormalization.Analysis.AngularCaps.ActualBaseCapJets
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

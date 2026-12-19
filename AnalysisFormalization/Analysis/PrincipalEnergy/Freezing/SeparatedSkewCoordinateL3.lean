@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewL3
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewDifferentiation
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewL3
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewDifferentiation
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

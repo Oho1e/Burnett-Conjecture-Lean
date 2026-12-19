@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.CausalVolumeTimeOnPaths
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalOrbitCompleteness
+module
+
+public import AnalysisFormalization.Geometry.Causality.CausalVolumeTimeOnPaths
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalOrbitCompleteness
+
+@[expose] public section
 
 set_option autoImplicit false
 

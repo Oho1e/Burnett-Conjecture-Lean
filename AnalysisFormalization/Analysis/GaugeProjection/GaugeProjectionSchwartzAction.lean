@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionTemperate
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000
@@ -16,7 +20,7 @@ private def frequencyDilation : E →L[ℝ] E := tau • ContinuousLinearMap.id 
 
 private theorem order_le_smooth (n : ℕ) : (n : WithTop ℕ∞) ≤ ∞ := WithTop.coe_le_coe.mpr le_top
 
-private theorem scaledComplexProjectionSymbol_hasTemperateGrowth (a b c d : Fin 4) :
+theorem GaugeProjectionSchwartzActionAux.scaledComplexProjectionSymbol_hasTemperateGrowth (a b c d : Fin 4) :
     Function.HasTemperateGrowth
       (fun ν : E => (regularizedGaugeProjectionSymbol a b c d (tau • ν) : ℂ)) := by
   let m := regularizedGaugeProjectionSymbol a b c d
@@ -49,6 +53,8 @@ private theorem scaledComplexProjectionSymbol_hasTemperateGrowth (a b c d : Fin 
       exact (mul_le_mul_of_nonneg_right (le_max_right 0 C) (by positivity)).trans
         (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (by positivity) (hScale x) k) hM)
     _ = _ := by rw [mul_pow]; ring
+
+open GaugeProjectionSchwartzActionAux
 
 /-- The projection's scalar Fourier multiplier as an actual Schwartz map. -/
 def gaugeProjectionSchwartzComponent (a b c d : Fin 4) :

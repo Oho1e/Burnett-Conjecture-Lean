@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedIntegerRadialFactor
+
+@[expose] public section
 
 /-! # Frequency support of a finite radial factor -/
 

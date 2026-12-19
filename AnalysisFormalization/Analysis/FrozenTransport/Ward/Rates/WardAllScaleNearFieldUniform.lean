@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfilesUniform
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolBound
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolMeasurable
-import AnalysisFormalization.Analysis.AngularCaps.ActualFieldCapAngularL3
-import AnalysisFormalization.Analysis.AngularCaps.UniformNullCapCharts
-import AnalysisFormalization.Geometry.InverseField
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfilesUniform
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolBound
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearSymbolMeasurable
+public import AnalysisFormalization.Analysis.AngularCaps.ActualFieldCapAngularL3
+public import AnalysisFormalization.Analysis.AngularCaps.UniformNullCapCharts
+public import AnalysisFormalization.Geometry.InverseField
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 10500

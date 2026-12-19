@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CoefficientRates
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CoefficientRates
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

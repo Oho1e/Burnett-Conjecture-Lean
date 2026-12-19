@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CotlarStein
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CotlarStein
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import AnalysisFormalization.Analysis.H1FourierEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+
+@[expose] public section
 
 /-! # The Fourier symbol of a coordinate derivative in radian variables -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

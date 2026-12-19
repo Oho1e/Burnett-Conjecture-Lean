@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationLevel
-import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationBottom
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationLevel
+public import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationBottom
+
+@[expose] public section
 
 /-! # Integration of the distribution estimate for convolution kernels -/
 

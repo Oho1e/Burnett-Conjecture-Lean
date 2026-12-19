@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ChartVectorField
+module
+
+public import AnalysisFormalization.Geometry.ChartVectorField
+
+@[expose] public section
 
 /-!
 # The actual manifold scalar differential in a preferred tangent chart

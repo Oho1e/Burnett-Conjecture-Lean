@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.LowGaugeAngularJetBounds
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
-import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.LowGaugeAngularJetBounds
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
+public import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

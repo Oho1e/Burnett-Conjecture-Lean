@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledAtlasFiniteShiftRemainder
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledCorrection
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledAtlasTail
-import AnalysisFormalization.Analysis.AllScaleTransfer.AtlasSphereEndpoint
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFirstLowSupport
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledAtlasFiniteShiftRemainder
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledCorrection
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledAtlasTail
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AtlasSphereEndpoint
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFirstLowSupport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8500000

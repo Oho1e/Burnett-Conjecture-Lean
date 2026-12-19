@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicTest
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleParametricCyclic
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicTest
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleParametricCyclic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6800
@@ -17,10 +21,12 @@ open scoped ContDiff Interval Topology
 
 abbrev WardParabolicTestPoint := E × NullCoordinateMap × ℝ × NullFrequencyCoordinates
 
-private def wardParabolicTestDirection (p : WardParabolicTestPoint) : E :=
+def WardAllScaleNearParabolicSmoothAux.wardParabolicTestDirection (p : WardParabolicTestPoint) : E :=
   p.2.1 (parabolicRemainder p.2.2.1 p.2.2.2)
 
-private def wardParabolicTestSegment (p : WardParabolicTestPoint) (t : ℝ) : E :=
+open WardAllScaleNearParabolicSmoothAux
+
+def WardAllScaleNearParabolicSmoothAux.wardParabolicTestSegment (p : WardParabolicTestPoint) (t : ℝ) : E :=
   p.2.2.2.1 • p.2.1 nullAxis + t • (p.2.2.1 • wardParabolicTestDirection p)
 
 def wardParabolicTestDomain (ρ : ℝ) : Set WardParabolicTestPoint :=

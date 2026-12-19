@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableRealCoefficientEmbedding
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableLocalWindowMajorant
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableRealCoefficientEmbedding
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableLocalWindowMajorant
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

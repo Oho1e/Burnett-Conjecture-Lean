@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetWindowPrincipalChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetFormCovarianceTrace
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetWindowPrincipalChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetFormCovarianceTrace
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+
+@[expose] public section
 
 /-! The actual form with compact-window symbols and one cosphere contraction. -/
 set_option autoImplicit false

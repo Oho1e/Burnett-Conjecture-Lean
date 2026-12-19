@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualTwoWindowParaproduct
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralWaveletSynthesis
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualTwoWindowParaproduct
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralWaveletSynthesis
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

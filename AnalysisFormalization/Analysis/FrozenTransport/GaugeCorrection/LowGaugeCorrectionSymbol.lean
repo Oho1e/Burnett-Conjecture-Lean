@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseExtension
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedLowGaugePotential
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseExtension
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedLowGaugePotential
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3800

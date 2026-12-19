@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Inclusion
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Inclusion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

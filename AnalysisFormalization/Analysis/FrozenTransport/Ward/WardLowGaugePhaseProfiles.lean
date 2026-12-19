@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.ActualWardPhaseSchwartz
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseSmooth
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedGaugePotentialJets
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.ActualWardPhaseSchwartz
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CyclicLowPhaseSmooth
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.NormalizedGaugePotentialJets
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalLowGaugeCorrection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5800

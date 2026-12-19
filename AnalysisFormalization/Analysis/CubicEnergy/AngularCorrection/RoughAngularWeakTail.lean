@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RoughAngularCoefficientTail
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakQuarticBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RoughAngularCoefficientTail
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakQuarticBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000
@@ -14,9 +18,11 @@ open scoped BigOperators ComplexConjugate ENNReal NNReal
 local instance roughAngularWeakTailLpTwo : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance roughAngularWeakTailLpFour : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev Index := Fin 4
+abbrev RoughAngularWeakTailAux.Test := SchwartzMap E ℂ
+open RoughAngularWeakTailAux
+
+abbrev RoughAngularWeakTailAux.LP2 := FirstOrderLp 2
+abbrev RoughAngularWeakTailAux.Index := Fin 4
 
 private theorem inner_eq_of_schwartz {x y : LP2}
     (h : ∀ w : Test, inner ℂ (w.toLp 2 volume) x = inner ℂ (w.toLp 2 volume) y) : x = y := by

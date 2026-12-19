@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+
+@[expose] public section
 
 /-! # Physical and frequency pairings of the filtered Schwartz tests -/
 

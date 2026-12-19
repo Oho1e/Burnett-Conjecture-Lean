@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalOrderZeroLeft
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalOrderZeroLeft
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

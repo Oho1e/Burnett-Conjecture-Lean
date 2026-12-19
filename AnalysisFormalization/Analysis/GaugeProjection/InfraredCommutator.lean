@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.InfraredConvolution
-import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.InfraredConvolution
+public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000
@@ -13,7 +17,9 @@ open AnalysisFormalization.A02.FrequencySplit (E)
 open AnalysisFormalization.A07 (coordinateDerivative)
 open scoped NNReal ContDiff
 
-private abbrev direction (b : Fin 4) : E := EuclideanSpace.single b 1
+abbrev InfraredCommutatorAux.direction (b : Fin 4) : E := EuclideanSpace.single b 1
+
+open InfraredCommutatorAux
 
 /-- Actual differentiated commutator kernel of the fixed infrared factor.
 The sign is for \(J=I-K*\) and \([J,f]=Jf-fJ\). -/

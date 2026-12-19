@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientActualPacking
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductCover
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientActualPacking
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductCover
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

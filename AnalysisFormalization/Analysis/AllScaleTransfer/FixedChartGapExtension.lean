@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

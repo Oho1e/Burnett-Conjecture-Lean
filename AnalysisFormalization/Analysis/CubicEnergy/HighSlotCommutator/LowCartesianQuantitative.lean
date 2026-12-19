@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSeminorm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSeminorm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

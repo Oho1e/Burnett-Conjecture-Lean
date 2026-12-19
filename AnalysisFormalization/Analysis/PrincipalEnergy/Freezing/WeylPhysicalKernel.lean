@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylFrequencyShift
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfrared
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylFrequencyShift
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfrared
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2350000

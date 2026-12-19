@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+
+@[expose] public section
 
 /-! Consume the original-sequence overlap theorem as an ordered measure identity. -/
 

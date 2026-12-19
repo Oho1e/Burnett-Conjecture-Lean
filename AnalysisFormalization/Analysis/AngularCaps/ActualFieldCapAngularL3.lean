@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ActualCapAngularL3
-import AnalysisFormalization.Analysis.AngularCaps.CapFieldLp
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ActualCapAngularL3
+public import AnalysisFormalization.Analysis.AngularCaps.CapFieldLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

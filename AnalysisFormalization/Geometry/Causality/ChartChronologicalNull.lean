@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Causality.CausalVolumeContinuity
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import Mathlib.MeasureTheory.Measure.Haar.Unique
+module
+
+public import AnalysisFormalization.Geometry.Causality.CausalVolumeContinuity
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

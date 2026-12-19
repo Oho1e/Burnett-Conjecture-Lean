@@ -1,11 +1,15 @@
-import AnalysisFormalization.Counterexamples.Bianchi.Geometry
-import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
-import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeCutoffs
-import AnalysisFormalization.Geometry.LorentzVolume
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Matrix.Normed
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.Geometry
+public import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
+public import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeCutoffs
+public import AnalysisFormalization.Geometry.LorentzVolume
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Matrix.Normed
+
+@[expose] public section
 
 set_option autoImplicit false
 

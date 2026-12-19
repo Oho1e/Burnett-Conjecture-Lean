@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeSingleSymbolFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompleteCubicFreezingAtScale
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralPrincipalFreezingAtScale
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineTestComparison
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeSingleSymbolFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompleteCubicFreezingAtScale
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralPrincipalFreezingAtScale
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformAffineTestComparison
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalSteps
-import AnalysisFormalization.Geometry.Causality.ChronologicalVolume
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalSteps
+public import AnalysisFormalization.Geometry.Causality.ChronologicalVolume
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

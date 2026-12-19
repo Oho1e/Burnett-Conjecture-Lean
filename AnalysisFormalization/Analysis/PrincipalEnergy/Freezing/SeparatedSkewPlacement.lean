@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSpatialSkew
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSpatialSkew
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

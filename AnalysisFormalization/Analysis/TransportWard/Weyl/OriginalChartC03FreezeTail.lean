@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartPatchFreezing
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalReceivingPatchCubicBudget
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartPatchFreezing
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalReceivingPatchCubicBudget
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6300000

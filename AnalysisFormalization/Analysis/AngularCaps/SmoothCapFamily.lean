@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+
+@[expose] public section
 
 /-! # Uniform smooth partitions of a thin cone -/
 

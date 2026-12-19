@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
-import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
+public import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

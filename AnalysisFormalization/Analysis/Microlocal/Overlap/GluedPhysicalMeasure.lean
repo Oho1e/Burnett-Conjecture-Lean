@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedPhysicalOverlap
-import AnalysisFormalization.Geometry.MeasureGluing
-import Mathlib.Topology.Metrizable.Urysohn
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedPhysicalOverlap
+public import AnalysisFormalization.Geometry.MeasureGluing
+public import Mathlib.Topology.Metrizable.Urysohn
+
+@[expose] public section
 
 /-! Glue the normalized positive physical measures on the actual cotangent bundle. -/
 

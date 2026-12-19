@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientDerivative
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientPacking
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientDerivative
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientPacking
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3850000

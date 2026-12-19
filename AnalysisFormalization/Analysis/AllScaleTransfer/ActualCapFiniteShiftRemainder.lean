@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFiniteShiftRemainder
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapDyadicRemainderTail
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFiniteShiftRemainder
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapDyadicRemainderTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

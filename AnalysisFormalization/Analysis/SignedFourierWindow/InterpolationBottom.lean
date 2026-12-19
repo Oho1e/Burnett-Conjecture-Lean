@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalDistribution
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalDistribution
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+@[expose] public section
 
 /-! # The squared contribution below the interpolation level -/
 

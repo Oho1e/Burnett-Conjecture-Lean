@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 /-! # Orthogonal Fourier projections onto measurable frequency sets -/
 

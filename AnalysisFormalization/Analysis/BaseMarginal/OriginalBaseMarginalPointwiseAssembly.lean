@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularPointwiseMoments
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
-import AnalysisFormalization.Analysis.BaseMarginal.OriginalEinsteinSymmetry
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularPointwiseMoments
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
+public import AnalysisFormalization.Analysis.BaseMarginal.OriginalEinsteinSymmetry
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+
+@[expose] public section
 
 /-! Base marginal, conditional Einstein tensor, and vacuum vanishing for one original physical measure. -/
 set_option autoImplicit false

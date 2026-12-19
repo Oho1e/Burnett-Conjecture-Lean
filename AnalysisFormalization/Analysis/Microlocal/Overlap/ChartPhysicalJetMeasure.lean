@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveMeasureOfComplexDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveMeasureOfComplexDensity
+
+@[expose] public section
 
 /-! The scalar contraction and its positive measure on an original chart. -/
 

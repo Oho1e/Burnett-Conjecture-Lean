@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualFrozenCubicCoefficients
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCutoffErrorBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenInfraredComparison
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredTestDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualFrozenCubicCoefficients
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCutoffErrorBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FrozenInfraredComparison
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredTestDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

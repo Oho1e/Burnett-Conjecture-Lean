@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteConjugationWeakLimit
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteConjugationWeakLimit
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLie
-import AnalysisFormalization.Algebra.TensorFrame
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLie
+public import AnalysisFormalization.Algebra.TensorFrame
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6800

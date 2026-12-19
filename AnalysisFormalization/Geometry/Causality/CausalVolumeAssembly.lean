@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.CausalVolumeStrict
+module
+
+public import AnalysisFormalization.Geometry.Causality.CausalVolumeStrict
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

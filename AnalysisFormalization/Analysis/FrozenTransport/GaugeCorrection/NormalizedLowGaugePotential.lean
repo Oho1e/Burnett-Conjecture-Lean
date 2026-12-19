@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualPatchPhysicalGaugeLp
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualPatchPhysicalGaugeLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4500
@@ -21,8 +25,10 @@ end GaugePotential
 
 open GaugePotential (complexFrequency)
 
-private def complexDirectionProjection (ξ : E) : ComplexComponents :=
+def NormalizedLowGaugePotentialAux.complexDirectionProjection (ξ : E) : ComplexComponents :=
   (directionProjection (fun i => ξ i)).map Complex.ofReal
+
+open NormalizedLowGaugePotentialAux
 
 private theorem directionProjectionEntry_ratio (a b : Fin 4) (ξ : E) :
     directionProjectionEntry a b ξ =

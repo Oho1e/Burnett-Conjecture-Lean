@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactFrequencyParameterIntegral
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactFrequencyParameterIntegral
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

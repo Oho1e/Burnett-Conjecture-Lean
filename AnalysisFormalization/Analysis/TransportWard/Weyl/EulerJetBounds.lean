@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerJetRemainder
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerJetRemainder
+
+@[expose] public section
 
 /-! The three quantitative classes of the exact Euler jet remainder. -/
 

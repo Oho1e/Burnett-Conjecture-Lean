@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartSourceTransport
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartSourceTransport
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+
+@[expose] public section
 
 /-! The finite replacement expressed in the actual represented input of the original extraction. -/
 

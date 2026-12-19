@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+
+@[expose] public section
 
 /-! # Fourier representation of the separated trilinear windows -/
 
@@ -16,7 +20,9 @@ open AnalysisFormalization.A02.FrequencySplit
 open AnalysisFormalization.Analysis.CapFourier (radianTrilinearForm radianTrilinearWeight)
 open scoped FourierTransform RealInnerProductSpace
 
-private def phase (t : ℝ) : ℂ := Complex.exp ((↑(tau * t) : ℂ) * Complex.I)
+def ActualRadialWindowFourierAux.phase (t : ℝ) : ℂ := Complex.exp ((↑(tau * t) : ℂ) * Complex.I)
+
+open ActualRadialWindowFourierAux
 
 private theorem phase_norm (t : ℝ) : ‖phase t‖ = 1 :=
   Complex.norm_exp_ofReal_mul_I (tau * t)
@@ -24,7 +30,7 @@ private theorem phase_norm (t : ℝ) : ‖phase t‖ = 1 :=
 private theorem phase_add (s t : ℝ) : phase (s + t) = phase s * phase t := by
   simp only [phase, mul_add, Complex.ofReal_add, add_mul, Complex.exp_add]
 
-private def shiftedProfile (a : SchwartzMap E ℂ) (s : ℝ) (q ξ : E) : ℂ :=
+def ActualRadialWindowFourierAux.shiftedProfile (a : SchwartzMap E ℂ) (s : ℝ) (q ξ : E) : ℂ :=
   phase (inner ℝ (s • ξ) q) * a (s • ξ)
 
 /-- Two modulated windows and one unmodulated window, in radian frequencies. -/

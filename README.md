@@ -25,9 +25,9 @@ its scope.
 
 | Start here | Lean declaration |
 |---|---|
-| Hypotheses | [`Admissible`](AnalysisFormalization/Results/CausalTransportStatements.lean#L29) |
-| Conclusion and order of quantifiers | [`ForwardKineticLimit`](AnalysisFormalization/Results/CausalTransportStatements.lean#L105) |
-| Proof | [`AnalysisFormalization.CausalTransportResults.forwardKineticLimit`](AnalysisFormalization/Results/CausalTransportTheorems.lean#L34) |
+| Hypotheses | [`Admissible`](AnalysisFormalization/Results/CausalTransportStatements.lean#L33) |
+| Conclusion and order of quantifiers | [`ForwardKineticLimit`](AnalysisFormalization/Results/CausalTransportStatements.lean#L109) |
+| Proof | [`AnalysisFormalization.CausalTransportResults.forwardKineticLimit`](AnalysisFormalization/Results/CausalTransportTheorems.lean#L38) |
 
 ## Building and checking
 
@@ -36,7 +36,7 @@ Use [Lean 4.36.0](lean-toolchain) and the dependencies pinned in
 
 ```sh
 lake exe cache get
-lake build
+lake --wfail build
 ```
 
 The [verification guide](docs/Verification.md) shows how to inspect the main

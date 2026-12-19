@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeDecay
-import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
-import Mathlib.Tactic.Linarith
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeDecay
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Separated modes and coefficient decay in joint frequency space -/
 

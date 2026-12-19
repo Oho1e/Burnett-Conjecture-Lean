@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactBaseFourierModes
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianOrderZeroSymbols
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummableModeFourierMoments
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactBaseFourierModes
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianOrderZeroSymbols
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummableModeFourierMoments
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3700

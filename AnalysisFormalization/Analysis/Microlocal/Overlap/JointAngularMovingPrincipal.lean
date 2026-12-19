@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
+
+@[expose] public section
 
 /-! The infrared cutoff is the only difference between the two frozen principal quantizations. -/
 set_option autoImplicit false

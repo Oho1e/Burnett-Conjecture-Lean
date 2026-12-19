@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
+
+@[expose] public section
 
 /-! The bilaterally cut source principal action, before infrared regularization. -/
 

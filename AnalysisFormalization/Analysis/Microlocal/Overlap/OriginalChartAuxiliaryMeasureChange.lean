@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalChartAuxiliaryDensityChange
-import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalChartAuxiliaryDensityChange
+public import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+
+@[expose] public section
 
 /-! The same original chart measure under a change of auxiliary unit section. -/
 

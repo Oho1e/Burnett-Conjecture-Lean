@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Topology.Maps.Proper.Basic
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Topology.Maps.Proper.Basic
+
+@[expose] public section
 
 /-! The unit cosphere and the measure induced by a concentrated ambient measure. -/
 

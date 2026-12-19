@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPhysicalBasePlateau
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalMeasureOverlap
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalMeasureRestriction
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPhysicalBasePlateau
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalMeasureOverlap
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalMeasureRestriction
+
+@[expose] public section
 
 /-! Chart-normalized measures have compatible restrictions on actual plateaus. -/
 

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighApproximateConstant
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighApproximateConstant
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

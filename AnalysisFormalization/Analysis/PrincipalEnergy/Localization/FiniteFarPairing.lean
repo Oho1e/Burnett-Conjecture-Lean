@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CoefficientTailKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffMatrixLocalBound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CoefficientTailKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffMatrixLocalBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

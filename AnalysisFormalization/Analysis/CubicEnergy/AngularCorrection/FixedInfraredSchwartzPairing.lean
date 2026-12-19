@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianCoordinateQuotient
-import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianCoordinateQuotient
+public import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

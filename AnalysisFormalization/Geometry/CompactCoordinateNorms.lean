@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.IntrinsicDhMeasure
-import AnalysisFormalization.Geometry.ManifoldMetricSequence
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+public import AnalysisFormalization.Geometry.ManifoldMetricSequence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

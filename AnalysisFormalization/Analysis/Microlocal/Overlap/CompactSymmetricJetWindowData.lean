@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSupportedChartTest
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetSupportedChartTest
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+
+@[expose] public section
 
 /-! One compact chart window supplies actual classical entries of a global form. -/
 set_option autoImplicit false

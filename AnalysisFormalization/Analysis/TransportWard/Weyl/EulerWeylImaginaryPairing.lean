@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ComplexEulerFormalSymmetry
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualEulerWeylCoefficientPacket
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ComplexEulerCoefficientAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ComplexEulerFormalSymmetry
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualEulerWeylCoefficientPacket
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ComplexEulerCoefficientAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

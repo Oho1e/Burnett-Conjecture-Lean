@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ChartDifferential
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+module
+
+public import AnalysisFormalization.Geometry.ChartDifferential
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Topology.ContinuousMap.Bounded.Normed
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

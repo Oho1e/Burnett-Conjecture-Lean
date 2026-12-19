@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearOuterAssembly
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedEndpointWindows
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearOuterAssembly
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedEndpointWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

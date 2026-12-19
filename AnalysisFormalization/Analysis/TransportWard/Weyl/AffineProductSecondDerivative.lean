@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

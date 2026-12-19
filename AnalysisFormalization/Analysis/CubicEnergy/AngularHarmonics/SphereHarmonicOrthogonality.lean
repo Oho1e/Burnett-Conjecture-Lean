@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.AmbientPolynomialLaplacian
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.AmbientPolynomialLaplacian
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

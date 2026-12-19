@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularDerivatives
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierAngularDerivatives
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalC03PatchFiniteEndpoints
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalC03PatchFiniteEndpoints
+
+@[expose] public section
 
 set_option autoImplicit false
 

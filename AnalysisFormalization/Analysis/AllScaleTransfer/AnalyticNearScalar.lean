@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearWithProfiles
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFactorwiseTruncation
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearWithProfiles
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFactorwiseTruncation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9300

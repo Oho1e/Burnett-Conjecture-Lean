@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
+
+@[expose] public section
 
 /-! # Summation with a common physical kernel -/
 

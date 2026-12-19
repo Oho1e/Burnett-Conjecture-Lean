@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteConjugationWeakLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FiniteConjugationWeakLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+
+@[expose] public section
 
 set_option autoImplicit false
 

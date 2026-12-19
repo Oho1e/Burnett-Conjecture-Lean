@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+
+@[expose] public section
 
 /-! Compatibility of the actual jet endomorphism measures on compact overlaps. -/
 set_option autoImplicit false

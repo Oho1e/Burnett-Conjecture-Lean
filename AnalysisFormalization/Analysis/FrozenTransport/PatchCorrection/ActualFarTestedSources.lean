@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarThreeDivergenceTerms
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
-import AnalysisFormalization.Analysis.FrozenTransport.ActualThinSchwartzField
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarThreeDivergenceTerms
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualThinSchwartzField
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000
@@ -18,9 +22,11 @@ open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open AnalysisFormalization.V11 (GaugeProfileBound)
 open scoped ContDiff ENNReal NNReal ComplexConjugate Matrix.Norms.Elementwise
 
-private abbrev Index := Fin 4
-private abbrev Field := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev ActualFarTestedSourcesAux.Index := Fin 4
+open ActualFarTestedSourcesAux
+
+abbrev ActualFarTestedSourcesAux.Field := SchwartzMap E ℂ
+abbrev ActualFarTestedSourcesAux.LP2 := FirstOrderLp 2
 
 theorem actualFarProjected_pair_adjoint (g : Mat) (a : Vec → ℝ) (ϑ : ℝ → ℝ) (κ δ b i o : ℝ)
     (hm : WideScreenFrequencySmooth i o (inverseMatrix g)) {η : ℝ} (hη : 0 < η) (inn out : ℝ)

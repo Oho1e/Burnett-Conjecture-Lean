@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

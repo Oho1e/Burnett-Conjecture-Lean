@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

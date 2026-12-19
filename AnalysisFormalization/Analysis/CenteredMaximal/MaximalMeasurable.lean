@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalTail
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalTail
+
+@[expose] public section
 
 /-! # Measurability of the centered maximal function for real radii -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.IBP.CompactIBP
-import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
-import AnalysisFormalization.Analysis.Sobolev.TestJet
+module
+
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+public import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+
+@[expose] public section
 
 /-! # Distributional limits of an explicit cubic product -/
 

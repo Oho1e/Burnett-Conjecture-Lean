@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.Core
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.Core
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-! Contravariant tensor tests, intrinsic Ricci contraction, and coordinate components. -/
 

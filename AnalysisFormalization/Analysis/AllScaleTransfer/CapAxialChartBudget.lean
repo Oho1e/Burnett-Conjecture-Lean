@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalCommutator
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalCommutator
+public import Mathlib.MeasureTheory.Group.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

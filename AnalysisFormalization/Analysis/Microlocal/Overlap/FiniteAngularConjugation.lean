@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FrozenShellSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelRemainder
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1100000

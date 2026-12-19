@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.SchwartzHighSlotCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderOriginalAngularPairing
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotAngularJets
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.SchwartzHighSlotCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderOriginalAngularPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotAngularJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000

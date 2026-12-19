@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointBox
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointBox
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointModes
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000

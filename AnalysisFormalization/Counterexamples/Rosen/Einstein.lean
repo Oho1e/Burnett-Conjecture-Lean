@@ -1,4 +1,8 @@
-import AnalysisFormalization.Counterexamples.Rosen.Transport
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Transport
+
+@[expose] public section
 
 /-! # Scalar curvature and the Einstein moment of the null graph measure -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
+
+@[expose] public section
 
 /-! The actual infrared-regularized symbol sees a fixed covector along a high-frequency ray. -/
 set_option autoImplicit false

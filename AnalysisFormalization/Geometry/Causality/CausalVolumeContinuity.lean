@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.FiniteCausalVolume
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+module
+
+public import AnalysisFormalization.Geometry.Causality.FiniteCausalVolume
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 

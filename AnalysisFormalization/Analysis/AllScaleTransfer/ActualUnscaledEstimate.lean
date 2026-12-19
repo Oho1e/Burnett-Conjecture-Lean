@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledFirstLow
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledFirstLow
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchProperties
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7600000

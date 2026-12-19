@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
-import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetOperatorEntries
+public import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+
+@[expose] public section
 
 /-! Invariance of the inverse auxiliary metric under the genuine cotangent transition. -/
 set_option autoImplicit false

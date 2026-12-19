@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SymbolLinearCombination
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SymbolLinearCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

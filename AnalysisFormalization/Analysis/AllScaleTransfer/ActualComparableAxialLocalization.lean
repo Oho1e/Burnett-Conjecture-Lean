@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
-import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+public import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

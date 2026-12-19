@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+
+@[expose] public section
 
 /-! Realize an open-chart full symbol after a compact left cutoff. -/
 set_option autoImplicit false
@@ -17,9 +21,11 @@ open scoped BigOperators ContDiff InnerProduct Topology
 
 local notation "E" => CoordinateSpace
 
-private def angularPrincipalZeroExtension (a : E → E → ℂ) (x ξ : E) : ℂ := by
+def CompactLeftClassicalOperatorAux.angularPrincipalZeroExtension (a : E → E → ℂ) (x ξ : E) : ℂ := by
   classical
   exact if ξ = 0 then 0 else a x ξ
+
+open CompactLeftClassicalOperatorAux
 
 private theorem leftCutoff_exteriorBounds (χ : D) {U : Set E} (hU : IsOpen U)
     (hχ : tsupport (χ : E → ℝ) ⊆ U) {b a : E → E → ℂ}

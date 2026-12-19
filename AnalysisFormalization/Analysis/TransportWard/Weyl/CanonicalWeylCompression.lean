@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityNormalizationBinding
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianBracket
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityNormalizationBinding
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianBracket
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

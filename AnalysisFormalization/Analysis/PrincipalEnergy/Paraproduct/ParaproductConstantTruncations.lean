@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.CompactWaveletConvolution
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.CompactWaveletConvolution
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationH1
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.StandardOscillationCutoff
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarOscillation
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationH1
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.StandardOscillationCutoff
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarOscillation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

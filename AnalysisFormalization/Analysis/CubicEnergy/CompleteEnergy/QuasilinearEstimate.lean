@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCancellation
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorEstimate
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCancellation
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorEstimate
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

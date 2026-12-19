@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartUnregularizedSource
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularDefectConsumer
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartUnregularizedSource
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularDefectConsumer
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+
+@[expose] public section
 
 /-! Read the bilaterally weighted source action directly from the same
 original covariance, with the ordered entry in the second-linear pairing. -/

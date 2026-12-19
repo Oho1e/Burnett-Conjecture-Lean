@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPairing
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPairing
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelDualPower
+
+@[expose] public section
 
 /-! # Convolution bounds by duality with the reflected kernel -/
 

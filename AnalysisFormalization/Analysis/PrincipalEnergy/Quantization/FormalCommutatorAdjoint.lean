@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

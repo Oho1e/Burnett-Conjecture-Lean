@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRawOrder
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedWeakEnergy
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRawOrder
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalMixedWeakEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

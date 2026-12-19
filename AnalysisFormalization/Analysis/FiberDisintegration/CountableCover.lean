@@ -1,4 +1,8 @@
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

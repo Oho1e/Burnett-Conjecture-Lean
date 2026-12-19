@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakEstimate
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonKernelL2
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakEstimate
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonKernelL2
+
+@[expose] public section
 
 /-! # Weak type (1,1) for a convolution kernel -/
 

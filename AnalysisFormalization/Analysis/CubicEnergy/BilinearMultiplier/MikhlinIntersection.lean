@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinStrong
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinStrong
+
+@[expose] public section
 
 /-! # Homogeneous multiplier bounds on L² ∩ Lᵖ -/
 

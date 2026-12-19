@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.AnnularBound
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.AnnularBound
+
+@[expose] public section
 
 /-! # The two-sided dyadic partition for degree-zero symbols -/
 
