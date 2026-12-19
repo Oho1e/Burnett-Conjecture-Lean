@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6400

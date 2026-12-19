@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedModeFourierMoment
-import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedModeFourierMoment
+public import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

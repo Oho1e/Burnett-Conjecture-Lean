@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedWaveletTail
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalWaveletPair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ExpandingAverageWindows
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.StandardOscillationCutoff
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SeparatedWaveletTail
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalWaveletPair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ExpandingAverageWindows
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.StandardOscillationCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

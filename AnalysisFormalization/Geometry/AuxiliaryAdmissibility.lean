@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.CompactCoordinateNorms
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+module
+
+public import AnalysisFormalization.Geometry.CompactCoordinateNorms
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

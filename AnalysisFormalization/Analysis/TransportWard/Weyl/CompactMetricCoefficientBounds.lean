@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+
+@[expose] public section
 
 /-! Smoothness of the actual field coefficient gives the uniform derivative
 premises for its principal remainder on compact nonsingular field ranges. -/

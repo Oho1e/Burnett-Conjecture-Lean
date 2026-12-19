@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzSymbolKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SphereIntegration
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzSymbolKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.SphereIntegration
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

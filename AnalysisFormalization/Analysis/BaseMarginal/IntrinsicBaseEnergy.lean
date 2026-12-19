@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+
+@[expose] public section
 
 /-! Trace the actual Einstein tests with the inverse auxiliary metric. -/
 set_option autoImplicit false

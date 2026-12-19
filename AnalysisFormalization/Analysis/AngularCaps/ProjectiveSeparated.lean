@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
+
+@[expose] public section
 
 /-! # Finite separated covers for the projective chordal distance -/
 

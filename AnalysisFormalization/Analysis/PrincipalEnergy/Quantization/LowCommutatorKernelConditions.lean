@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowKernelBaseDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDifference
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowKernelBaseDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3100000

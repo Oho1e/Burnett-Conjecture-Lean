@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFixedInputLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartClassicalExtension
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartBaseModes
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFixedInputLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartClassicalExtension
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartBaseModes
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+
+@[expose] public section
 
 /-! The actual given classical operator on two original receiving-chart
 inputs has the joint principal limit of the original intrinsic amplitude. -/

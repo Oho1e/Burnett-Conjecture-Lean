@@ -1,10 +1,14 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-import Mathlib.MeasureTheory.Integral.IntegrableOn
-import Mathlib.Probability.Kernel.Disintegration.Integral
-import Mathlib.Probability.Kernel.Disintegration.Unique
-import Mathlib.Probability.Kernel.WithDensity
-import Mathlib.Probability.Kernel.CompProdEqIff
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Probability.Kernel.Disintegration.Integral
+public import Mathlib.Probability.Kernel.Disintegration.Unique
+public import Mathlib.Probability.Kernel.WithDensity
+public import Mathlib.Probability.Kernel.CompProdEqIff
+
+@[expose] public section
 
 /-!
 # Weighted disintegration of a finite coordinate measure

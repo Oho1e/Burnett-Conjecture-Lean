@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.TraceDensity
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.TraceDensity
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 set_option autoImplicit false
 

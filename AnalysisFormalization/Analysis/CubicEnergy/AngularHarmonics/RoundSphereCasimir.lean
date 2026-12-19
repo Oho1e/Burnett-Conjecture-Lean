@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereRotationIntegration
-import Mathlib.Analysis.InnerProductSpace.Laplacian
-import Mathlib.Analysis.Calculus.Deriv.Pow
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereRotationIntegration
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

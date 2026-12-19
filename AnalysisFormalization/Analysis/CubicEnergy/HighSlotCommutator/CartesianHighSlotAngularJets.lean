@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotFiniteSeminorm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotFiniteSeminorm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

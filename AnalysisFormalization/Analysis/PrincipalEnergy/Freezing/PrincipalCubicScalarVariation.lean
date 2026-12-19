@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicPolynomial
-import Mathlib.Analysis.Calculus.Deriv.Pow
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicPolynomial
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

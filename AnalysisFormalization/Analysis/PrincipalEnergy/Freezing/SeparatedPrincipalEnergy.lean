@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCoefficientContraction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewEnergyPlacement
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCoefficientContraction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewEnergyPlacement
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

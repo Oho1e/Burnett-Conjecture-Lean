@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularCompactOverlap
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularMovingPrincipal
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularCompactOverlap
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularMovingPrincipal
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
+
+@[expose] public section
 
 /-! Transport of the actual joint principal quantization in half-density coordinates. -/
 set_option autoImplicit false

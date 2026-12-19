@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderCubicEstimate
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderCubicEstimate
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubic
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,8 +14,10 @@ open AnalysisFormalization.Analysis.SignedFourierWindow
 open MeasureTheory Finset Metric AnalysisFormalization.RicciSymbol
 open scoped BigOperators ContDiff ENNReal ComplexConjugate
 
-private abbrev CubicExponent : ℝ≥0∞ := ENNReal.ofReal 3
-private abbrev DerivativeIndices (J : Type) := (Index × J) × (Index × J)
+abbrev LowerOrderSemilinearAux.CubicExponent : ℝ≥0∞ := ENNReal.ofReal 3
+open LowerOrderSemilinearAux
+
+abbrev LowerOrderSemilinearAux.DerivativeIndices (J : Type) := (Index × J) × (Index × J)
 
 private theorem component_W13_le_field {J : Type} [Fintype J] (u : J → SchwartzMap E ℂ) (j : J) :
     inhomogeneousComponentNorm (u j) ≤ fieldInhomogeneousNorm u := by

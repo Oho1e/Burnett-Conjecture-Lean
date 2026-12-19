@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicOddTest
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

@@ -1,4 +1,8 @@
-import Mathlib.Analysis.ODE.ExistUnique
+module
+
+public import Mathlib.Analysis.ODE.ExistUnique
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyBound
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicScalarVariation
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyBound
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicScalarVariation
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 800000

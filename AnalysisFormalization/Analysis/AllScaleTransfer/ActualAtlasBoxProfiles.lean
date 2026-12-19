@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! # Smooth chart weights and derivatives of local frequency profiles -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.RegularCausalOrientation
-import AnalysisFormalization.Geometry.Causality.CausalPathVolumeEnds
+module
+
+public import AnalysisFormalization.Geometry.Causality.RegularCausalOrientation
+public import AnalysisFormalization.Geometry.Causality.CausalPathVolumeEnds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

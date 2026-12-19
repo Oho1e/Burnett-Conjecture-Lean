@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedDensityZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedDensityZero
+
+@[expose] public section
 
 /-! The same positive physical measure detects the projected defect on every measurable window. -/
 set_option autoImplicit false

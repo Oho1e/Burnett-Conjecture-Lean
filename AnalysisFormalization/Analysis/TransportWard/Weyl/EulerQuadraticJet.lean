@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.AffineProductSecondDerivative
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicCoefficientV03Bridge
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.AffineProductSecondDerivative
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicCoefficientV03Bridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

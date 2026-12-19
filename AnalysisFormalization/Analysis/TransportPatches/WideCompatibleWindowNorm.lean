@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindow
-import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
-import AnalysisFormalization.Analysis.TransportPatches.ReceivingPatchGradientVolume
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindow
+public import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
+public import AnalysisFormalization.Analysis.TransportPatches.ReceivingPatchGradientVolume
+
+@[expose] public section
 
 /-! The actual wide errors have uniform whole-space L² slope on a compact convex window. -/
 

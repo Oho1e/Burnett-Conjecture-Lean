@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

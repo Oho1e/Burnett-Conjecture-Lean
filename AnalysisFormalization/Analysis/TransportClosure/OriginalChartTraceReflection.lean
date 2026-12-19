@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalChartEntryReflection
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalChartEntryReflection
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+
+@[expose] public section
 
 /-! The original trace and its normalized covariance under angular reflection. -/
 set_option autoImplicit false

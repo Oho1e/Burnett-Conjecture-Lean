@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FactoredPhysicalJetDensity
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FactoredPhysicalJetDensity
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+
+@[expose] public section
 
 /-! Identify the chart jet contraction with the same auxiliary amplitude. -/
 

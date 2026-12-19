@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauNormalization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientEntries
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauNormalization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientEntries
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

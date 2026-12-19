@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicPartitionWeylSupport
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundCompactLimits
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicPartitionWeylSupport
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundCompactLimits
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

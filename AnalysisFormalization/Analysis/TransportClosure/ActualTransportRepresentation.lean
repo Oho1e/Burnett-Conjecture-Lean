@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
-import AnalysisFormalization.Analysis.TransportClosure.CanonicalHamiltonBracketAgreement
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalTransportFromLocalBounds
+public import AnalysisFormalization.Analysis.TransportClosure.CanonicalHamiltonBracketAgreement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

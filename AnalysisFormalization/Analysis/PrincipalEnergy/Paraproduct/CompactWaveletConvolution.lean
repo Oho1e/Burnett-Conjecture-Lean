@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

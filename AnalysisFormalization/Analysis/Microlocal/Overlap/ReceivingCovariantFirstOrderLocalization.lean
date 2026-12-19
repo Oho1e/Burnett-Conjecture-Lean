@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingFirstOrderKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderNegativeContinuity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingFirstOrderKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderNegativeContinuity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+
+@[expose] public section
 
 /-! First-order localization of the covariant jet on a receiving chart. -/
 set_option autoImplicit false

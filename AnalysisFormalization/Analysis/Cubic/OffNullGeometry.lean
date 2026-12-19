@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+module
+
+public import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+
+@[expose] public section
 
 /-! # Frequency geometry of the explicit waves -/
 

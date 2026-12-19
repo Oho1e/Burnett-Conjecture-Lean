@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftCommutatorModeSum
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftCommutatorModeSum
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

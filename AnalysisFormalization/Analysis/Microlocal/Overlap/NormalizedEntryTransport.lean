@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauPhaseSets
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauPhaseSets
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+
+@[expose] public section
 
 /-! Ordered complex measures on a common plateau of two original charts. -/
 

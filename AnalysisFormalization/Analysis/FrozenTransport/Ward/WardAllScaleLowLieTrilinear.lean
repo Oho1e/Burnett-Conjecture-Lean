@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleRawTrilinear
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleRawTrilinear
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7000
@@ -19,12 +23,14 @@ open AnalysisFormalization.C02.WardAllScaleTwoGaugePowersSupport (wardGaugePoten
 open AnalysisFormalization.C02.WardAllScaleLowGaugeLiePowersSupport (wardLieVector)
 open AnalysisFormalization.C02.WardAllScaleRawTrilinearSupport (wardRaisedEntryLinear wardRaisedEntryLinear_apply wardThreeProduct wardThreeProduct_apply wardEntryLinear wardEntryLinear_apply wardRaisedGaugeLinear wardRaisedGaugeLinear_apply)
 
-private def wardLowLieFirstTrilinear (m : Tensor2) (p : E) : WardTensorTrilinear :=
+def WardAllScaleLowLieTrilinearAux.wardLowLieFirstTrilinear (m : Tensor2) (p : E) : WardTensorTrilinear :=
   (1 / 4 : ℂ) • (∑ a : Index, ∑ b : Index, ∑ c : Index,
     ((p a : ℂ) • wardThreeProduct (wardRaisedGaugeLinear m p c) (wardRaisedEntryLinear m a b) (wardEntryLinear c b) +
     (p b : ℂ) • wardThreeProduct (wardRaisedGaugeLinear m p c) (wardRaisedEntryLinear m a b) (wardEntryLinear c a)))
 
-private def wardLowLieSecondTrilinear (m : Tensor2) (p : E) : WardTensorTrilinear :=
+open WardAllScaleLowLieTrilinearAux
+
+def WardAllScaleLowLieTrilinearAux.wardLowLieSecondTrilinear (m : Tensor2) (p : E) : WardTensorTrilinear :=
   (1 / 4 : ℂ) • (∑ a : Index, ∑ b : Index, ∑ c : Index,
     ((p a : ℂ) • wardThreeProduct (wardRaisedGaugeLinear m p c) (wardEntryLinear c b) (wardRaisedEntryLinear m a b) +
     (p b : ℂ) • wardThreeProduct (wardRaisedGaugeLinear m p c) (wardEntryLinear c a) (wardRaisedEntryLinear m a b)))

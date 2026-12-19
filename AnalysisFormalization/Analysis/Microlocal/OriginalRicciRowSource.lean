@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GeometricHminusPrincipalClosure
-import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
-import AnalysisFormalization.Analysis.WeakTestCalculus
+module
+
+public import AnalysisFormalization.Analysis.GeometricHminusPrincipalClosure
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
+public import AnalysisFormalization.Analysis.WeakTestCalculus
+
+@[expose] public section
 
 /-!
 # The localized Ricci row and its strong graph-dual source

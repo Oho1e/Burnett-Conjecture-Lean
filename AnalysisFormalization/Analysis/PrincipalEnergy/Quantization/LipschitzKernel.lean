@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderDyadic
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

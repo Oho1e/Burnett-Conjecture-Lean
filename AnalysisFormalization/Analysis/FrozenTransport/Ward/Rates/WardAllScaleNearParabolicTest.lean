@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6400

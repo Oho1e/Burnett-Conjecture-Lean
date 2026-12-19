@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalSteps
-import AnalysisFormalization.Geometry.IntrinsicCov2
-import Mathlib.Analysis.Calculus.Deriv.Slope
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalSteps
+public import AnalysisFormalization.Geometry.IntrinsicCov2
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

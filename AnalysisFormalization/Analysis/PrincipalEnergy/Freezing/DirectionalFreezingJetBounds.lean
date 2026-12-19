@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezingInputs
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezingInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

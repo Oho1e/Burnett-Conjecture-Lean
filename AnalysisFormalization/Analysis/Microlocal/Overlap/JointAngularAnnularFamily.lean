@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
-import Mathlib.Topology.UniformSpace.UniformConvergence
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
+public import Mathlib.Topology.UniformSpace.UniformConvergence
+
+@[expose] public section
 
 /-! Joint angular symbols give continuous families of genuine annular Schwartz kernels. -/
 set_option autoImplicit false

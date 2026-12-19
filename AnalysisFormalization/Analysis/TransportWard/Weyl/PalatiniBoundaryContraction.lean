@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHBoundaryContraction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHBoundaryContraction
+
+@[expose] public section
 
 /-! Metric compatibility in the weighted contraction of the Palatini divergence. -/
 

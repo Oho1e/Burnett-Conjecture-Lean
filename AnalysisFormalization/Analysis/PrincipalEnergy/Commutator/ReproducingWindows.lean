@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000
@@ -38,10 +42,12 @@ theorem wavelet_frequency_zero (f : SchwartzMap Space ℂ) :
   change 𝓕 (f : Space → ℂ) 0 = _
   simp [Real.fourier_eq]
 
-private def rescaledFrequency (f : SchwartzMap Space ℂ) : SchwartzMap Space ℂ :=
+def ReproducingWindowsAux.rescaledFrequency (f : SchwartzMap Space ℂ) : SchwartzMap Space ℂ :=
   SchwartzMap.compCLMOfContinuousLinearEquiv ℂ
     ((LinearEquiv.smulOfNeZero (K := ℝ) (M := Space) (1/2) (by norm_num)).toContinuousLinearEquiv)
     (compactWaveletFrequency f)
+
+open ReproducingWindowsAux
 
 def smallerBump (f : SchwartzMap Space ℂ) : SchwartzMap Space ℂ :=
   𝓕⁻ (rescaledFrequency f)
@@ -68,7 +74,7 @@ theorem smallerBump_outside (x : Space) (hx : 1/4<‖x‖) :
     rw [norm_smul,Real.norm_of_nonneg (by norm_num : (0:ℝ)≤2)]
     linarith),smul_zero]
 
-private def fourierProduct (f g : SchwartzMap Space ℂ) : SchwartzMap Space ℂ :=
+def ReproducingWindowsAux.fourierProduct (f g : SchwartzMap Space ℂ) : SchwartzMap Space ℂ :=
   SchwartzMap.bilinLeftCLM (ContinuousLinearMap.mul ℂ ℂ)
     (compactWaveletFrequency g).hasTemperateGrowth (compactWaveletFrequency f)
 

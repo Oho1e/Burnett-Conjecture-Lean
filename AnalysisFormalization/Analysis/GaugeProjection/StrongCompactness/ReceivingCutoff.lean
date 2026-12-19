@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
-import AnalysisFormalization.Analysis.GaugeProjection.UniformIntrinsicProjectedSource
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
+public import AnalysisFormalization.Analysis.GaugeProjection.UniformIntrinsicProjectedSource
+
+@[expose] public section
 
 /-! Arbitrary chart cutoffs in the original coordinate strong compactness test. -/
 set_option autoImplicit false
@@ -26,9 +30,11 @@ variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M] [IsMa
 local notation "E" => CoordinateSpace
 
 omit [SecondCountableTopology M] in
-private theorem fixedHalfDensity_pos (B : Field (M := M)) (hn : IsNondegenerate B)
+theorem ReceivingCutoffAux.fixedHalfDensity_pos (B : Field (M := M)) (hn : IsNondegenerate B)
     (c : AtlasChart M) {x : E} (hx : x ∈ c.chart.target) : 0 < fixedHalfDensity B c x :=
   Real.sqrt_pos.mpr (Real.sqrt_pos.mpr (abs_pos.mpr (fixedForm_det_ne_zero B hn c hx)))
+
+open ReceivingCutoffAux
 
 /-- Choose the test cutoff whose fixed background half-density produces
 the exact original, unweighted coordinate cutoff. -/

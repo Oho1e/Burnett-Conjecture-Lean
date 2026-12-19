@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
-import Mathlib.Analysis.Calculus.FDeriv.Pow
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
+public import Mathlib.Analysis.Calculus.FDeriv.Pow
+
+@[expose] public section
 
 /-! Exact product rule for a complete cubed partition applied to a
 principal trilinear density with two differentiated slots. -/

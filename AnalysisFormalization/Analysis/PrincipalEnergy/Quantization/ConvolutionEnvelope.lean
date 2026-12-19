@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactFrequencyL2
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactFrequencyL2
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

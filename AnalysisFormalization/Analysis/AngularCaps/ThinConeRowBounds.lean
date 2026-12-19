@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.UniformNullCharts
-import AnalysisFormalization.Analysis.AngularCaps.LorentzNullLines
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.UniformNullCharts
+public import AnalysisFormalization.Analysis.AngularCaps.LorentzNullLines
+
+@[expose] public section
 
 /-! # Uniform component bounds for quadratic forms on unit vectors -/
 

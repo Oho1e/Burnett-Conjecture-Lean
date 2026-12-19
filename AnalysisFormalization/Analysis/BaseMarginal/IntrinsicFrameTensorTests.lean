@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ChartVectorField
-import AnalysisFormalization.Geometry.ContravariantTensor
-import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+module
+
+public import AnalysisFormalization.Geometry.ChartVectorField
+public import AnalysisFormalization.Geometry.ContravariantTensor
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+
+@[expose] public section
 
 /-! Compact smooth contravariant tests made from the actual tangent frame of one chart. -/
 set_option autoImplicit false

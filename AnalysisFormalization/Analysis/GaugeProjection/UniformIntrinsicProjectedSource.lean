@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedSource
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedSource
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
+
+@[expose] public section
 
 set_option autoImplicit false
 

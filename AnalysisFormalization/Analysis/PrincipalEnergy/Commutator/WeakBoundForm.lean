@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.LeibnizEnergyBound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.LeibnizEnergyBound
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

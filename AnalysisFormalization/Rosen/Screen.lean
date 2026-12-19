@@ -1,22 +1,26 @@
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import Mathlib.Topology.MetricSpace.Thickening
-import Mathlib.Topology.UniformSpace.HeineCantor
-import Mathlib.Topology.UniformSpace.UniformConvergenceTopology
-import Mathlib.Order.Filter.Finite
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.Topology.MetricSpace.Thickening
+public import Mathlib.Topology.UniformSpace.HeineCantor
+public import Mathlib.Topology.UniformSpace.UniformConvergenceTopology
+public import Mathlib.Order.Filter.Finite
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # Positive screen matrices and weak convergence of their derivative terms -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniDensity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniCompactBoundary
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniDensity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniCompactBoundary
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniParametricIntegral
+
+@[expose] public section
 
 /-! Stationarity of the actual relative actions on a coordinate vacuum. -/
 

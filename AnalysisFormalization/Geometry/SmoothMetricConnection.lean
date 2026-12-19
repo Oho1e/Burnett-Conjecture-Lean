@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.BackgroundConnection
-import AnalysisFormalization.Geometry.ManifoldBilinear
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AnalysisFormalization.Geometry.BackgroundConnection
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+
+@[expose] public section
 
 /-!
 # Smooth actual inverse components and metric connection

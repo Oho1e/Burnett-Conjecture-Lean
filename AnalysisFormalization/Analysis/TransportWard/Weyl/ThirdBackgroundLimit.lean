@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundCompactLimits
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdBackgroundProducts
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundCompactLimits
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ThirdBackgroundProducts
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8200000

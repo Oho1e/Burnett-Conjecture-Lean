@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ThinConeRowBounds
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ThinConeRowBounds
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-! # Quantitative projection from a thin cone to the signed unit null cone -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearEstimate
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearEstimate
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

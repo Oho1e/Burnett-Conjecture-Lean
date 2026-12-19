@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLorentz
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLorentz
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6900

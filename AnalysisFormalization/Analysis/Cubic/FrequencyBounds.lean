@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Cubic.Explicit
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Order.Filter.AtTopBot.Archimedean
+module
+
+public import AnalysisFormalization.Analysis.Cubic.Explicit
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Order.Filter.AtTopBot.Archimedean
+
+@[expose] public section
 
 /-! # Frequencies of a finite cosine expansion -/
 
@@ -41,8 +45,8 @@ theorem phase_time_abs_lower (n : ℕ) (hN : 3 ≤ N n) (i : Mode) :
   have quadratic : 3 * N n ≤ (N n)^2 := by
     nlinarith [mul_nonneg (N_pos n).le (sub_nonneg.mpr hN)]
   fin_cases i <;>
-    simp [phase, ContinuousLinearMap.smul_apply, ContinuousLinearMap.add_apply,
-      ContinuousLinearMap.sub_apply, smul_eq_mul, abs_of_pos (N_pos n)]
+    simp [phase,
+      smul_eq_mul, abs_of_pos (N_pos n)]
   all_goals
     first
     | nlinarith [quadratic]
@@ -73,8 +77,7 @@ theorem cubicMain_eq_oscillation (n : ℕ) (x : Space) :
   have identity := seven_modes (N n * v x) ((N n)^2 * u x)
   simp only [u_apply, v_apply, mul_assoc] at identity
   simp [cubicMain, oscillation, phase, coefficient, Fin.sum_univ_succ,
-    ContinuousLinearMap.smul_apply, ContinuousLinearMap.add_apply,
-    ContinuousLinearMap.sub_apply, smul_eq_mul, mul_assoc, Fin.reduceEq, Fin.reduceSucc]
+    smul_eq_mul, mul_assoc, Fin.reduceEq, Fin.reduceSucc]
   nlinarith only [identity]
 
 theorem cubicSequence_eq_constant_oscillation_remainder (n : ℕ) (x : Space) :

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearC04PatchInput
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLocalTest
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformTensorPatch
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleSamePatchPhaseConsumer
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearC04PatchInput
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLocalTest
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformTensorPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleSamePatchPhaseConsumer
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 10600

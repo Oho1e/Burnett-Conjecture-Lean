@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import Mathlib.LinearAlgebra.Multilinear.Basic
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import Mathlib.LinearAlgebra.Multilinear.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

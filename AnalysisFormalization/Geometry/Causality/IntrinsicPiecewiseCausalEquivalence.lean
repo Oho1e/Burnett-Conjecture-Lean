@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalPaths
-import Mathlib.Topology.Order.ProjIcc
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalPaths
+public import Mathlib.Topology.Order.ProjIcc
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

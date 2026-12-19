@@ -1,10 +1,14 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
-import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
-import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
-import AnalysisFormalization.Geometry.ManifoldTensorNorm
-import Mathlib.LinearAlgebra.Matrix.Kronecker
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedJetCoefficients
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateRicciPrincipalRow
+public import AnalysisFormalization.Geometry.Cotangent.SmoothExtension
+public import AnalysisFormalization.Geometry.ManifoldTensorNorm
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-! The physical contraction of a coordinate jet uses the actual inverse metrics. -/
 
@@ -30,7 +34,9 @@ open AnalysisFormalization.Geometry.UnitNullCompactness (dualEnergy)
 open AnalysisFormalization.Geometry.CotangentAngularExtension (contMDiff_dualEnergy)
 open scoped BigOperators ComplexConjugate ContDiff Kronecker Manifold
 
-private def flattenJetMetric (G : Matrix Index Index ℝ) (p : Pair) : ℝ := G p.1 p.2
+def ChartJetPhysicalWeightAux.flattenJetMetric (G : Matrix Index Index ℝ) (p : Pair) : ℝ := G p.1 p.2
+
+open ChartJetPhysicalWeightAux
 
 private theorem flattenJetMetric_change (J G : Matrix Index Index ℝ) :
     (J ⊗ₖ J) *ᵥ flattenJetMetric G = flattenJetMetric (J * G * Jᵀ) := by
@@ -44,7 +50,7 @@ private theorem flattenJetMetric_change (J G : Matrix Index Index ℝ) :
   intro b _
   ring
 
-private def physicalMatrix (G : Matrix Index Index ℝ) : Matrix Pair Pair ℝ :=
+def ChartJetPhysicalWeightAux.physicalMatrix (G : Matrix Index Index ℝ) : Matrix Pair Pair ℝ :=
   G ⊗ₖ G - (1 / 2 : ℝ) • Matrix.vecMulVec (flattenJetMetric G) (flattenJetMetric G)
 
 private theorem kron_transpose {m n u v : Type*} (A : Matrix m n ℝ) (B : Matrix u v ℝ) :

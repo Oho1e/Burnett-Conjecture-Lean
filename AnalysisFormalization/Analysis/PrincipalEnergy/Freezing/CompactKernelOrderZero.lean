@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedTestComparison
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedTestComparison
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

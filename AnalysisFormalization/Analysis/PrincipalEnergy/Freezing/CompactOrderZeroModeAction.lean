@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderZeroModes
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierOrderZeroModeBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactOrderZeroModes
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierOrderZeroModeBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

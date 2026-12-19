@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.ChronologicalVolume
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChronologicalVolume
+
+@[expose] public section
 
 set_option autoImplicit false
 

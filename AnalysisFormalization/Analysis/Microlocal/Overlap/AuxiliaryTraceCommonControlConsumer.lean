@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeDensityOnCommonControl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeDensityOnCommonControl
+
+@[expose] public section
 
 /-! Use the auxiliary trace to normalize the same covariance on a common control measure. -/
 

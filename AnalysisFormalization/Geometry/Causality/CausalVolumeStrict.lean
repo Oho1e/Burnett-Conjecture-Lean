@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
-import AnalysisFormalization.Geometry.Causality.ClosedCausalDiamonds
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
+public import AnalysisFormalization.Geometry.Causality.ClosedCausalDiamonds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03PrincipalCoefficientRemainder
-import AnalysisFormalization.Analysis.TransportWard.Amplitude
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03PrincipalCoefficientRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Amplitude
+
+@[expose] public section
 
 /-! Coefficients taken from the actual first-order Gamma–Gamma density. -/
 

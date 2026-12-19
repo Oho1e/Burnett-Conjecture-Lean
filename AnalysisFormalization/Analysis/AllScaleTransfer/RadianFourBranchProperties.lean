@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowBranchComplete
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowBranchComplete
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

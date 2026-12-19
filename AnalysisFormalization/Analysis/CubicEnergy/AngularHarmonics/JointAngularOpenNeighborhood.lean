@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointSphereHarmonicMixedEstimate
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointSphereHarmonicMixedEstimate
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8200000

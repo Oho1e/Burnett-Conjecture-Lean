@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeDensityOnCommonControl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeDensityOnCommonControl
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2500

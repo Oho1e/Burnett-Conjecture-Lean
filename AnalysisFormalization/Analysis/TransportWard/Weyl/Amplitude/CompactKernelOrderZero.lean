@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

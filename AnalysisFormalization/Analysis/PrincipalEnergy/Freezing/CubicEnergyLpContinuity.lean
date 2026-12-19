@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000
@@ -12,10 +16,12 @@ open scoped ContDiff ENNReal BigOperators AnalysisFormalization.A03
 
 abbrev PatchFieldLpJet (J : Type) := (J → PatchLp3) × (Index × J → PatchLp3)
 
-private def patchValueComponent (J : Type) (i : J) : PatchFieldLpJet J →L[ℂ] PatchLp3 :=
+def CubicEnergyLpContinuityAux.patchValueComponent (J : Type) (i : J) : PatchFieldLpJet J →L[ℂ] PatchLp3 :=
   (ContinuousLinearMap.proj i).comp (ContinuousLinearMap.fst ℂ (J → PatchLp3) (Index × J → PatchLp3))
 
-private def patchDerivativeComponent (J : Type) (i : Index × J) : PatchFieldLpJet J →L[ℂ] PatchLp3 :=
+open CubicEnergyLpContinuityAux
+
+def CubicEnergyLpContinuityAux.patchDerivativeComponent (J : Type) (i : Index × J) : PatchFieldLpJet J →L[ℂ] PatchLp3 :=
   (ContinuousLinearMap.proj i).comp (ContinuousLinearMap.snd ℂ (J → PatchLp3) (Index × J → PatchLp3))
 
 /-- The three slots of the original action are continuous on the (L^3)

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactDisplacementKernelAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSmoothingKernelSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactDisplacementKernelAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSmoothingKernelSymbol
+
+@[expose] public section
 
 /-! Absorb a compact smooth local kernel without changing the principal symbol. -/
 set_option autoImplicit false

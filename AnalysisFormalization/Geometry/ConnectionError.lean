@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import AnalysisFormalization.Geometry.InversePerturbation
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import AnalysisFormalization.Geometry.InversePerturbation
+
+@[expose] public section
 
 /-! # Uniform bounds for the nonlinear error in a connection difference -/
 
@@ -154,7 +158,7 @@ def metricConnectionErrorOn (K : Set CoordinateSpace)
     metricConnectionErrorOn K g₀ g₁ hn₀ hn₁ x =
       metricConnectionError g₀ g₁ x (hn₀ x hx) (hn₁ x hx) := by
   classical
-  exact dif_pos hx
+  exact dite_eq_left hx
 
 theorem tendstoUniformlyOn_zero_of_eventually_norm_le_dist
     {X A Z : Type*} [NormedAddCommGroup A] [PseudoMetricSpace Z]

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ConnectionTermNaturality
+module
+
+public import AnalysisFormalization.Geometry.ConnectionTermNaturality
+
+@[expose] public section
 
 /-!
 # Actual coordinate affine operators agree on genuine chart overlaps

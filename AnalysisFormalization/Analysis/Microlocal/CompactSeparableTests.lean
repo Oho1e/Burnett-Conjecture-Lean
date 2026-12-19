@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Algebra.BigOperators.Ring.List
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Algebra.BigOperators.Ring.List
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -158,7 +162,7 @@ theorem complexBase_const_mul (K : BallData) (c d : ℚ)
   · simp [complexBase, rationalBase_add, rationalBase_sub, rationalBase_const_mul, Complex.mul_re,
       Complex.mul_im]
 
-private theorem compact_continuous_bound (f : Space → ℂ)
+theorem CompactSeparableTestsAux.compact_continuous_bound (f : Space → ℂ)
     (hc : Continuous f) (hK : HasCompactSupport f) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ x : Space, ‖f x‖ ≤ B := by
   have hK' : IsCompact (tsupport f) := hK
@@ -168,6 +172,8 @@ private theorem compact_continuous_bound (f : Space → ℂ)
     · exact hbd _ ⟨x, hx, rfl⟩
     · rw [image_eq_zero_of_notMem_tsupport hx, norm_zero]
       exact hB.le⟩
+
+open CompactSeparableTestsAux
 
 def baseSymbol (K : BallData) (p : BasePolynomial × BasePolynomial) :
     AnalysisFormalization.Fourier.BoundedSymbol Space where
@@ -184,7 +190,7 @@ section ContinuousMaps
 
 variable {Z σ : Type} [TopologicalSpace Z]
 
-private def rationalEval (g : σ → C(Z, ℝ)) : MvPolynomial σ ℚ →+* C(Z, ℝ) :=
+def CompactSeparableTestsAux.rationalEval (g : σ → C(Z, ℝ)) : MvPolynomial σ ℚ →+* C(Z, ℝ) :=
   MvPolynomial.eval₂Hom (algebraMap ℚ C(Z, ℝ)) g
 
 private theorem rationalEval_apply (g : σ → C(Z, ℝ)) (p : MvPolynomial σ ℚ) (x : Z) :
@@ -229,7 +235,7 @@ private theorem rationalEval_dense [CompactSpace Z] [T2Space Z]
   intro f
   exact htop (show f ∈ (⊤ : Subalgebra ℝ C(Z, ℝ)) from trivial)
 
-private def complexPair (f : C(Z, ℝ) × C(Z, ℝ)) : C(Z, ℂ) :=
+def CompactSeparableTestsAux.complexPair (f : C(Z, ℝ) × C(Z, ℝ)) : C(Z, ℂ) :=
   (⟨Complex.ofReal, Complex.ofRealCLM.continuous⟩ : C(ℝ, ℂ)).comp f.1 +
     ContinuousMap.const Z Complex.I *
       (⟨Complex.ofReal, Complex.ofRealCLM.continuous⟩ : C(ℝ, ℂ)).comp f.2
@@ -238,7 +244,7 @@ private theorem continuous_complexPair [CompactSpace Z] : Continuous (complexPai
   ((ContinuousMap.continuous_postcomp _).comp continuous_fst).add
     (continuous_const.mul ((ContinuousMap.continuous_postcomp _).comp continuous_snd))
 
-private def complexEval (g : σ → C(Z, ℝ)) (p : MvPolynomial σ ℚ × MvPolynomial σ ℚ) :
+def CompactSeparableTestsAux.complexEval (g : σ → C(Z, ℝ)) (p : MvPolynomial σ ℚ × MvPolynomial σ ℚ) :
     C(Z, ℂ) :=
   complexPair (rationalEval g p.1, rationalEval g p.2)
 
@@ -267,7 +273,7 @@ private theorem complexEval_dense [CompactSpace Z] [T2Space Z]
 
 end ContinuousMaps
 
-private def baseCoordinate (K : BallData) (i : Option (Fin 4)) : C(K.Point, ℝ) where
+def CompactSeparableTestsAux.baseCoordinate (K : BallData) (i : Option (Fin 4)) : C(K.Point, ℝ) where
   toFun x := baseVariable K i x
   continuous_toFun := (baseVariable_contDiff K i).continuous.comp continuous_subtype_val
 
@@ -322,7 +328,7 @@ abbrev SeparableParameters := List TermParameters
 def separableValue (K : BallData) (ps : SeparableParameters) (x ξ : Space) : ℂ :=
   (ps.map fun p => baseSymbol K p.1 x * complexRationalAngularSymbol p.2 ξ).sum
 
-private def restrictedTerm (K : BallData) (p : TermParameters) : C(K.Point × UnitSphere, ℂ) :=
+def CompactSeparableTestsAux.restrictedTerm (K : BallData) (p : TermParameters) : C(K.Point × UnitSphere, ℂ) :=
   (complexBaseOnBall K p.1).comp ⟨Prod.fst, continuous_fst⟩ *
     (complexRationalSphere p.2).comp ⟨Prod.snd, continuous_snd⟩
 

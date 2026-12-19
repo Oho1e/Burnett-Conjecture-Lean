@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixSlotCommutators
-import AnalysisFormalization.Analysis.GaugeProjection.HodgeAnnularCore
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixSlotCommutators
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgeAnnularCore
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

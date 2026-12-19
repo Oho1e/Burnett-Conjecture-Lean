@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputs
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualInputs
+
+@[expose] public section
 
 /-! # The physical pairing for integrable input spectra -/
 

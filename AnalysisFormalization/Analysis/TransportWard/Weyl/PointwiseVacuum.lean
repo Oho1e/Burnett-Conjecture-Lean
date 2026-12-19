@@ -1,9 +1,13 @@
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import AnalysisFormalization.Geometry.ManifoldMetricTransition
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionConsumer
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import AnalysisFormalization.Geometry.ManifoldMetricTransition
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionConsumer
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+
+@[expose] public section
 
 /-! Pointwise vanishing of the actual coordinate Euler density in vacuum. -/
 
@@ -134,8 +138,10 @@ theorem coordinateDensityEuler_eq_zero_of_intrinsicVacuum
 /-- Independent lower metric slots, with one coordinate for each symmetric pair. -/
 abbrev SymmetricMetricSlot := {p : Index × Index // p.1 ≤ p.2}
 
-private def orderedMetricSlot (a b : Index) : SymmetricMetricSlot :=
+def PointwiseVacuumAux.orderedMetricSlot (a b : Index) : SymmetricMetricSlot :=
   ⟨(min a b, max a b), (min_le_left a b).trans (le_max_left a b)⟩
+
+open PointwiseVacuumAux
 
 /-- A unit variation in one slot acts in both transposed positions of the lower metric. -/
 def symmetricMetricDirection (i : SymmetricMetricSlot) : Mat :=

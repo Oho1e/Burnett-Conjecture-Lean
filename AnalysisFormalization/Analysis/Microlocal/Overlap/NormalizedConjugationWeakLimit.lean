@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicShellInversionLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicShellInversionLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 

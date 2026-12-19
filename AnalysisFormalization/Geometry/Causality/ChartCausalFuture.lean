@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.ChartCausalChronology
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartCausalChronology
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000
@@ -16,12 +20,14 @@ local notation "E" => CoordinateSpace
 
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace E M] [IsManifold Model ∞ M]
 
-private theorem coordinateVector_neg (V : ChartVectorField.Field (M := M)) (c : M) {y : E}
+theorem ChartCausalFutureAux.coordinateVector_neg (V : ChartVectorField.Field (M := M)) (c : M) {y : E}
     (hy : y ∈ (chartAt E c).target) :
     ChartVectorField.coordinateVector (fun x => -V x) c y = -ChartVectorField.coordinateVector V c y := by
   apply tangentFrame_injective c _ ((chartAt E c).mapsTo_symm hy)
   rw [map_neg, ChartVectorField.tangentFrame_coordinateVector _ c hy,
     ChartVectorField.tangentFrame_coordinateVector _ c hy]
+
+open ChartCausalFutureAux
 
 def TimeOrientation.reverse {g : Field (M := M)} (o : TimeOrientation g) : TimeOrientation g where
   vector x := -o.vector x

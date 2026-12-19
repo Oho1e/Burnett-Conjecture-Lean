@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylPrincipalPairDifference
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LowerWeylPairLimit
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylPrincipalPairDifference
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LowerWeylPairLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000
@@ -20,10 +24,12 @@ open scoped BigOperators ContDiff Topology ComplexConjugate
 local notation "J" => Fin 4 × Fin 4
 local notation "D" => frozenSchwartzCoordinatePartial
 
-private def lowerZeroTerm (c : SchwartzMap E ℂ) (w : SchwartzMap E ℂ) :=
+def EulerWeylDifferentialCommAux.lowerZeroTerm (c : SchwartzMap E ℂ) (w : SchwartzMap E ℂ) :=
   scalarSchwartzProduct c w
 
-private def lowerFirstTerm (c : SchwartzMap E ℂ) (k : Fin 4) (w : SchwartzMap E ℂ) :=
+open EulerWeylDifferentialCommAux
+
+def EulerWeylDifferentialCommAux.lowerFirstTerm (c : SchwartzMap E ℂ) (k : Fin 4) (w : SchwartzMap E ℂ) :=
   scalarSchwartzProduct c (D k w)
 
 private theorem integrable_schwartz_test (u v : SchwartzMap E ℂ) :

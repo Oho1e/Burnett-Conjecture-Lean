@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

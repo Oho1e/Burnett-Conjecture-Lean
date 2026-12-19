@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Causality.FutureCurveSecants
+module
+
+public import AnalysisFormalization.Geometry.Causality.FutureCurveSecants
+
+@[expose] public section
 
 set_option autoImplicit false
 

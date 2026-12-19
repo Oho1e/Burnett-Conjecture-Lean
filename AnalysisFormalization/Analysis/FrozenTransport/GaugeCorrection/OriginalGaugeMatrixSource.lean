@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeActualOperators
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeActualOperators
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalProjectedSourceBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000

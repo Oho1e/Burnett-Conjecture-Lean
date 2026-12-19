@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHSpatialVariation
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHSpatialVariation
+
+@[expose] public section
 
 /-! Ordered-index contractions in the Einstein–Hilbert boundary identity. -/
 

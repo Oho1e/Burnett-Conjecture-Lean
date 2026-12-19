@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.CausalChartRelation
-import AnalysisFormalization.Geometry.IntrinsicCov2
+module
+
+public import AnalysisFormalization.Geometry.Causality.CausalChartRelation
+public import AnalysisFormalization.Geometry.IntrinsicCov2
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

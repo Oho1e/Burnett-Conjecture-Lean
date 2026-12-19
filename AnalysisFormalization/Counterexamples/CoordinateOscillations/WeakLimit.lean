@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.Stretch
-import Mathlib.Tactic.LinearCombination
+module
+
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.Stretch
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 

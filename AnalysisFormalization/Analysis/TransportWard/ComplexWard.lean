@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Amplitude
-import AnalysisFormalization.Analysis.TransportWard.OneGauge
-import AnalysisFormalization.Algebra.ComplexPolarization
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Amplitude
+public import AnalysisFormalization.Analysis.TransportWard.OneGauge
+public import AnalysisFormalization.Algebra.ComplexPolarization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 40000

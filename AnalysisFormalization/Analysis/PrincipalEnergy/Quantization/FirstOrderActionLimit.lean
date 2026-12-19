@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteFirstOrderAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FiniteFirstOrderAction
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

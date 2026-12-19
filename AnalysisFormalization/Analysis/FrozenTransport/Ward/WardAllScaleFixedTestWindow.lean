@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicHighPassTest
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicHighPassTest
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5800
@@ -12,9 +16,11 @@ namespace AnalysisFormalization.C02
 open Set Metric AnalysisFormalization.A02.FrequencySplit
 open scoped ContDiff
 
-private theorem wardTestTau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
+theorem WardAllScaleFixedTestWindowAux.wardTestTau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def wardFixedTestBump : ContDiffBump (0 : E) :=
+open WardAllScaleFixedTestWindowAux
+
+def WardAllScaleFixedTestWindowAux.wardFixedTestBump : ContDiffBump (0 : E) :=
   ⟨tau⁻¹ / 2, tau⁻¹, half_pos (inv_pos.mpr wardTestTau_pos), half_lt_self (inv_pos.mpr wardTestTau_pos)⟩
 
 /-- Its physical radius is one in the original radian normalization. -/

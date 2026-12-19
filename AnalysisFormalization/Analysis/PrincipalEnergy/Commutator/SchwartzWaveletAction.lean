@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
-import AnalysisFormalization.Analysis.H1FourierEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RenormalizedKernel
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

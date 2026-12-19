@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeylFiniteFormalSymmetry
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeylFiniteFormalSymmetry
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

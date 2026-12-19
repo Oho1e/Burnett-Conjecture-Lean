@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionGlobalRoughOutputs
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionGlobalRoughOutputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8000000
@@ -13,8 +17,10 @@ open scoped BigOperators ComplexConjugate ContDiff ENNReal NNReal Topology
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev OriginalAnalyticCorrectionBoundsAux.Test := SchwartzMap E ℂ
+open OriginalAnalyticCorrectionBoundsAux
+
+abbrev OriginalAnalyticCorrectionBoundsAux.LP2 := FirstOrderLp 2
 
 private theorem highDerivativeLp4Sum_le_gradient (u : Test) :
     highDerivativeLp4Sum u ≤ 4 * schwartzGradientNorm 4 u := by

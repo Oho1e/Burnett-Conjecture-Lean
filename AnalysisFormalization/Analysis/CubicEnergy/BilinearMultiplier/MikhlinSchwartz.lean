@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinIntersection
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinIntersection
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FourierRepresentation
+
+@[expose] public section
 
 /-! # Homogeneous Fourier symbols on Schwartz tests -/
 

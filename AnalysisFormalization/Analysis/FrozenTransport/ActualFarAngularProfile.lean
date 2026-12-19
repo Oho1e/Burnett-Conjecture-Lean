@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualV10Infrared
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualV10Infrared
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -32,7 +36,9 @@ def actualFarAngularProfile (g : Mat) (a : Vec → ℝ) (ϑ : ℝ → ℝ)
     {η : ℝ} (hη : 0 < η) (inn out : ℝ) (k j l : OrderedPair) (y : Joint × E) : ℂ :=
   actualThinFarCubicCorrection g a ϑ κ δ b i o hm hη inn out k j l (y.2, y.1)
 
-private def angularOrder (y : Joint × E) : FarProfilePoint := (y.2, y.1)
+def ActualFarAngularProfileAux.angularOrder (y : Joint × E) : FarProfilePoint := (y.2, y.1)
+
+open ActualFarAngularProfileAux
 
 def farAngularDomain : Set (Joint × E) := angularOrder ⁻¹' cyclicExtensionDomain
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicEnergyLpContinuity
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftRemainderCompatibility
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubicEnergyLpContinuity
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftRemainderCompatibility
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

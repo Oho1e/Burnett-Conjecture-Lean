@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseNeighbors
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseTemplate
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseNeighbors
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseTemplate
+
+@[expose] public section
 
 /-! # Derivative estimates for actual base cap multipliers -/
 

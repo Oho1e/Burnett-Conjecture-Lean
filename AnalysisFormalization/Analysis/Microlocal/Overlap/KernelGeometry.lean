@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
-import AnalysisFormalization.Geometry.ManifoldMetricTransition
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
+public import AnalysisFormalization.Geometry.ManifoldMetricTransition
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-!
 Jacobian half-weights and near and far bounds for the actual transition on preferred chart overlaps.

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000

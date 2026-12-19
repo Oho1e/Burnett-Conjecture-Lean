@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBadSum
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonBadSum
+
+@[expose] public section
 
 /-! # Convolution on Lᵖ by exhaustion of the input -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadialRatioCorrection
-import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadialRatioCorrection
+public import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
-import Mathlib.Topology.ContinuousMap.StoneWeierstrass
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Topology.Instances.Rat
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularSymbols
+public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Topology.Instances.Rat
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -15,11 +19,13 @@ open scoped ContDiff
 instance instCompactUnitSphere : CompactSpace UnitSphere :=
   isCompact_iff_compactSpace.mp (isCompact_sphere _ _)
 
-private theorem unitSphere_subset_nonzero :
+theorem RationalAngularDensityAux.unitSphere_subset_nonzero :
     Metric.sphere (0 : Space) 1 ⊆ ({0}ᶜ : Set Space) := by
   intro ξ hξ
   have hn : ‖ξ‖ = 1 := by simpa only [Metric.mem_sphere, dist_zero_right] using hξ
   exact norm_ne_zero_iff.mp (hn.symm ▸ one_ne_zero)
+
+open RationalAngularDensityAux
 
 /-- The continuous restriction of an actual normalized coordinate to the sphere. -/
 def sphereCoordinate (i : Fin 4) : C(UnitSphere, ℝ) where
@@ -94,7 +100,7 @@ theorem rationalSphereEval_dense : DenseRange rationalSphereEval := by
   intro f
   exact htop (show f ∈ (⊤ : Subalgebra ℝ C(UnitSphere, ℝ)) from trivial)
 
-private def combineComplex
+def RationalAngularDensityAux.combineComplex
     (f : C(UnitSphere, ℝ) × C(UnitSphere, ℝ)) : C(UnitSphere, ℂ) :=
   (⟨Complex.ofReal, Complex.ofRealCLM.continuous⟩ : C(ℝ, ℂ)).comp f.1 +
     ContinuousMap.const UnitSphere Complex.I *

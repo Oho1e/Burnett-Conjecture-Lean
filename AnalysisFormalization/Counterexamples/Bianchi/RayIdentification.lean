@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.Core
-import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.Core
+public import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -147,10 +151,12 @@ open ConnectionDifference ManifoldMetric ManifoldMetricTransition UnitNullCompac
 open AnalysisFormalization.RotatingNullMoments
 open AnalysisFormalization.RotatingNullMoments.MeasureModel (UnitPhase)
 
-private theorem slab_chart_mem {τ : ℝ} (c m : slab τ) :
+theorem RayIdentificationAux.slab_chart_mem {τ : ℝ} (c m : slab τ) :
     m ∈ (chartAt CoordinateSpace c).source := by
   rw [slab_chart_source]
   exact mem_univ _
+
+open RayIdentificationAux
 
 theorem continuous_slab_cotangentCoords {τ : ℝ} (c : slab τ) :
     Continuous (cotangentCoords c) := by
@@ -260,6 +266,8 @@ theorem coordinateUnitMeasure_ae_iff {τ : ℝ} (c : slab τ)
 end AnalysisFormalization.Bianchi.RayIdentification
 
 namespace AnalysisFormalization.Bianchi.RayIdentification
+
+open RayIdentificationAux
 
 open Bundle Set MeasureTheory Filter
 open scoped Manifold ContDiff Topology ENNReal
@@ -373,6 +381,8 @@ theorem map_geometricMeasure_of_slab_components {τ : ℝ} (c : slab τ)
 end AnalysisFormalization.Bianchi.RayIdentification
 
 namespace AnalysisFormalization.Bianchi.RayIdentification
+
+open RayIdentificationAux
 
 open Bundle Set MeasureTheory Filter
 open scoped Manifold ContDiff Topology ENNReal BigOperators
@@ -488,6 +498,8 @@ theorem coordinateUnitMeasure_intrinsicNull {τ : ℝ} (c : slab τ)
 end AnalysisFormalization.Bianchi.RayIdentification
 
 namespace AnalysisFormalization.Bianchi.RayIdentification
+
+open RayIdentificationAux
 
 open Bundle Set MeasureTheory Filter
 open scoped Manifold ContDiff Topology ENNReal BigOperators
@@ -616,6 +628,8 @@ theorem coordinateUnitMeasure_intrinsicMoments {τ : ℝ} (c : slab τ)
 end AnalysisFormalization.Bianchi.RayIdentification
 
 namespace AnalysisFormalization.Bianchi.RayIdentification
+
+open RayIdentificationAux
 
 open Bundle Set Filter
 open scoped Manifold ContDiff Topology BigOperators

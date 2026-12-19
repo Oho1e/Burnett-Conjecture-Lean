@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlin
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlin
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

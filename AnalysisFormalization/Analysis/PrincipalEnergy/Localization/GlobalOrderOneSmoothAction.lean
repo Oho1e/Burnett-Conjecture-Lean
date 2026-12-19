@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.IntegratedSymbolJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformCompactH1Pair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.IntegratedSymbolJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5300000

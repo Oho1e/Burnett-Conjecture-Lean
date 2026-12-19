@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityPrincipalPhase
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianSymbol
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenDensityPrincipalPhase
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedHessianSymbol
+
+@[expose] public section
 
 /-! The phase of the frozen operator is the previously checked actual
 coordinate Hessian in the orthonormal symmetric field slots. -/

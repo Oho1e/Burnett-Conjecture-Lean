@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
-import AnalysisFormalization.Geometry.MetricJetNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+
+@[expose] public section
 
 /-! The exact smooth half-density transport and pairing on one fixed-chart window. -/
 

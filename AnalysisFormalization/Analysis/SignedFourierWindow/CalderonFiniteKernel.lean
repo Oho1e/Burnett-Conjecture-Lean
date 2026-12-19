@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+
+@[expose] public section
 
 /-! # Regularity of a fixed finite window kernel -/
 

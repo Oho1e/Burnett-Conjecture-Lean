@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+
+@[expose] public section
 
 /-! # The box expansion evaluated at dyadically scaled frequency pairs -/
 

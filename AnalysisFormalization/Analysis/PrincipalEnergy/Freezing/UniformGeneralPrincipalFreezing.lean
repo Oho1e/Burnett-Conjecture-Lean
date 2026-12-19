@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralPrincipalFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformFrozenCubicCoefficients
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalizedWeylSymbolFreezeEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralPrincipalFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformFrozenCubicCoefficients
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalizedWeylSymbolFreezeEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactReceivingAngularDifference
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartBaseModes
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRepresentedPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactReceivingAngularDifference
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartBaseModes
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRepresentedPairing
+
+@[expose] public section
 
 /-! Changing charts in an actual cut angular multiplier produces a bounded
 source-coordinate operator with the natural principal symbol and a compact

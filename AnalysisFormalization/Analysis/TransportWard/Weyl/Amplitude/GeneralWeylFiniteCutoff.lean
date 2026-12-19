@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5700000

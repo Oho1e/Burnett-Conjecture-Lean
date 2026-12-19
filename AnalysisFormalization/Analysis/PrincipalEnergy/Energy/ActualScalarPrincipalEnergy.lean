@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactFourierNorms
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactScalarMultiplier
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactFourierNorms
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactScalarMultiplier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

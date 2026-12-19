@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedMeasureZero
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartJetMeasureBridge
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedMeasureZero
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartJetMeasureBridge
+
+@[expose] public section
 
 /-! The physical contraction and projection in the actual receiving-chart basis. -/
 
@@ -44,9 +48,11 @@ private theorem fixedForm_components_in_chartTangentBasis (B : Field (M := M)) (
     (mfderiv Model Model c.chart.symm (c.chart x) (coordinateBasis j))) (c.chart.left_inv hx)
 
 omit [IsManifold Model ∞ M] in
-private theorem receivingForm_nondegenerate (B : Field (M := M)) (hs : IsSymmetric B)
+theorem ReceivingPhysicalCovarianceAux.receivingForm_nondegenerate (B : Field (M := M)) (hs : IsSymmetric B)
     (hn : IsNondegenerate B) (x : M) : (covariantForm B x).Nondegenerate :=
   (⟨hs x⟩ : (covariantForm B x).IsSymm).isRefl.nondegenerate_iff_separatingLeft.mpr (hn x)
+
+open ReceivingPhysicalCovarianceAux
 
 theorem receivingBackgroundInverse_in_fiber (B : Field (M := M)) (c : AtlasChart M)
     (hs : IsSymmetric B) (hn : IsNondegenerate B) (x : M) (hx : x ∈ c.chart.source) :

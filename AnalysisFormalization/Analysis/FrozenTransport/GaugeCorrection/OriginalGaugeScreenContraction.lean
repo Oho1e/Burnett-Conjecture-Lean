@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRadianPair
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
-import AnalysisFormalization.Analysis.FrozenScreen.Phase
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRadianPair
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+public import AnalysisFormalization.Analysis.FrozenScreen.Phase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

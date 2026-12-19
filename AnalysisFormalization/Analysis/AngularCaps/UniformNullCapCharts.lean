@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.NullScreenBasis
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.NullScreenBasis
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 16000000
@@ -10,27 +14,29 @@ namespace AnalysisFormalization.Analysis.ProjectiveNullCaps
 open Set
 open scoped BigOperators
 
-private def firstNullCoordinate : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
+def UniformNullCapChartsAux.firstNullCoordinate : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
   LinearMap.fst ℝ ℝ (ℝ × NullScreenSpace)
 
-private def secondNullCoordinate : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
+open UniformNullCapChartsAux
+
+def UniformNullCapChartsAux.secondNullCoordinate : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
   (LinearMap.fst ℝ ℝ NullScreenSpace).comp (LinearMap.snd ℝ ℝ (ℝ × NullScreenSpace))
 
-private def screenCoordinate (j : Fin 2) : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
+def UniformNullCapChartsAux.screenCoordinate (j : Fin 2) : NullFrequencyCoordinates →ₗ[ℝ] ℝ :=
   (PiLp.projₗ (𝕜 := ℝ) 2 (fun _ : Fin 2 => ℝ) j).comp
     ((LinearMap.snd ℝ ℝ NullScreenSpace).comp (LinearMap.snd ℝ ℝ (ℝ × NullScreenSpace)))
 
-private def assembleNullCoordinates {m : Form} {w n : Vec} (e : NullScreenAxes m w n) :
+def UniformNullCapChartsAux.assembleNullCoordinates {m : Form} {w n : Vec} (e : NullScreenAxes m w n) :
     NullFrequencyCoordinates →ₗ[ℝ] Vec :=
   firstNullCoordinate.smulRight w + secondNullCoordinate.smulRight n +
     (screenCoordinate 0).smulRight e.first + (screenCoordinate 1).smulRight e.second
 
-private theorem assembleNullCoordinates_apply {m : Form} {w n : Vec} (e : NullScreenAxes m w n)
+theorem UniformNullCapChartsAux.assembleNullCoordinates_apply {m : Form} {w n : Vec} (e : NullScreenAxes m w n)
     (u : NullFrequencyCoordinates) :
     assembleNullCoordinates e u = u.1 • w + u.2.1 • n + u.2.2 0 • e.first + u.2.2 1 • e.second :=
   rfl
 
-private def screenVector (a b : ℝ) : NullScreenSpace := WithLp.toLp 2 ![a,b]
+def UniformNullCapChartsAux.screenVector (a b : ℝ) : NullScreenSpace := WithLp.toLp 2 ![a,b]
 
 @[simp] private theorem screenVector_first (a b : ℝ) : screenVector a b 0 = a := rfl
 @[simp] private theorem screenVector_second (a b : ℝ) : screenVector a b 1 = b := rfl
@@ -39,7 +45,7 @@ private theorem screenVector_norm_sq (a b : ℝ) : ‖screenVector a b‖^2 = a^
   rw [PiLp.norm_sq_eq_of_L2, Fin.sum_univ_two]
   simp only [screenVector_first, screenVector_second, Real.norm_eq_abs, sq_abs]
 
-private def extractNullCoordinates {m : Form} {w n : Vec} (e : NullScreenAxes m w n)
+def UniformNullCapChartsAux.extractNullCoordinates {m : Form} {w n : Vec} (e : NullScreenAxes m w n)
     (x : Vec) : NullFrequencyCoordinates :=
   (-2 * pairing m n x, -2 * pairing m w x, screenVector (pairing m e.first x) (pairing m e.second x))
 
@@ -68,7 +74,7 @@ private theorem assembled_pairings {m : Form} (hSym : Symmetric m) {w n : Vec}
     mul_zero, mul_one, zero_add, add_zero, and_true]
   constructor <;> ring
 
-private theorem extract_assemble {m : Form} (hSym : Symmetric m) {w n : Vec}
+theorem UniformNullCapChartsAux.extract_assemble {m : Form} (hSym : Symmetric m) {w n : Vec}
     (hw : w ∈ unitNull m) (hn : complementaryNullAxis m w n) (e : NullScreenAxes m w n) :
     Function.LeftInverse (extractNullCoordinates e) (assembleNullCoordinates e) := by
   intro u
@@ -87,7 +93,7 @@ private theorem extract_assemble {m : Form} (hSym : Symmetric m) {w n : Vec}
     intro i
     fin_cases i <;> rfl
 
-private theorem assembled_quadratic {m : Form} (hSym : Symmetric m) {w n : Vec}
+theorem UniformNullCapChartsAux.assembled_quadratic {m : Form} (hSym : Symmetric m) {w n : Vec}
     (hw : w ∈ unitNull m) (hn : complementaryNullAxis m w n) (e : NullScreenAxes m w n)
     (u : NullFrequencyCoordinates) :
     quadratic m (assembleNullCoordinates e u) = nullCoordinateQuadratic u := by

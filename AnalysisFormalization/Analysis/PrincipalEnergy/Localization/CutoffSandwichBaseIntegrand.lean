@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000

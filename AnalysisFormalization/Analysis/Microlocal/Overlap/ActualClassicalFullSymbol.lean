@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularClassicalSymbolModel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularClassicalSymbolModel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+
+@[expose] public section
 
 /-! A compact-base classical full symbol and its fixed infrared remainder. -/
 

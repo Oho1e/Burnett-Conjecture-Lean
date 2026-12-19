@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerLowerPairLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerRemainderPairing
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerAffineRegularity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerLowerPairLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerRemainderPairing
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerAffineRegularity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylCompactMatrixTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5800000

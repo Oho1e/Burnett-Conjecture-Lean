@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedAnnularCharts
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

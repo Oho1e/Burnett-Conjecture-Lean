@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotPairing
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotPairing
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+
+@[expose] public section
 
 /-! A two-cutoff comparison for the actual angular Fourier action. -/
 

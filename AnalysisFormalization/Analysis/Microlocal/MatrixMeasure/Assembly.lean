@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Polarization
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Separation
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import Mathlib.MeasureTheory.Measure.Complex
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Polarization
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Separation
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Measure.Complex
+
+@[expose] public section
 
 /-!
 # Assembly of positive Hermitian matrix measures
@@ -76,9 +80,11 @@ theorem posSemidef_of_nonneg_real_quadratic (A : Matrix ι ι ℂ)
 
 end MatrixPositivity
 
-private def asComplex (μ : Measure X) (hμ : IsFiniteMeasure μ) : ComplexMeasure X :=
+def AssemblyAux.asComplex (μ : Measure X) (hμ : IsFiniteMeasure μ) : ComplexMeasure X :=
   letI : IsFiniteMeasure μ := hμ
   μ.toSignedMeasure.toComplexMeasure 0
+
+open AssemblyAux
 
 private theorem asComplex_apply (μ : Measure X) (hμ : IsFiniteMeasure μ)
     (s : Set X) (hs : MeasurableSet s) : asComplex μ hμ s = (μ.real s : ℂ) := by

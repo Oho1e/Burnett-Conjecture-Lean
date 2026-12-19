@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualFullCommutatorKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualFullCommutatorKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

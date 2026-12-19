@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.MinkowskiNull
-import AnalysisFormalization.Analysis.Cubic.Explicit
+module
+
+public import AnalysisFormalization.Algebra.MinkowskiNull
+public import AnalysisFormalization.Analysis.Cubic.Explicit
+
+@[expose] public section
 
 /-! # A rotating tensor formed from two null directions -/
 
@@ -67,7 +71,7 @@ theorem direction_component_smooth (a : Index) :
 theorem ray_component_smooth (sign : ℝ) (a : Index) :
     ContDiff ℝ ∞ (fun t => ray sign t a) := by
   by_cases h : a = 0
-  · simpa only [ray, if_pos h] using (contDiff_const : ContDiff ℝ ∞ (fun _ : ℝ => (-1 : ℝ)))
+  · simpa only [ray, ite_eq_left h] using (contDiff_const : ContDiff ℝ ∞ (fun _ : ℝ => (-1 : ℝ)))
   · have constant : ContDiff ℝ ∞ (fun _ : ℝ => sign) := contDiff_const
     simpa [ray, h] using constant.mul (direction_component_smooth a)
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointRadian
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAtlasBoxProfiles
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointRadian
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAtlasBoxProfiles
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

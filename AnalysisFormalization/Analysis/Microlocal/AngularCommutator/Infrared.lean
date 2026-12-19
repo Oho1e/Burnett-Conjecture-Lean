@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Convergence
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Convergence
+
+@[expose] public section
 
 /-!
 # Infrared regularization of the angular commutator

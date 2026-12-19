@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.A01WeylProperSupport
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DyadicWeylFinite
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
-import Mathlib.MeasureTheory.Group.Integral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.A01WeylProperSupport
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.DyadicWeylFinite
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
+public import Mathlib.MeasureTheory.Group.Integral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

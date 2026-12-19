@@ -1,34 +1,39 @@
-import AnalysisFormalization.Geometry.GlobalLeviCivita
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import AnalysisFormalization.Geometry.GramCoordinateBound
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.MetricSpace.ProperSpace
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Mathlib.Geometry.Manifold.VectorBundle.Hom
-import AnalysisFormalization.Geometry.MetricJetNaturality
-import Mathlib.Analysis.Calculus.FDeriv.CompCLM
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import Mathlib.Analysis.Calculus.Deriv.Inverse
-import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
-import Mathlib.Analysis.Calculus.MeanValue
-import AnalysisFormalization.Geometry.BackgroundConnection
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Topology.Order.LeftRightNhds
-import AnalysisFormalization.Geometry.BasisFrame
-import AnalysisFormalization.Geometry.ManifoldBilinear
-import Mathlib.Topology.Order.Compact
-import Mathlib.Analysis.Calculus.FDeriv.Extend
-import Mathlib.Algebra.Order.Group.Pointwise.Bounds
-import Mathlib.Topology.Algebra.Group.Basic
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import AnalysisFormalization.Geometry.Cotangent.RadialExtension
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+module
+
+public import AnalysisFormalization.Geometry.GlobalLeviCivita
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import AnalysisFormalization.Geometry.GramCoordinateBound
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Topology.MetricSpace.ProperSpace
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import Mathlib.Analysis.Calculus.Deriv.Inverse
+public import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+public import Mathlib.Analysis.Calculus.MeanValue
+public import AnalysisFormalization.Geometry.BackgroundConnection
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Topology.Order.LeftRightNhds
+public import AnalysisFormalization.Geometry.BasisFrame
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Analysis.Calculus.FDeriv.Extend
+public import Mathlib.Algebra.Order.Group.Pointwise.Bounds
+public import Mathlib.Topology.Algebra.Group.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import Mathlib.Analysis.Calculus.ContDiff.WithLp
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

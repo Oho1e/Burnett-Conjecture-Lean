@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RoundOverlapTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RoundOverlapTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SeparableSetIntegralExt
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000
@@ -28,11 +32,13 @@ open scoped BigOperators ComplexConjugate ContDiff Manifold
 
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M] [IsManifold Model ∞ M]
 
-private def windowRoundPoint (q d : CompactChartInput M)
+def OverlapWeightedEntryMeasuresAux.windowRoundPoint (q d : CompactChartInput M)
     (hKU : q.ball.closedBall ⊆ (chartTransition q.center d.center).source)
     (hMap : MapsTo (chartTransition q.center d.center) q.ball.closedBall d.ball.closedBall)
     (p : Chart q.ball) : roundOverlap q d :=
   ⟨p, hKU p.1.property, hMap p.1.property⟩
+
+open OverlapWeightedEntryMeasuresAux
 
 /-- The round phase space map on a source window whose image lies in
 the target window. -/

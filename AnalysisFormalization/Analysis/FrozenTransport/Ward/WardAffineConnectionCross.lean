@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineCrossTrace
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineCrossTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6400

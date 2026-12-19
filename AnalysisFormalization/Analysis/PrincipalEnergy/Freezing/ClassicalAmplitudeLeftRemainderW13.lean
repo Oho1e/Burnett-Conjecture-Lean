@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeJointReduction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftWeylComparison
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeJointReduction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftWeylComparison
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

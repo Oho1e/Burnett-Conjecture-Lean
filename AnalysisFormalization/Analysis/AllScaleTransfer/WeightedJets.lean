@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CompactParameterIntegral
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.CompactParameterIntegral
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

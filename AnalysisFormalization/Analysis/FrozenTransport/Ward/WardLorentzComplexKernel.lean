@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLorentz
-import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineLorentz
+public import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200
@@ -11,8 +15,10 @@ namespace AnalysisFormalization.Analysis.TransportWardSymbol
 open Matrix AnalysisFormalization.RicciSymbol
 open scoped Matrix
 
-private def wardComplexRaisedGenerator (B : Mat) (v : ComplexCovector) (i : Fin 4) : ℂ :=
+def WardLorentzComplexKernelAux.wardComplexRaisedGenerator (B : Mat) (v : ComplexCovector) (i : Fin 4) : ℂ :=
   ∑ j, (B i j : ℂ) * v j
+
+open WardLorentzComplexKernelAux
 
 /-- Bilinearly complexified insertion of the true raised gauge generator. -/
 def wardComplexLieTensor (B : Mat) (p : Cov) (v : ComplexCovector) (r : Cov) (L : ComplexTensor2) : ComplexTensor2 :=

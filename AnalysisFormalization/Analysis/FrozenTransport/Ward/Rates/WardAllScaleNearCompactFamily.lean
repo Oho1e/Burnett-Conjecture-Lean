@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseTemplate
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileExtension
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicBaseTemplate
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8600

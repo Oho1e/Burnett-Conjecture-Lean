@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000
@@ -12,7 +16,9 @@ open AnalysisFormalization.A02.FrequencySplit (E mikhlinBall)
 open AnalysisFormalization.A02.FrequencySplit.CMBilinearDual (schwartzBump schwartzBump_apply inputCutoffRadius inputCutoffRadius_pos)
 open scoped ContDiff Topology NNReal
 
-private def coefficientBump : SchwartzMap E ℂ := schwartzBump mikhlinBall
+def CoefficientCutoffAux.coefficientBump : SchwartzMap E ℂ := schwartzBump mikhlinBall
+
+open CoefficientCutoffAux
 
 private theorem coefficientBump_norm_le (x : E) : ‖coefficientBump x‖ ≤ 1 := by
   rw [coefficientBump, schwartzBump_apply, Complex.norm_real, Real.norm_of_nonneg (mikhlinBall.nonneg)]
@@ -26,13 +32,13 @@ private theorem coefficientBump_zero {x : E} (h : 2 ≤ ‖x‖) : coefficientBu
   rw [coefficientBump, schwartzBump_apply, mikhlinBall.zero_of_le_dist (by simpa only [dist_zero_right, mikhlinBall] using h),
     Complex.ofReal_zero]
 
-private def coefficientDilation (n : ℕ) : E →L[ℝ] E :=
+def CoefficientCutoffAux.coefficientDilation (n : ℕ) : E →L[ℝ] E :=
   (inputCutoffRadius n)⁻¹ • ContinuousLinearMap.id ℝ E
 
-private def smoothCoefficientCutoff (f : E → ℂ) (n : ℕ) (x : E) : ℂ :=
+def CoefficientCutoffAux.smoothCoefficientCutoff (f : E → ℂ) (n : ℕ) (x : E) : ℂ :=
   coefficientBump (coefficientDilation n x) * (f x - f 0)
 
-private theorem smoothCoefficientCutoff_hasCompactSupport (f : E → ℂ) (n : ℕ) :
+theorem CoefficientCutoffAux.smoothCoefficientCutoff_hasCompactSupport (f : E → ℂ) (n : ℕ) :
     HasCompactSupport (smoothCoefficientCutoff f n) := by
   let r := inputCutoffRadius n
   apply HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) (2 * r))

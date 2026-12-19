@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FrequencySplit
+
+@[expose] public section
 
 set_option autoImplicit false
 

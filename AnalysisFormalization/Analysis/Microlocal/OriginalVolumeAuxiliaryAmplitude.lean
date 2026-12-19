@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeRicciKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeRicciKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

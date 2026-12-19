@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OriginalCubicFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OriginalCubicFreezing
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false
@@ -222,8 +226,10 @@ open AnalysisFormalization.A02.FrequencySplit (E symbol_sphere_jet_to_annulus)
 open AnalysisFormalization.P01 (gaugeProjectionInfrared gaugeProjectionInfrared_contDiff
   gaugeProjectionInfrared_zero)
 
-private def jetValues (N : ℕ) (f : E → ℝ) (K : Set E) : Set ℝ :=
+def HomogeneousMultiplierAux.jetValues (N : ℕ) (f : E → ℝ) (K : Set E) : Set ℝ :=
   ⋃ n ∈ Finset.range (N + 1), (fun x => ‖iteratedFDeriv ℝ n f x‖) '' K
+
+open HomogeneousMultiplierAux
 
 private theorem jetValues_compact (N : ℕ) {f : E → ℝ} {K U : Set E} (hK : IsCompact K)
     (hU : IsOpen U) (hKU : K ⊆ U) (hf : ContDiffOn ℝ ∞ f U) :

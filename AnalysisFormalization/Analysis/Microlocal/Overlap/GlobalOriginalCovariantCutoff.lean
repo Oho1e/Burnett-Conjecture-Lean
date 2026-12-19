@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
-import Mathlib.LinearAlgebra.Multilinear.Curry
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetTestSections
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSymmetricJet
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+public import Mathlib.LinearAlgebra.Multilinear.Curry
+
+@[expose] public section
 
 /-! One physical compact cutoff of the intrinsic covariant jet in every receiving chart. -/
 set_option autoImplicit false
@@ -25,7 +29,7 @@ local notation "E" => CoordinateSpace
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace E M] [IsManifold Model ∞ M]
   [SecondCountableTopology M]
 
-private theorem fixedChartCovariantJet_contDiffOn (r : Metric (M := M)) (H : Field (M := M))
+theorem GlobalOriginalCovariantCutoffAux.fixedChartCovariantJet_contDiffOn (r : Metric (M := M)) (H : Field (M := M))
     (hH : IsSmooth H) (c : AtlasChart M) (i : JetSlot) :
     ContDiffOn ℝ ∞ (fun x => fixedCovariantJet r.inner H c x i.1 i.2.1 i.2.2) c.chart.target := by
   have hConn := fixedForm_connection_smooth r.inner (isSmooth_inner r)
@@ -40,7 +44,9 @@ private theorem fixedChartCovariantJet_contDiffOn (r : Metric (M := M)) (H : Fie
   exact (hPartial.sub (ContDiffOn.sum (fun a _ => (hGamma a i.1 i.2.1).mul (hEntries a i.2.2)))).sub
     (ContDiffOn.sum (fun a _ => (hGamma a i.1 i.2.2).mul (hEntries i.2.1 a)))
 
-private def curryJet {V : Type*} [AddCommGroup V] [Module ℝ V]
+open GlobalOriginalCovariantCutoffAux
+
+def GlobalOriginalCovariantCutoffAux.curryJet {V : Type*} [AddCommGroup V] [Module ℝ V]
     (T : MultilinearMap (RingHom.id ℝ) (fun _ : Fin 3 => V) ℂ) : ComplexCovariantJet V where
   toFun v :=
     { toFun := fun u =>
@@ -124,7 +130,7 @@ theorem globalCutoffSymmetricJetTest_apply (r : Metric (M := M)) (H : Field (M :
       (β p : ℂ) • intrinsicSymmetricCovariantJet r H hH hS p := rfl
 
 omit [IsManifold Model ∞ M] [SecondCountableTopology M] in
-private theorem originalDifference_symmetric (B : Field (M := M)) (g : ℕ → Field (M := M))
+theorem GlobalOriginalCovariantCutoffAux.originalDifference_symmetric (B : Field (M := M)) (g : ℕ → Field (M := M))
     (hsB : IsSymmetric B) (hsG : ∀ n, IsSymmetric (g n)) (n : ℕ) :
     IsSymmetric (fun p => g n p - B p) := by
   intro p v w

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.RadialExtension
-import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+public import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+
+@[expose] public section
 
 /-! The genuine negative radial map on the auxiliary unit cosphere. -/
 

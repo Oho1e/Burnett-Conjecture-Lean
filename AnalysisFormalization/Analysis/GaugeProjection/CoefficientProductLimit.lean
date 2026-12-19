@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
-import AnalysisFormalization.Analysis.GaugeProjection.CoefficientCutoff
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
+public import AnalysisFormalization.Analysis.GaugeProjection.CoefficientCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000
@@ -36,7 +40,7 @@ private theorem memLp_linearWeight (w : SchwartzMap E ℂ) : MemLp (linearWeight
   rw [Real.norm_of_nonneg (sq_nonneg _), Real.norm_of_nonneg (linearWeight_nonneg w x), pow_two]
   exact mul_le_mul_of_nonneg_right (hb x) (linearWeight_nonneg w x)
 
-private theorem normalizedCoefficient_product_memLp (f : E → ℂ) (L : ℝ≥0)
+theorem CoefficientProductLimitAux.normalizedCoefficient_product_memLp (f : E → ℂ) (L : ℝ≥0)
     (hL : LipschitzWith L f) (w : SchwartzMap E ℂ) :
     MemLp (fun x => (f x - f 0) * w x) 2 volume := by
   refine (memLp_linearWeight w).of_le_mul (c := (L : ℝ))
@@ -44,6 +48,8 @@ private theorem normalizedCoefficient_product_memLp (f : E → ℂ) (L : ℝ≥0
   filter_upwards with x
   rw [norm_mul, Real.norm_of_nonneg (linearWeight_nonneg w x), linearWeight, ← mul_assoc]
   exact mul_le_mul_of_nonneg_right (by simpa only [sub_zero] using hL.norm_sub_le x 0) (norm_nonneg _)
+
+open CoefficientProductLimitAux
 
 /-- Actual normalized coefficient multiplication by a globally Lipschitz
 coefficient on a Schwartz input. The normalization subtracts a constant. -/

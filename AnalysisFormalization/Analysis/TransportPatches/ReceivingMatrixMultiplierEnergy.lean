@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ClassicalMatrixMultiplier
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ClassicalMatrixMultiplier
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+
+@[expose] public section
 
 /-! The whole-space multiplier norm on the existing ordered covariance. -/
 

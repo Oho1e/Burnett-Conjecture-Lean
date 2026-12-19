@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualEnlargedCapFiniteFactor
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualEnlargedCapFiniteFactor
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

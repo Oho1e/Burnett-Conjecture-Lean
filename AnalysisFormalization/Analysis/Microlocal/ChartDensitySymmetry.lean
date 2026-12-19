@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
-import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
+public import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -37,7 +41,9 @@ private theorem unitChartSymbol_smooth :
 private theorem unitChartSymbol_degreeZero : DegreeZero (unitChartSymbol : Space → ℂ) :=
   fun _ _ _ => rfl
 
-private abbrev unitChartTest : Unit → BoundedSymbol Space := fun _ => unitChartSymbol
+abbrev ChartDensitySymmetryAux.unitChartTest : Unit → BoundedSymbol Space := fun _ => unitChartSymbol
+
+open ChartDensitySymmetryAux
 
 private theorem unitChartRestriction_apply (K : BallData) (x : Chart K) :
     finiteSmoothRestriction K unitChartTest unitChartTest

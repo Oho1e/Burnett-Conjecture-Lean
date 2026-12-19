@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearPatchRate
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearWithProfiles
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearPatchRate
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearWithProfiles
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9000

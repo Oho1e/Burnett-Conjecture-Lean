@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldMetric
-import AnalysisFormalization.Geometry.MixedConnectionError
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetric
+public import AnalysisFormalization.Geometry.MixedConnectionError
+
+@[expose] public section
 
 /-! The physical error consumer in the chart of a genuine smooth auxiliary
 Riemannian metric. The remaining metric sequence and derivative data are

@@ -1,13 +1,17 @@
-import AnalysisFormalization.Geometry.InverseField
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Calculus.FDeriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Analysis.Calculus.Deriv.Abs
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Analysis.Calculus.Deriv.Add
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Geometry.InverseField
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

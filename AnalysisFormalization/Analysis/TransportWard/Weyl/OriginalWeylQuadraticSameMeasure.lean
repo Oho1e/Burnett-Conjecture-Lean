@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylQuadraticSameMeasure
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWindowedEulerRemainder
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWeylQuadraticSameMeasure
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWindowedEulerRemainder
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6900000

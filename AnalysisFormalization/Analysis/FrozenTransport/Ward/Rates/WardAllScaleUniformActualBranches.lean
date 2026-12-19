@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformPhaseComponents
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleLowProfileFamilies
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparableProfileFamilies
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorBranchBounds
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePhase
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformPhaseComponents
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleLowProfileFamilies
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleComparableProfileFamilies
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorBranchBounds
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugePhase
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableFactors
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7800

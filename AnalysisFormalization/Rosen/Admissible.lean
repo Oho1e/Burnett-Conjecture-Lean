@@ -1,8 +1,12 @@
-import AnalysisFormalization.Rosen.Geometry
-import AnalysisFormalization.Geometry.AuxiliaryPhysicalBound
-import AnalysisFormalization.Analysis.PositiveDensity
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Matrix.Normed
+module
+
+public import AnalysisFormalization.Rosen.Geometry
+public import AnalysisFormalization.Geometry.AuxiliaryPhysicalBound
+public import AnalysisFormalization.Analysis.PositiveDensity
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Matrix.Normed
+
+@[expose] public section
 
 /-! # Local bounds for the screen metric of a plane wave -/
 

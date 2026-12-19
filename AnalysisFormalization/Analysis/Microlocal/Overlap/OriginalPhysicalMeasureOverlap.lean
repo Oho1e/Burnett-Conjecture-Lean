@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalPlateauMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalPlateauMeasure
+
+@[expose] public section
 
 /-! The same original positive physical measures agree on common plateaus. -/
 

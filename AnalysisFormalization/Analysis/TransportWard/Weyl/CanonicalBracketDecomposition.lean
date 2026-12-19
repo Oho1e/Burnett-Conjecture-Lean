@@ -1,4 +1,8 @@
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 450000

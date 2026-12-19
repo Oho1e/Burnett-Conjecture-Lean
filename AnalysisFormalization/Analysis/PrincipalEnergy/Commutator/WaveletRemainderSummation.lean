@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletBlockOpening
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletH1Reconstruction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FiniteWaveletPairSum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletBlockOpening
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletH1Reconstruction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FiniteWaveletPairSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

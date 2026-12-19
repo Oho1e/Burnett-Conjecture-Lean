@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.AngularSymbol
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import Mathlib.MeasureTheory.Group.Integral
-import Mathlib.MeasureTheory.Integral.MeanInequalities
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.AngularSymbol
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.MeasureTheory.Integral.MeanInequalities
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-! # The frequency kernel of an angular multiplier commutator -/
 

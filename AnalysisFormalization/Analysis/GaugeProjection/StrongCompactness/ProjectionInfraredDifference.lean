@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+
+@[expose] public section
 
 /-! The fixed infrared regularization changes the homogeneous projected derivative by a strongly vanishing term. -/
 set_option autoImplicit false

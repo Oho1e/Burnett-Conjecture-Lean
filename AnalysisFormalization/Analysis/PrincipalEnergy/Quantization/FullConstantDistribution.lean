@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullUniformExpanded
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullUniformExpanded
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

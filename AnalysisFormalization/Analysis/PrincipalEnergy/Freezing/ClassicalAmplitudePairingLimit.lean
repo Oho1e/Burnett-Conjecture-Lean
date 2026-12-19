@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeLeftRemainderW13
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.SchwartzWeylPairingLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeProfileJointSmooth
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeLeftRemainderW13
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.SchwartzWeylPairingLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeProfileJointSmooth
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5100000

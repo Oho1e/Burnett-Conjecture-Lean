@@ -1,5 +1,9 @@
-import AnalysisFormalization.Rosen.CotangentGraph
-import AnalysisFormalization.Rosen.Lorentz
+module
+
+public import AnalysisFormalization.Rosen.CotangentGraph
+public import AnalysisFormalization.Rosen.Lorentz
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

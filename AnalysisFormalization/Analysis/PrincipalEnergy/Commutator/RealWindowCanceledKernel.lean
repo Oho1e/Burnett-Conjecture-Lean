@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletFactorizationWitness
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledWeakTest
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletFactorizationWitness
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualCanceledKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledWeakTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

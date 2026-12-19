@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.PhysicalBandLimit
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.PhysicalBandLimit
+
+@[expose] public section
 
 /-! # The Fourier formula for the trilinear pairing of a joint block -/
 

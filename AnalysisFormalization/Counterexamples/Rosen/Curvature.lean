@@ -1,8 +1,12 @@
-import AnalysisFormalization.Counterexamples.Rosen.Scale
-import AnalysisFormalization.Geometry.BackgroundConnection
-import AnalysisFormalization.Geometry.CurvatureDifference
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Scale
+public import AnalysisFormalization.Geometry.BackgroundConnection
+public import AnalysisFormalization.Geometry.CurvatureDifference
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+
+@[expose] public section
 
 /-! # Connection and curvature of the two-coordinate metric model -/
 

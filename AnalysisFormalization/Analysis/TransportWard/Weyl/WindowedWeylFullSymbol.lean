@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+
+@[expose] public section
 
 /-! Main Weyl amplitude and its genuine A03 remainder produce exactly one
 order-one A01 symbol for the localized test. -/

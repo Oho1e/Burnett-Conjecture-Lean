@@ -1,7 +1,11 @@
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.Stretch
-import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
-import AnalysisFormalization.Algebra.RicciSymbol
-import Mathlib.Tactic.LinearCombination
+module
+
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.Stretch
+public import AnalysisFormalization.Counterexamples.HarmonicShear.Geometry
+public import AnalysisFormalization.Algebra.RicciSymbol
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 

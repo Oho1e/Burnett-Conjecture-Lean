@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralReproduction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ExpandingAverageWindows
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.BilateralReproduction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ExpandingAverageWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

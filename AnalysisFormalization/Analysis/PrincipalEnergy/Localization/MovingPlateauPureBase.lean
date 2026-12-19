@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauPureIntegrand
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauPureIntegrand
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

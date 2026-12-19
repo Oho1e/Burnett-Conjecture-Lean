@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeWeightedInputJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeWeightedInputJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5700000
@@ -9,10 +13,12 @@ namespace AnalysisFormalization.A03
 open Finset Filter MeasureTheory Metric Set AnalysisFormalization.A02.FrequencySplit
 open scoped ContDiff ENNReal Topology BigOperators
 
-private def baseParameterProjection : RadianParameter →L[ℝ] RadianParameter :=
+def DirectionalAmplitudeSymbolBoundsAux.baseParameterProjection : RadianParameter →L[ℝ] RadianParameter :=
   (ContinuousLinearMap.inl ℝ E E).comp (ContinuousLinearMap.fst ℝ E E)
 
-private def frequencyParameterProjection : RadianParameter →L[ℝ] RadianParameter :=
+open DirectionalAmplitudeSymbolBoundsAux
+
+def DirectionalAmplitudeSymbolBoundsAux.frequencyParameterProjection : RadianParameter →L[ℝ] RadianParameter :=
   (ContinuousLinearMap.inr ℝ E E).comp (ContinuousLinearMap.snd ℝ E E)
 
 /-- Choose the usual pure frequency directions at the indices in s

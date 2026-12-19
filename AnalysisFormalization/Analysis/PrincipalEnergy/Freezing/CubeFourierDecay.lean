@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
-import Mathlib.Tactic.Linarith
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

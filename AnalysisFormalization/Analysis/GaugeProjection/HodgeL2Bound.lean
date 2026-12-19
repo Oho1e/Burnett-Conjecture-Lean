@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000
@@ -12,7 +16,9 @@ open AnalysisFormalization.A02.FrequencySplit
 open AnalysisFormalization.A07 (coordinateDerivative)
 open scoped BigOperators ENNReal NNReal
 
-private abbrev l2 (u : E → ℂ) : ℝ≥0∞ := eLpNorm u 2 volume
+abbrev HodgeL2BoundAux.l2 (u : E → ℂ) : ℝ≥0∞ := eLpNorm u 2 volume
+
+open HodgeL2BoundAux
 
 /-- The sum of the four component \(L^2\) norms. -/
 def hodgeL2Mass (w : HodgeSchwartzField) : ℝ≥0∞ := ∑ i, l2 (w i)

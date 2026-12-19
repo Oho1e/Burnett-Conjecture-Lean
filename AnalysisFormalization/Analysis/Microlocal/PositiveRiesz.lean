@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-import Mathlib.Topology.ContinuousMap.Star
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import Mathlib.Topology.ContinuousMap.Star
+
+@[expose] public section
 
 /-!
 # Riesz representation of positive continuous functionals
@@ -38,8 +42,10 @@ theorem preserves_square_positivity_of_dense
       (isClosed_eq (Complex.continuous_im.comp hf) continuous_const)
   · exact fun g => h g g.property
 
-private def realTest (g : C_c(X, ℝ)) : C(X, ℂ) :=
+def PositiveRieszAux.realTest (g : C_c(X, ℝ)) : C(X, ℂ) :=
   ⟨fun x => (g x : ℂ), Complex.continuous_ofReal.comp g.continuous⟩
+
+open PositiveRieszAux
 
 omit [CompactSpace X] in
 private theorem realTest_sub (g h : C_c(X, ℝ)) :
@@ -82,7 +88,7 @@ private theorem im_realTest_eq_zero (F : C(X, ℂ) →L[ℂ] ℂ)
     (F (realTest g)).im = (F (realTest gp - realTest gm)).im := by rw [← realTest_sub, ← heq]
     _ = 0 := by rw [map_sub, Complex.sub_im, ← hzp, ← hzm, hF, hF, sub_zero]
 
-private def realRestriction (F : C(X, ℂ) →L[ℂ] ℂ) : C_c(X, ℝ) →ₗ[ℝ] ℝ where
+def PositiveRieszAux.realRestriction (F : C(X, ℂ) →L[ℂ] ℂ) : C_c(X, ℝ) →ₗ[ℝ] ℝ where
   toFun g := (F (realTest g)).re
   map_add' g h := by
     have heq : realTest (g + h) = realTest g + realTest h := by

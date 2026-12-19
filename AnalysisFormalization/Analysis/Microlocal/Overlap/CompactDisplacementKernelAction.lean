@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
+
+@[expose] public section
 
 /-! The exact left Fourier action of a compact smoothing kernel. -/
 set_option autoImplicit false

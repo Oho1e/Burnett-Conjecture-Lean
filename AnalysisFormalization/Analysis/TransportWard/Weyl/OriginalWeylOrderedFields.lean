@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedTestedVacuum
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapFamily
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000

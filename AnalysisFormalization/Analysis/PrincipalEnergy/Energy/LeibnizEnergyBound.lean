@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.WeakEnergyBound
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.WeakEnergyBound
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

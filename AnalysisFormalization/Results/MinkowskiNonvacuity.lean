@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.HarmonicShear
-import AnalysisFormalization.Results.CausalTransportTheorems
+module
+
+public import AnalysisFormalization.Counterexamples.HarmonicShear
+public import AnalysisFormalization.Results.CausalTransportTheorems
+
+@[expose] public section
 
 set_option autoImplicit false
 

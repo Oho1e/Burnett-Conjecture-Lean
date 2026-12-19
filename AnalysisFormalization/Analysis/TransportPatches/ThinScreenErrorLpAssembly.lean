@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
-import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+public import AnalysisFormalization.Analysis.TransportPatches.WideGradientVectorL3
+
+@[expose] public section
 
 /-! The L³ error estimate for the exact thin-screen composition of the two wide errors. -/
 set_option autoImplicit false

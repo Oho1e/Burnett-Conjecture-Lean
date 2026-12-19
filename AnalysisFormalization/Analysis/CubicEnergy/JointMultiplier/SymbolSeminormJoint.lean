@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormSphere
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormCutoff
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormSphere
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormCutoff
+
+@[expose] public section
 
 /-! # Mixed kernel moments controlled by the sphere jet of the original symbol -/
 

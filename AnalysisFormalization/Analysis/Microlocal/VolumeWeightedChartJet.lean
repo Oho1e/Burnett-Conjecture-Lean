@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ProjectedRemainderScale
-import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ProjectedRemainderScale
+public import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
+
+@[expose] public section
 
 /-! The first gradient cost in the actual projected divergence estimate.
 The derivative of the cutoff multiplies the original undifferentiated

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderAtlasChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderJetTransition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalUnweightedFirstOrderRange
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderAtlasChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderJetTransition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalUnweightedFirstOrderRange
+
+@[expose] public section
 
 /-! A compatible actual first-order action has one principal symbol on the original jet fiber. -/
 set_option autoImplicit false

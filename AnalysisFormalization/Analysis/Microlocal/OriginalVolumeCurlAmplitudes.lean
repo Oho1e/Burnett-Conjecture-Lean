@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.CoordinateCurlRows
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateCurlRows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

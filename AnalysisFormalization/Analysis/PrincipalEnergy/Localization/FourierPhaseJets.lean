@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

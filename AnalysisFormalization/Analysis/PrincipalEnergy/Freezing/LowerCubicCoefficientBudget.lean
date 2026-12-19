@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralLowerCubicAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralLowerCubicAction
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.DependentUnitNullFibers
-import AnalysisFormalization.Analysis.BaseMarginal.OriginalBaseMarginalPointwiseAssembly
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.DependentUnitNullFibers
+public import AnalysisFormalization.Analysis.BaseMarginal.OriginalBaseMarginalPointwiseAssembly
+
+@[expose] public section
 
 /-! The full base marginal and angular disintegration of a fixed quadratic measure. -/
 

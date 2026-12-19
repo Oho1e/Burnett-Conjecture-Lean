@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePhaseTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

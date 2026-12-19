@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneSmoothAction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+
+@[expose] public section
 
 /-! Exact commutation of the actual left Fourier action with the two
 spatial derivatives of a frozen Euler principal coefficient. -/

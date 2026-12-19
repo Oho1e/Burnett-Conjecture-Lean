@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalWideCubicPatchL3
-import AnalysisFormalization.Analysis.TransportPatches.OriginalC03PatchFiniteEndpoints
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalWideCubicPatchL3
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalC03PatchFiniteEndpoints
+
+@[expose] public section
 
 /-! Apply C02 to the cutoffs and Schwartz field already selected by C03. -/
 set_option autoImplicit false

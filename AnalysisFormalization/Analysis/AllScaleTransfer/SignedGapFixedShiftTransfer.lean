@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedRadianGapSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedShiftRadianBoxTransfer
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedRadianGapSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedShiftRadianBoxTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 

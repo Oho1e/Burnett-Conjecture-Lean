@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientWindowTelescoping
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotRadianBlock
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientWindowTelescoping
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotRadianBlock
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

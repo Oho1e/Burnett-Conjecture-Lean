@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.Topology.UniformSpace.HeineCantor
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.Topology.UniformSpace.HeineCantor
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

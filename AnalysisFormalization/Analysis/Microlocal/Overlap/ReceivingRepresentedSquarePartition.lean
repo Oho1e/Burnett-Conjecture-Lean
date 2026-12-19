@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedLocalPlateauCover
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedLocalPlateauCover
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+
+@[expose] public section
 
 /-! A finite square partition subordinate to actual original represented plateaus. -/
 

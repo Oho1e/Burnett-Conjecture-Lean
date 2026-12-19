@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+
+@[expose] public section
 
 /-! First-linear pairings and ordered real principal-symbol tests. -/
 

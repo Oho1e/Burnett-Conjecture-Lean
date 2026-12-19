@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingClassicalCoverAssembly
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartOriginalClassicalWindow
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingInnerProductConvention
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingClassicalCoverAssembly
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartOriginalClassicalWindow
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingInnerProductConvention
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+
+@[expose] public section
 
 /-! The actual original classical pairings in every compatible fixed chart. -/
 

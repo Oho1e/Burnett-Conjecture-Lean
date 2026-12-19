@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedFrozenLeftDefinitions
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedFrozenLeftDefinitions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

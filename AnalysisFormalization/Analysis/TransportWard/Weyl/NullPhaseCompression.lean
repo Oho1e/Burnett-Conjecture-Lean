@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoordinatePhase
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoordinatePhase
+
+@[expose] public section
 
 /-! Null Ricci-kernel compression of the actual Poisson derivative. -/
 

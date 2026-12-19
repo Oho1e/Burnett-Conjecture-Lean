@@ -1,10 +1,14 @@
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import AnalysisFormalization.Geometry.ConnectionDifference
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import AnalysisFormalization.Geometry.ConnectionDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 

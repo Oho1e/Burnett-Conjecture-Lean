@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledEstimate
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledEstimate
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500
@@ -13,9 +17,11 @@ open Set Metric MeasureTheory AnalysisFormalization.A02.FrequencySplit AnalysisF
 open AnalysisFormalization.Analysis.CapFourier AnalysisFormalization.Analysis.ProjectiveNullCaps
 open scoped ContDiff BigOperators
 
-private def wardExtendedTriadSymbol (F : Joint → ℂ) : Joint → ℂ := by
+def WardAllScaleSignedPartitionAux.wardExtendedTriadSymbol (F : Joint → ℂ) : Joint → ℂ := by
   classical
   exact wardTriadDomain.piecewise F 0
+
+open WardAllScaleSignedPartitionAux
 
 private theorem wardComparableSymbol_eq (ϑ : ℝ → ℝ) (κ : ℝ) (F : Joint → ℂ) (x : Joint) :
     wardComparableSymbol ϑ κ F x = (comparableSlotWeight ϑ κ x.1 x.2 (wardSignedThird x) : ℂ) *

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200

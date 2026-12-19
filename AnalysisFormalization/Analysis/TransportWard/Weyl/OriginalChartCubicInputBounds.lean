@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicPatchSchwartzBinding
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OrderedWeylInputEuclideanL3
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylPatchInputBinding
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedEnergyFields
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicPatchSchwartzBinding
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OrderedWeylInputEuclideanL3
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylPatchInputBinding
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedEnergyFields
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

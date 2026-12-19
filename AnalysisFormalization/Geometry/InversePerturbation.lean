@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.FiberMetric
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import AnalysisFormalization.Geometry.FiberMetric
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-! # Bounds for perturbations of inverse metric components -/
 

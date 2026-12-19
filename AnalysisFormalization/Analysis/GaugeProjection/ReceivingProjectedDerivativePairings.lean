@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedMetricPairings
-import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartUniformSource
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSeparablePairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedMetricPairings
+public import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartUniformSource
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSeparablePairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5000

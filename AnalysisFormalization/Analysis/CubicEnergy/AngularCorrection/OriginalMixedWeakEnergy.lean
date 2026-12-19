@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHermitianWeakEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHermitianWeakEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4400
@@ -15,9 +19,11 @@ open scoped BigOperators ComplexConjugate ContDiff ENNReal NNReal
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Field := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev Index := Fin 4
+abbrev OriginalMixedWeakEnergyAux.Field := SchwartzMap E ℂ
+open OriginalMixedWeakEnergyAux
+
+abbrev OriginalMixedWeakEnergyAux.LP2 := FirstOrderLp 2
+abbrev OriginalMixedWeakEnergyAux.Index := Fin 4
 
 private theorem inner_eq_of_schwartz {x y : FirstOrderLp 2}
     (h : ∀ w : SchwartzMap E ℂ, inner ℂ (w.toLp 2 volume) x = inner ℂ (w.toLp 2 volume) y) :

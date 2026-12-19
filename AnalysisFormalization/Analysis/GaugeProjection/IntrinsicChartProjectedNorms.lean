@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartProjectedNorms
-import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartProjectedNorms
+public import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+
+@[expose] public section
 
 set_option autoImplicit false
 

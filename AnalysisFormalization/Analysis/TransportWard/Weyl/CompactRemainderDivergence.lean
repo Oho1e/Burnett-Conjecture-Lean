@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualMatrixPrincipalEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.ActualMatrixPrincipalEnergy
+
+@[expose] public section
 
 /-! The divergence and drift of a matrix coefficient on the compact Schwartz domain. -/
 

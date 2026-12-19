@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

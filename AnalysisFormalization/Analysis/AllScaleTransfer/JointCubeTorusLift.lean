@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeFourier
-import Mathlib.Analysis.Fourier.AddCircleMulti
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeFourier
+public import Mathlib.Analysis.Fourier.AddCircleMulti
+
+@[expose] public section
 
 /-! # Continuous periodic extensions of profiles that vanish on cube faces -/
 

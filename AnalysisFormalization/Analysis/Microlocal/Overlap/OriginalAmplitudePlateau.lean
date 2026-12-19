@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryWeightedTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalNormalizedEntryFromPlateau
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryWeightedTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalNormalizedEntryFromPlateau
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+
+@[expose] public section
 
 /-! Borel amplitude transport on a common plateau of the original chart witnesses. -/
 

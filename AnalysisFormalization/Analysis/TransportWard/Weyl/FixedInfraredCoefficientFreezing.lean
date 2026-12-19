@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenPrincipalCompleteCubic
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FiniteModeEnergyLinearity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenPrincipalCompleteCubic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

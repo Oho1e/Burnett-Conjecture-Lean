@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.PrincipalGaugeProjectionAlgebra
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.PrincipalGaugeProjectionAlgebra
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

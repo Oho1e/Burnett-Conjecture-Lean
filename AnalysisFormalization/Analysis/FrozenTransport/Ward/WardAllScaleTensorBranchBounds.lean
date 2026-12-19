@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowLieTrilinear
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowBranches
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowLieTrilinear
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowBranches
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7000

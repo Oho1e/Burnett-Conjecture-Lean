@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongOpenSet
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.IntrinsicVacuumFromAngularMoments
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongOpenSet
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.IntrinsicVacuumFromAngularMoments
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicVacuumMarginal
+
+@[expose] public section
 
 /-! Vacuum limits and strong physical compactness on every open region. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000
@@ -10,9 +14,11 @@ namespace AnalysisFormalization.Analysis.CarlesonEmbedding
 open Function AnalysisFormalization.Analysis.FirstOrderDyadic
 open scoped BigOperators ContDiff
 
-private def symbolDirection (frequency : Bool) : Space →L[ℝ] Space × Space :=
+def HormanderOrderOneAux.symbolDirection (frequency : Bool) : Space →L[ℝ] Space × Space :=
   if frequency then ContinuousLinearMap.inr ℝ Space Space
   else ContinuousLinearMap.inl ℝ Space Space
+
+open HormanderOrderOneAux
 
 /-- The number of frequency derivatives in a list of base or frequency directions. -/
 def symbolFrequencyDegree {n : ℕ} (frequency : Fin n → Bool) : ℕ :=

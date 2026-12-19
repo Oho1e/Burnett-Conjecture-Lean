@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.PhysicalFrequencySplit
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighApproximateConstant
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.PhysicalFrequencySplit
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighApproximateConstant
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

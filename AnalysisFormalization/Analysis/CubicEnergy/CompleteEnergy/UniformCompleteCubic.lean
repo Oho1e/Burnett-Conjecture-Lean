@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearUniformCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeSemilinearCubic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearUniformCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeSemilinearCubic
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

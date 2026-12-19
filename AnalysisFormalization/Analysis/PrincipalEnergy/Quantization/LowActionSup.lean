@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyCommutator
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

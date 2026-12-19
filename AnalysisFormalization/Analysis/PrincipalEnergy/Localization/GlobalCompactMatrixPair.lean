@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformMatrixGluing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.UniformMatrixGluing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6100000

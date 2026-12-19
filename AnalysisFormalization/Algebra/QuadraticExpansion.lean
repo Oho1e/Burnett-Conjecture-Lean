@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.QuadraticDefs
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import AnalysisFormalization.Algebra.QuadraticDefs
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 noncomputable section
 

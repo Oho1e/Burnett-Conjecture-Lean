@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ReceivingProjectedDerivativePairings
-import AnalysisFormalization.Analysis.GaugeProjection.ReceivingProjectedPhysicalDefect
-import AnalysisFormalization.Analysis.GaugeProjection.FixedGaugeProjectionOrderZero
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalQuadraticTheorem
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ReceivingProjectedDerivativePairings
+public import AnalysisFormalization.Analysis.GaugeProjection.ReceivingProjectedPhysicalDefect
+public import AnalysisFormalization.Analysis.GaugeProjection.FixedGaugeProjectionOrderZero
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalQuadraticTheorem
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5000

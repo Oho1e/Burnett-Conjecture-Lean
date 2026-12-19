@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
-import AnalysisFormalization.Analysis.TransportClosure.IntrinsicCotangentAntipodal
+module
+
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+public import AnalysisFormalization.Analysis.TransportClosure.IntrinsicCotangentAntipodal
+
+@[expose] public section
 
 /-! Reflection of the actual canonical derivatives in a cotangent chart. -/
 

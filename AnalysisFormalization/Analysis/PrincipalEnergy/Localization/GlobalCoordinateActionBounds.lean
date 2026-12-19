@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneH1Action
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalOrderOneH1Action
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

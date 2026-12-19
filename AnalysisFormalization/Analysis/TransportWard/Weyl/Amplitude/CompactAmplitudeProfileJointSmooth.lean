@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeActualFourierJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactSupportParameterIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeActualFourierJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactSupportParameterIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5300000

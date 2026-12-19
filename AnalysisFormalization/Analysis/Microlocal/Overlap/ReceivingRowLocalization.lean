@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSeparablePairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
-import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSeparablePairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+public import AnalysisFormalization.Analysis.Microlocal.RowKernelDensity
+
+@[expose] public section
 
 /-! An actual finite principal row annihilates the same jet covariance in a receiving chart. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowEndpointWindows
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowSum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowEndpointWindows
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowSum
+
+@[expose] public section
 
 /-! # Low-endpoint paraproduct estimate over integer radial scales -/
 

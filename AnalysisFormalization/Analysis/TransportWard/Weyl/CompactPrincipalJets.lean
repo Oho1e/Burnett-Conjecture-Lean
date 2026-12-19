@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

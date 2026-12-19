@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakCoefficientPair
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzWeakCoefficientPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000
@@ -13,9 +17,11 @@ open scoped BigOperators ComplexConjugate ContDiff ENNReal NNReal
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev Index := Fin 4
+abbrev LipschitzWeakQuarticBoundAux.Test := SchwartzMap E ℂ
+open LipschitzWeakQuarticBoundAux
+
+abbrev LipschitzWeakQuarticBoundAux.LP2 := FirstOrderLp 2
+abbrev LipschitzWeakQuarticBoundAux.Index := Fin 4
 
 private def derivativeArray (u : Test) (x : E) : PiLp 2 (fun _ : Index => ℂ) :=
   WithLp.toLp 2 (fun a => coordinateDerivative a u x)

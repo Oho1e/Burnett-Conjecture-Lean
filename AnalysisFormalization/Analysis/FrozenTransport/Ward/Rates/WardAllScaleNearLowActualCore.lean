@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowScreenedCore
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowScreenedCore
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8200

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeTransition
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
-import Mathlib.LinearAlgebra.Multilinear.Basis
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeTransition
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+public import Mathlib.LinearAlgebra.Multilinear.Basis
+
+@[expose] public section
 
 /-! Ordered amplitude entries determine a genuine four-slot tensor in each tangent fiber. -/
 
@@ -28,7 +32,9 @@ section OrderedEntries
 
 variable {V : Type*} [AddCommGroup V] [Module ℝ V]
 
-private def orderedSlots (p q : Pair) : Fin 4 → Index := ![p.1, p.2, q.1, q.2]
+def IntrinsicAmplitudeCoordinatesAux.orderedSlots (p q : Pair) : Fin 4 → Index := ![p.1, p.2, q.1, q.2]
+
+open IntrinsicAmplitudeCoordinatesAux
 
 private def slotsToPairs : (Fin 4 → Index) ≃ Pair × Pair where
   toFun i := ((i 0, i 1), (i 2, i 3))
@@ -155,7 +161,7 @@ theorem inverseFrame_preferred (c x : M) (hx : x ∈ (chartAt CoordinateSpace c)
     inverseFrame (.atPoint c) x = tangentFrame c x :=
   (ChartDifferential.tangentFrame_eq_mfderiv_symm c x hx).symm
 
-private theorem inverseFrame_bijective (c : AtlasChart M) (x : M) (hx : x ∈ c.chart.source) :
+theorem IntrinsicAmplitudeCoordinatesAux.inverseFrame_bijective (c : AtlasChart M) (x : M) (hx : x ∈ c.chart.source) :
     Function.Bijective (inverseFrame c x) := by
   let d : AtlasChart M := .atPoint x
   have hd : x ∈ d.chart.source := mem_chart_source CoordinateSpace x
@@ -177,7 +183,7 @@ private theorem inverseFrame_bijective (c : AtlasChart M) (x : M) (hx : x ∈ c.
 def chartTangentBasis (c : AtlasChart M) (x : M) (hx : x ∈ c.chart.source) :
     Basis Index ℝ (TangentSpace Model x) :=
   coordinateBasis.map (LinearEquiv.ofBijective (inverseFrame c x).toLinearMap
-    (inverseFrame_bijective c x hx))
+    (IntrinsicAmplitudeCoordinatesAux.inverseFrame_bijective c x hx))
 
 theorem chartTangentBasis_apply (c : AtlasChart M) (x : M) (hx : x ∈ c.chart.source) (i : Index) :
     chartTangentBasis c x hx i = inverseFrame c x (coordinateBasis i) := by

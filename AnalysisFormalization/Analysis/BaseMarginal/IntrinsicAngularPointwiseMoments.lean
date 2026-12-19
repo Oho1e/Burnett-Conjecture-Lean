@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularFrameMoments
-import AnalysisFormalization.Geometry.SmoothTangentValueExtension
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularFrameMoments
+public import AnalysisFormalization.Geometry.SmoothTangentValueExtension
+
+@[expose] public section
 
 /-! The Einstein moment holds for all vectors in the actual tangent fiber on one full measure set. -/
 set_option autoImplicit false

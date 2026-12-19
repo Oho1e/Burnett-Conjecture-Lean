@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenScalarCommutator
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
+
+@[expose] public section
 
 /-! Lower symbol order for the terms dropped from the exact frozen Weyl
 commutator on the same compact windows. -/

@@ -1,5 +1,13 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.Calculus.BumpFunction.Convolution
+
+@[expose] public section
 
 set_option autoImplicit false
 

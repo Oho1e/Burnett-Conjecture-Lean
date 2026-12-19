@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundDerivativeError
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundValueError
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedPrincipalCoefficient
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundDerivativeError
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicBackgroundValueError
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedPrincipalCoefficient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

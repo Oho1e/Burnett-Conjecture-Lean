@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAuxiliaryAmplitudeFamily
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAuxiliaryAmplitudeFamily
+
+@[expose] public section
 
 /-! The auxiliary-change conclusion also includes the empty manifold. -/
 set_option autoImplicit false

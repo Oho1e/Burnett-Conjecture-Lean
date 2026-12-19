@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
-import AnalysisFormalization.Geometry.Cotangent.Core
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+public import AnalysisFormalization.Geometry.Cotangent.Core
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-! Assemble chartwise tested integrals on a compact base support using one finite partition. -/
 

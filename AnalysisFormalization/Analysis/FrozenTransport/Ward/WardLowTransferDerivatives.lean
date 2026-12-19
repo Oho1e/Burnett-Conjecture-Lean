@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6600
@@ -52,8 +56,10 @@ theorem ward_radialFourier_eq_sum_coordinateDerivative (f : SchwartzMap E ℂ) (
   · simp [h]
   · field_simp
 
-private def wardThirdDirection (x : WardLowPoint) : E :=
+def WardLowTransferDerivativesAux.wardThirdDirection (x : WardLowPoint) : E :=
   endpointDirection (-(x.2.1 + x.2.2 • x.1))
+
+open WardLowTransferDerivativesAux
 
 private theorem wardThirdDirection_smooth : ContDiffOn ℝ ∞ wardThirdDirection wardLowProfileDomain := by
   apply endpointDirection_contDiffOn.comp

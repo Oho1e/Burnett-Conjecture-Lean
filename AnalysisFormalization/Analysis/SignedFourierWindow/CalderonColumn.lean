@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonSplit
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowOperator
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonSplit
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowOperator
+
+@[expose] public section
 
 /-! # Kernel differences on the complement of an enlarged ball -/
 

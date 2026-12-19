@@ -1,4 +1,8 @@
-import AnalysisFormalization.Algebra.RealPolarization
+module
+
+public import AnalysisFormalization.Algebra.RealPolarization
+
+@[expose] public section
 
 /-! # Real tensor contractions under a Lorentz-frame change -/
 

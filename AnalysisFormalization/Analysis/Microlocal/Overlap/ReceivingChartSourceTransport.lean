@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGradientError
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGradientError
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+
+@[expose] public section
 
 /-! Bind the original receiving gradients to the actual zero-extended half-density transport. -/
 

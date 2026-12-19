@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedCubeTorusLift
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedCubeTorusLift
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000
@@ -11,8 +15,10 @@ open MeasureTheory Set AnalysisFormalization.Geometry.ConnectionDifference Analy
 open scoped ENNReal BigOperators RealInnerProductSpace Pointwise
 local instance : Fact (0 < (1 : ℝ)) := ⟨zero_lt_one⟩
 
-private def unitTorusHaar : Measure (UnitAddTorus Index) :=
+def FixedCubeTorusCoefficientsAux.unitTorusHaar : Measure (UnitAddTorus Index) :=
   Measure.pi fun _ : Index => AddCircle.haarAddCircle (T := 1)
+
+open FixedCubeTorusCoefficientsAux
 
 theorem centered_unit_torus_measure_preserving :
     MeasurePreserving centeredUnitTorusMod

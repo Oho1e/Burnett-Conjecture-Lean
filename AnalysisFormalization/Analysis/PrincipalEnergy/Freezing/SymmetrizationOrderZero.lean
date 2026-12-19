@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationCoordinate
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SchwartzOrderZeroCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SymmetrizationCoordinate
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

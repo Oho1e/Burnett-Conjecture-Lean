@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedChartGapExtension
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapRadialSeminorm
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioBounds
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedChartGapExtension
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapRadialSeminorm
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

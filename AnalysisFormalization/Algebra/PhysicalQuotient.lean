@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.NullNormalForm
-import AnalysisFormalization.Algebra.NullFrame
+module
+
+public import AnalysisFormalization.Algebra.NullNormalForm
+public import AnalysisFormalization.Algebra.NullFrame
+
+@[expose] public section
 
 noncomputable section
 

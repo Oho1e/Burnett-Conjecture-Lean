@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalCutoffRefinement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalCutoffRefinement
+
+@[expose] public section
 
 /-! Compact receiving windows can use finitely many represented original cutoffs. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularTestedMoments
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicFrameTensorTests
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularTestedMoments
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicFrameTensorTests
+
+@[expose] public section
 
 /-! Simultaneous components of the conditional moment in one actual chart frame. -/
 set_option autoImplicit false

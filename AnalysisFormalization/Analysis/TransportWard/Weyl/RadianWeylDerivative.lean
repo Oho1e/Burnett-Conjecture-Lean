@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenHessianCanonicalBracket
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenHessianCanonicalBracket
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+
+@[expose] public section
 
 /-! The same real Weyl symbol differentiated in the two actual frequency
 coordinates, with the conversion recovered from the chain rule. -/

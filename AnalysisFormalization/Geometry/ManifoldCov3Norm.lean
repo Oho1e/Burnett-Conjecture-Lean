@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.IntrinsicCov2
-import AnalysisFormalization.Geometry.ManifoldTensorNorm
-import Mathlib.LinearAlgebra.Multilinear.Curry
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicCov2
+public import AnalysisFormalization.Geometry.ManifoldTensorNorm
+public import Mathlib.LinearAlgebra.Multilinear.Curry
+
+@[expose] public section
 
 /-!
 # ManifoldCov3Norm

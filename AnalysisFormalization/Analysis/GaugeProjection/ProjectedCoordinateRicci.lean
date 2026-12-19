@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedRicciPrincipal
-import Mathlib.Analysis.Calculus.FDeriv.Mul
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedRicciPrincipal
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

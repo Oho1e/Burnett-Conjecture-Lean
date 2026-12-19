@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonColumn
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonColumn
+
+@[expose] public section
 
 /-! # Convolution with a mean-zero block -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+
+@[expose] public section
 
 /-! First variation of the same ΓΓ density in the Euler field coordinates. -/
 

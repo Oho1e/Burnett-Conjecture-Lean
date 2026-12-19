@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.EuclideanChartNorms
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.EuclideanChartNorms
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCovariantL2
+
+@[expose] public section
 
 /-! Vacuum limits and strong physical compactness for the original admissible sequence. -/
 

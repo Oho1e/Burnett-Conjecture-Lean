@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
-import Mathlib.Topology.Metrizable.Urysohn
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
+public import Mathlib.Topology.Metrizable.Urysohn
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

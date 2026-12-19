@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.OriginalRationalPairingLimits
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.OriginalRationalPairingLimits
+
+@[expose] public section
 
 set_option autoImplicit false
 

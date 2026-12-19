@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.MetricVariation
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
-import AnalysisFormalization.Analysis.FrozenTransport.CubicCoefficientFunctional
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.MetricVariation
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+public import AnalysisFormalization.Analysis.FrozenTransport.CubicCoefficientFunctional
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5700
@@ -19,9 +23,11 @@ open AnalysisFormalization.Analysis.TransportWardSymbol
 open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open scoped BigOperators ContDiff Manifold Topology
 
-private def orderedTensorBasis (k : OrderedPair) : Mat := Matrix.single k.1 k.2 1
+def CompactReceivingCubicCoefficientsAux.orderedTensorBasis (k : OrderedPair) : Mat := Matrix.single k.1 k.2 1
 
-private def coordinateDerivativeBasis (a : Index) : Cov := Pi.single a 1
+open CompactReceivingCubicCoefficientsAux
+
+def CompactReceivingCubicCoefficientsAux.coordinateDerivativeBasis (a : Index) : Cov := Pi.single a 1
 
 /-- Polarization of the actual density-weighted kinetic coefficient in the
 ordered tensor coordinates. The undifferentiated metric leg is last. -/

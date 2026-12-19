@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RealEnergyFieldJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RealEnergyFieldJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

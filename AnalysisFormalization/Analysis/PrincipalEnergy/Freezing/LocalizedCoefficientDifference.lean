@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

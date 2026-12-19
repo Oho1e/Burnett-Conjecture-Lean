@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicContinuity
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

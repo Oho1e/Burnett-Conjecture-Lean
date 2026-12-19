@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.SchwartzMaximal
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoff
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.SchwartzMaximal
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+
+@[expose] public section
 
 /-! # Strong convergence of the annular Fourier approximants -/
 

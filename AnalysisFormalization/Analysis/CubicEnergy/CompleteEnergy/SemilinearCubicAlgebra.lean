@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubic
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianActionLinearity
-import Mathlib.LinearAlgebra.Multilinear.Basic
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubic
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianActionLinearity
+public import Mathlib.LinearAlgebra.Multilinear.Basic
+public import Mathlib.Data.Fin.Tuple.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,9 +14,11 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open MeasureTheory Finset AnalysisFormalization.RicciSymbol
 open scoped ContDiff ComplexConjugate ENNReal
 
-private abbrev ComponentField (J : Type*) := J → SchwartzMap E ℂ
+abbrev SemilinearCubicAlgebraAux.ComponentField (J : Type*) := J → SchwartzMap E ℂ
 
-private def derivativeEvaluation {J : Type*} (a : Index) (i : J) (x : E) :
+open SemilinearCubicAlgebraAux
+
+def SemilinearCubicAlgebraAux.derivativeEvaluation {J : Type*} (a : Index) (i : J) (x : E) :
     ComponentField J →ₗ[ℝ] ℂ where
   toFun u := energyPartial a (u i) x
   map_add' u v := by
@@ -20,7 +26,7 @@ private def derivativeEvaluation {J : Type*} (a : Index) (i : J) (x : E) :
   map_smul' c u := by
     simp only [Pi.smul_apply, energyPartial, LineDeriv.lineDerivOp_smul, smul_apply, RingHom.id_apply]
 
-private def radianTestEvaluation {J : Type*} (b : E → ℝ)
+def SemilinearCubicAlgebraAux.radianTestEvaluation {J : Type*} (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (k : J) (x : E) : ComponentField J →ₗ[ℝ] ℂ where
   toFun w := conj (radianAction b (w k) x)
@@ -30,7 +36,7 @@ private def radianTestEvaluation {J : Type*} (b : E → ℝ)
     change conj (radianAction b (c • u k) x) = c • conj (radianAction b (u k) x)
     simp only [radian_action_real_smul, Pi.smul_apply, Complex.real_smul, map_mul, Complex.conj_ofReal]
 
-private def semilinearPointwiseMultilinear {J : Type*} [Fintype J]
+def SemilinearCubicAlgebraAux.semilinearPointwiseMultilinear {J : Type*} [Fintype J]
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (k : J) (x : E) : (Fin 3 → ComponentField J) →ₘₗ[ℝ] ℂ :=
@@ -67,7 +73,7 @@ private theorem semilinearPointwiseMultilinear_apply {J : Type*} [Fintype J]
       conj (radianAction b (v 2 k) x)) = _
   simp only [mul_assoc]
 
-private theorem semilinearPointwiseMultilinear_integrable {J : Type*} [Fintype J]
+theorem SemilinearCubicAlgebraAux.semilinearPointwiseMultilinear_integrable {J : Type*} [Fintype J]
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (k : J) (v : Fin 3 → ComponentField J) :
@@ -76,7 +82,7 @@ private theorem semilinearPointwiseMultilinear_integrable {J : Type*} [Fintype J
   simp_rw [semilinearPointwiseMultilinear_apply]
   exact (bound (v 0) (v 1) (v 2)).1 k
 
-private def semilinearPairingMultilinear {J : Type*} [Fintype J]
+def SemilinearCubicAlgebraAux.semilinearPairingMultilinear {J : Type*} [Fintype J]
     (q : Index → Index → J → J → J → ℝ) (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x) :
     (Fin 3 → ComponentField J) →ₘₗ[ℝ] ℂ where

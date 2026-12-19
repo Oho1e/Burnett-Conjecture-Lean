@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.NormalizedWeakBound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.NormalizedWeakBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

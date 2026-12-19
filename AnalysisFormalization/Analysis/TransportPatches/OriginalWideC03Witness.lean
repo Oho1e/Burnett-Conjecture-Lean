@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.UniformOriginalThinCubicFamily
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.UniformOriginalThinCubicFamily
+
+@[expose] public section
 
 /-! The actual two wide errors on a C01 cubic patch use the C03 projected input. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
+
+@[expose] public section
 
 /-! The affine Euler path of the original chart fields. -/
 

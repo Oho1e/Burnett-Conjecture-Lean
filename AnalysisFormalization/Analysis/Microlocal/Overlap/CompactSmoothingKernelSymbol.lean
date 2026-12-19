@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularOrderMinusOneQuantization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactParameterIntegral
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.IntegratedSymbolJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularOrderMinusOneQuantization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactParameterIntegral
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.IntegratedSymbolJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+
+@[expose] public section
 
 /-! The actual left Fourier symbol of a smooth compact displacement kernel. -/
 

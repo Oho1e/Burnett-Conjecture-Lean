@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedOrderZeroJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactKernelOrderZero
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedOrderZeroJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactKernelOrderZero
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

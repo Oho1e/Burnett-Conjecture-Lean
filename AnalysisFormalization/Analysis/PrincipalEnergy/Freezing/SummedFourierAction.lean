@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchIntegralLpBound
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchIntegralLpBound
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

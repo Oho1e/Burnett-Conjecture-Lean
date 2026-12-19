@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

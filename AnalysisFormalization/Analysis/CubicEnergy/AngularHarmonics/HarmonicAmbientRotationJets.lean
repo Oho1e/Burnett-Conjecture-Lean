@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicAngularJets
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicAngularJets
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000

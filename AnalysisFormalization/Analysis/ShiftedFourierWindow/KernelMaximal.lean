@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+
+@[expose] public section
 
 /-! # Bounding a positive kernel by a family of balls -/
 

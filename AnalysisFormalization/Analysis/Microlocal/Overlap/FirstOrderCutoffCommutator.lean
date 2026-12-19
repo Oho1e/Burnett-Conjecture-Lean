@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.BesselLocalization
+
+@[expose] public section
 
 /-! The differential row commutator with the inner cutoff is a genuine
 zeroth-order row. Its negative energy tends to zero on the localized inputs. -/
@@ -31,12 +35,14 @@ private theorem coeffMul_comm (a χ : D) (u : SchwartzMap Space ℂ) :
   ext x
   simp only [coeffMul_apply, mul_left_comm]
 
-private def coeffMulAddHom (a : D) : SchwartzMap Space ℂ →+ SchwartzMap Space ℂ where
+def FirstOrderCutoffCommutatorAux.coeffMulAddHom (a : D) : SchwartzMap Space ℂ →+ SchwartzMap Space ℂ where
   toFun := coeffMul a
   map_zero' := SchwartzMap.ext fun x => by
     simp only [coeffMul_apply, zero_apply, mul_zero]
   map_add' u v := SchwartzMap.ext fun x => by
     simp only [coeffMul_apply, add_apply, mul_add]
+
+open FirstOrderCutoffCommutatorAux
 
 variable {ι κ η : Type*} [Fintype ι] [Fintype η]
 

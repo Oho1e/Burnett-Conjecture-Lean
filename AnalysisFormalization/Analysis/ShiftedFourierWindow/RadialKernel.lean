@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.KernelMaximal
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.KernelMaximal
+
+@[expose] public section
 
 /-! # The maximal estimate for a kernel with radial decay -/
 

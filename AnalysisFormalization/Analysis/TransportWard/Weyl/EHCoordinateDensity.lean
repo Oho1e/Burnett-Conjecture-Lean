@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EHBoundaryContraction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EHBoundaryContraction
+
+@[expose] public section
 
 /-! Einstein–Hilbert and ΓΓ densities differ by the actual coordinate divergence. -/
 

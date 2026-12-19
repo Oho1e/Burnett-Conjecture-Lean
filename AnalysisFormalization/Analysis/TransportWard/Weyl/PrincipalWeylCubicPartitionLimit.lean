@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicPartitionIntegralSmallness
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationCutoffCommutatorLimit
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CubicPartitionIntegralSmallness
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationCutoffCommutatorLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianNarrowPartition
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianSchwartzSymbolLinearity
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowCartesianRadianConsumer
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianNarrowPartition
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianSchwartzSymbolLinearity
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowCartesianRadianConsumer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7000000

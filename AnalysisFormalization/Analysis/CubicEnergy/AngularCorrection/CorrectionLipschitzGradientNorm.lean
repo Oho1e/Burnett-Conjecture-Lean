@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAnalyticCorrectionBounds
+module
+
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAnalyticCorrectionBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 950000

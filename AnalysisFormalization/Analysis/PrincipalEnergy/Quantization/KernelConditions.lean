@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.TargetDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzSymbolKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.TargetDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzSymbolKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

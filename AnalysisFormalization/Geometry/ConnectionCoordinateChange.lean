@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.LeviCivitaUniqueness
-import Mathlib.Tactic.NoncommRing
+module
+
+public import AnalysisFormalization.Geometry.LeviCivitaUniqueness
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 /-!
 # Affine second-jet transformation of connection coefficients

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideScreenLipschitz
-import AnalysisFormalization.Analysis.TransportPatches.ScreenFixedSupport
-import AnalysisFormalization.Analysis.TransportPatches.IntrinsicProjectedSupport
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideScreenLipschitz
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenFixedSupport
+public import AnalysisFormalization.Analysis.TransportPatches.IntrinsicProjectedSupport
+
+@[expose] public section
 
 /-! Two actual C02 principal errors on the original Ricci range. -/
 

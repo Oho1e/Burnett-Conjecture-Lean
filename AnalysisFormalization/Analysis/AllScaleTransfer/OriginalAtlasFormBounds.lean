@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalUnscaledAtlasFormBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalSignedCapRegularity
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalUnscaledAtlasFormBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalSignedCapRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9500

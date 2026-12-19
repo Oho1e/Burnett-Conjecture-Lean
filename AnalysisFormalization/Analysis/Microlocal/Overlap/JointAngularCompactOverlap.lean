@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularOverlapEnvelope
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactWindowKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularOverlapEnvelope
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactWindowKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+
+@[expose] public section
 
 /-! The source-chart difference for a genuine joint principal symbol is compact. -/
 set_option autoImplicit false

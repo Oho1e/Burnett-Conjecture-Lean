@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000
@@ -23,7 +27,9 @@ private theorem inner_eq_of_schwartz {x y : FirstOrderLp 2}
   exact (CMBilinearDual.schwartz_toLp_denseRange 2 (by norm_num)).induction_on v
     (isClosed_eq (continuous_id.inner continuous_const) (continuous_id.inner continuous_const)) h
 
-private abbrev Test := SchwartzMap E ℂ
+abbrev OriginalHermitianWeakEnergyAux.Test := SchwartzMap E ℂ
+
+open OriginalHermitianWeakEnergyAux
 
 /-- The Hermitian part of the original correction and its actual high adjoint. -/
 def hermitianPartOutput (T S : Test → FirstOrderLp 2) (u : Test) : FirstOrderLp 2 :=

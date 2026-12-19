@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowFourier
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowFourier
+
+@[expose] public section
 
 /-! # Uniform finite sums of separated radial Fourier forms -/
 

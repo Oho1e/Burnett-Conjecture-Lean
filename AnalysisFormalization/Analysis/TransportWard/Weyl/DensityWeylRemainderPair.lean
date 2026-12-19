@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylActionSplit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylCanonicalSymbol
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylActionSplit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylCanonicalSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

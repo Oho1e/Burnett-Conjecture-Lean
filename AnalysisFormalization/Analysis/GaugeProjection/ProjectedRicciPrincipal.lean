@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.CurvatureDifference
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Geometry.CurvatureDifference
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000
@@ -14,8 +18,10 @@ open scoped BigOperators
 
 abbrev SecondMetricJet := Index → FirstJet
 
-private def metricContraction (inv A : Tensor2) : ℝ :=
+def ProjectedRicciPrincipalAux.metricContraction (inv A : Tensor2) : ℝ :=
   ∑ a, ∑ b, inv a b * A a b
+
+open ProjectedRicciPrincipalAux
 
 private theorem metricContraction_swap (inv : Tensor2) (hInv : IsSymmetricTensor inv)
     (A : Tensor2) :

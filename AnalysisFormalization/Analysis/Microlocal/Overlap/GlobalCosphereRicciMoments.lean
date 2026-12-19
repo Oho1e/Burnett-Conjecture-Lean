@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedChartRicciMoments
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalCospherePhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedChartRicciMoments
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalCospherePhysicalMeasure
+
+@[expose] public section
 
 /-! Transport the common represented-chart Ricci moments to the actual unit cosphere. -/
 

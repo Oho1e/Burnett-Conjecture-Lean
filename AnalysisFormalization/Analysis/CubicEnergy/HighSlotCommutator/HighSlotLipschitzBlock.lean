@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointKernelMoment
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

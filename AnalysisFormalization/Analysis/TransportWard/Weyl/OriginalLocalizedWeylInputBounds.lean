@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCovarianceContraction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylHomogeneousTail
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCovarianceKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCovarianceContraction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CanonicalWeylHomogeneousTail
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartCovarianceKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

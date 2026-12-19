@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldVolume
-import AnalysisFormalization.Geometry.ManifoldBilinear
+module
+
+public import AnalysisFormalization.Geometry.ManifoldVolume
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+
+@[expose] public section
 
 /-!
 # Local finiteness and positive open sets for the actual manifold measure

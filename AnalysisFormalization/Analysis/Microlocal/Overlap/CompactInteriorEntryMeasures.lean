@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapWeightedEntryMeasures
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapWeightedEntryMeasures
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

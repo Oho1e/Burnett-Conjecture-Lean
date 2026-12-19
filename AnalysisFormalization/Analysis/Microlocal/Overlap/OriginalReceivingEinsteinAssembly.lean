@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+
+@[expose] public section
 
 /-! One original refinement, one intrinsic amplitude, and one physical measure. -/
 

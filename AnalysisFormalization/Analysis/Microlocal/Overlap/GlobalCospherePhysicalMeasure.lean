@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+
+@[expose] public section
 
 /-! Place the glued original measure on the actual auxiliary unit section. -/
 

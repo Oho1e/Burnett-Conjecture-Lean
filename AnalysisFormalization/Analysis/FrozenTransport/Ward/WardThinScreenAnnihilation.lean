@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ScreenGlobalCutoffSupport
-import AnalysisFormalization.Analysis.FrozenScreen.Directions
-import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenGlobalCutoffSupport
+public import AnalysisFormalization.Analysis.FrozenScreen.Directions
+public import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5500

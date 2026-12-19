@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalClassicalAmplitudeFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompleteCubicFreezingAtLeadingConstant
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformGeneralPrincipalFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalClassicalAmplitudeFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompleteCubicFreezingAtLeadingConstant
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformGeneralPrincipalFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylPhysicalKernel
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylPhysicalKernel
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

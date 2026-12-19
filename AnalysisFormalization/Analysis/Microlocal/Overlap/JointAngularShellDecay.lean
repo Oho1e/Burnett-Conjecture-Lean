@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularAnnularFamily
-import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelRemainder
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularAnnularFamily
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelRemainder
+
+@[expose] public section
 
 /-! Compact sets of positions control the actual annular kernels with uniform constants. -/
 set_option autoImplicit false

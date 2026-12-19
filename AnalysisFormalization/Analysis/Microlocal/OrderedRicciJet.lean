@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 

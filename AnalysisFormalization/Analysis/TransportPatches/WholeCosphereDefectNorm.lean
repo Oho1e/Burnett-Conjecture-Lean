@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalGlobalDefectNorm
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalGlobalDefectNorm
+
+@[expose] public section
 
 /-! The exact whole-cosphere formula for an arbitrary chart-supported real cutoff. -/
 

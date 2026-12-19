@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Tactic.Linarith
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

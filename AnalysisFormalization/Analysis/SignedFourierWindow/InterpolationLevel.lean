@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationTruncate
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationTruncate
+
+@[expose] public section
 
 /-! # Weighted distribution estimates at a fixed level -/
 

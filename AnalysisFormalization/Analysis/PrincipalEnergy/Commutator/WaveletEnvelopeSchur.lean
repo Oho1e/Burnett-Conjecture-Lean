@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarWaveletSchur
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.FarWaveletSchur
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

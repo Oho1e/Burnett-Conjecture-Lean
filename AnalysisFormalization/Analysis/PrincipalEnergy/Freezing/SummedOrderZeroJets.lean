@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedTestComparison
-import Mathlib.Analysis.Calculus.SmoothSeries
-import Mathlib.Analysis.Normed.Group.FunctionSeries
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedTestComparison
+public import Mathlib.Analysis.Calculus.SmoothSeries
+public import Mathlib.Analysis.Normed.Group.FunctionSeries
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

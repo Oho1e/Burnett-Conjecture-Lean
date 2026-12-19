@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseDerivative
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
-import AnalysisFormalization.Analysis.H1FourierEnergy
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseDerivative
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000
@@ -42,10 +46,12 @@ private theorem baseDirectionSymbol_grow {a : E → E → ℂ} {D : ℝ}
   exact (ContinuousLinearMap.le_opNorm _ e).trans
     ((mul_le_mul_of_nonneg_right (hD x ξ) (norm_nonneg _)).trans_eq (by ring))
 
-private def leftPhase (x ξ : E) : ℂ :=
+def ActualDerivativeAux.leftPhase (x ξ : E) : ℂ :=
   Complex.exp ((↑(2 * Real.pi * inner ℝ ξ x) : ℂ) * Complex.I)
 
-private def leftPhaseRate (e ξ : E) : ℂ :=
+open ActualDerivativeAux
+
+def ActualDerivativeAux.leftPhaseRate (e ξ : E) : ℂ :=
   (↑(2 * Real.pi * inner ℝ ξ e) : ℂ) * Complex.I
 
 private theorem leftPhase_norm (x ξ : E) : ‖leftPhase x ξ‖ = 1 :=

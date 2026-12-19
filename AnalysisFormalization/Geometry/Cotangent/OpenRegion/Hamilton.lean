@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Cotangent
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Cotangent
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

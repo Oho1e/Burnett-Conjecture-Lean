@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
-import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
+public import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

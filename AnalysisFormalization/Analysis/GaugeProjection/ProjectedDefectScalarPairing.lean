@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

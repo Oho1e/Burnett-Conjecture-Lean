@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveNullGeometry
+
+@[expose] public section
 
 /-! # Exterior-product and chordal separation of projective directions -/
 

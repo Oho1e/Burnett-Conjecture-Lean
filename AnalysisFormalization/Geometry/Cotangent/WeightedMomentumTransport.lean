@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumMeasure
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

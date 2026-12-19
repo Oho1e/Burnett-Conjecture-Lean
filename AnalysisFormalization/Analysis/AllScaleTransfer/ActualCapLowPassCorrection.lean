@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionTrace
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionRatio
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionBound
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionTrace
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionRatio
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6800000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSource
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceInverseJet
-import Mathlib.Analysis.Calculus.ContDiff.Comp
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSource
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSourceInverseJet
+public import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

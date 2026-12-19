@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.Rosen.BaseTestClass
-import AnalysisFormalization.Counterexamples.Rosen.Auxiliary
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.BaseTestClass
+public import AnalysisFormalization.Counterexamples.Rosen.Auxiliary
+
+@[expose] public section
 
 /-! # The multiscale sequence and its full kinetic representation -/
 

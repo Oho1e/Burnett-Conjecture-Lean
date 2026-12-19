@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualWaveletPairBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairH1Bound
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletRemainderSummation
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualWaveletPairBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairH1Bound
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletRemainderSummation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

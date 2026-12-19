@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianNearProjectedSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxRadialSum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianNearProjectedSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxRadialSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapCoreBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAdjacentNearOuter
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFieldRadialLimit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapCoreBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualAdjacentNearOuter
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFieldRadialLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicSymmetricJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetRicciRange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicSymmetricJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetRicciRange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantPairing
+
+@[expose] public section
 
 /-! One extraction for the true covariant pairings, symmetric jet measure and physical moments. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

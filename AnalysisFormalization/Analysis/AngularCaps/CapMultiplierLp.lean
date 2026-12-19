@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapSphereJets
-import AnalysisFormalization.Analysis.AngularCaps.LinearLpPullback
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapSphereJets
+public import AnalysisFormalization.Analysis.AngularCaps.LinearLpPullback
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1250000
@@ -27,9 +31,11 @@ structure CapLpRealization (p : ℝ≥0∞) [Fact (1 ≤ p)] (b : Space → ℝ)
   schwartz_eq : ∀ f : SchwartzMap Space ℂ,
     (action (f.toLp p volume) : Space → ℂ) =ᵐ[volume] radianAction b f
 
-private def conjugateLp {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : p ≠ ⊤) (D : Space ≃L[ℝ] Space)
+def CapMultiplierLpAux.conjugateLp {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : p ≠ ⊤) (D : Space ≃L[ℝ] Space)
     (T : ComplexLp p →L[ℂ] ComplexLp p) : ComplexLp p →L[ℂ] ComplexLp p :=
   (linearLpPullback hp D).comp (T.comp (linearLpPullback hp D.symm))
+
+open CapMultiplierLpAux
 
 private theorem conjugateLp_schwartz {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : p ≠ ⊤)
     (A : Space ≃L[ℝ] Space) (b : Space → ℝ) (T : ComplexLp p →L[ℂ] ComplexLp p)

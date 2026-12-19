@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.TransportPatchSummation
-import Mathlib.Analysis.Complex.Norm
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.TransportPatchSummation
+public import Mathlib.Analysis.Complex.Norm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

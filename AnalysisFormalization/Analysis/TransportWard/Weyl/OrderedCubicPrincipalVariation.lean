@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LeadingThirdVariationCoordinates
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenEulerQuadraticJet
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWeylOrderedFields
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LeadingThirdVariationCoordinates
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenEulerQuadraticJet
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalWeylOrderedFields
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000
@@ -17,12 +21,14 @@ open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open AnalysisFormalization.X02.SobolevTestJet (D)
 open scoped BigOperators ComplexConjugate ContDiff Manifold Matrix.Norms.Elementwise
 
-private def schwartzEvaluation (x : E) : SchwartzMap E ℂ →ₗ[ℂ] ℂ where
+def OrderedCubicPrincipalVariationAux.schwartzEvaluation (x : E) : SchwartzMap E ℂ →ₗ[ℂ] ℂ where
   toFun f := f x
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
-private theorem schwartzEvaluation_apply (x : E) (f : SchwartzMap E ℂ) :
+open OrderedCubicPrincipalVariationAux
+
+theorem OrderedCubicPrincipalVariationAux.schwartzEvaluation_apply (x : E) (f : SchwartzMap E ℂ) :
     schwartzEvaluation x f = f x := rfl
 
 /-- Read a real component field in the original ordered matrix entries. -/

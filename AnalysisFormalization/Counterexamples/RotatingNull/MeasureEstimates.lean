@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+
+@[expose] public section
 
 /-! # Integral bounds from the flat Hamilton derivative -/
 

@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.Normed.Operator.Completeness
-import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Extend
-import Mathlib.Topology.Algebra.Order.Archimedean
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Normed.Operator.Completeness
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Extend
+public import Mathlib.Topology.Algebra.Order.Archimedean
+
+@[expose] public section
 
 set_option autoImplicit false
 

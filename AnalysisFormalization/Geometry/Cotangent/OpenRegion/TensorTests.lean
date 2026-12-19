@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.TensorPhaseTests
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TestExtension
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.TensorPhaseTests
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.TestExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

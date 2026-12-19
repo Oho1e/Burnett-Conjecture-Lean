@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedConjugationWeakLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensitySchwartz
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedConjugationWeakLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensitySchwartz
+
+@[expose] public section
 
 set_option autoImplicit false
 

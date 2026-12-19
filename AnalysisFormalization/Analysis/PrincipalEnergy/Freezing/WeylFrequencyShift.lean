@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ParametricRadianBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ParametricRadianBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

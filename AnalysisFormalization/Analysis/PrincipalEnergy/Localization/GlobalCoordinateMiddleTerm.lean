@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalSmoothCoefficientL2
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalSmoothCoefficientL2
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

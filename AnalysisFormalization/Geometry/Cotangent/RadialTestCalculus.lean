@@ -1,17 +1,21 @@
-import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Topology.Algebra.Support
-import Mathlib.Analysis.Calculus.FDeriv.Prod
-import Mathlib.Analysis.Calculus.FDeriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.LinearAlgebra.BilinearForm.Basic
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
-import Mathlib.MeasureTheory.Measure.WithDensity
-import Mathlib.Tactic.Positivity
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.HamiltonianCoordinates
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Topology.Algebra.Support
+public import Mathlib.Analysis.Calculus.FDeriv.Prod
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.Tactic.Positivity
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

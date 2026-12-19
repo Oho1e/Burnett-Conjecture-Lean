@@ -1,9 +1,14 @@
-import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-import Mathlib.Geometry.Manifold.MFDeriv.Atlas
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
+module
+
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+
+@[expose] public section
 
 /-!
 # A smooth manifold metric in an actual tangent chart

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowReferenceOrbitSymbols
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowReferenceCoefficientBound
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadianLimit
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowReferenceOrbitSymbols
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.NarrowReferenceCoefficientBound
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientRadianLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6600000

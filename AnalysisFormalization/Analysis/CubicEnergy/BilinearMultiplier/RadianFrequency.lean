@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.FourierConvention
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

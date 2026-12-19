@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalScalarSymbolFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudePrincipalComparison
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeWeakRepresentation
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalScalarSymbolFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudePrincipalComparison
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalAmplitudeWeakRepresentation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

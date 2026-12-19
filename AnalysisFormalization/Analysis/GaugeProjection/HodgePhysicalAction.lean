@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.HodgeCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgeCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

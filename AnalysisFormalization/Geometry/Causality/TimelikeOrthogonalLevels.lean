@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CauchyCrossingEnergy
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CauchyCrossingEnergy
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

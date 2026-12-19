@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonExceptional
-import Mathlib.MeasureTheory.Covering.DensityTheorem
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonExceptional
+public import Mathlib.MeasureTheory.Covering.DensityTheorem
+
+@[expose] public section
 
 /-! # Almost everywhere domination by the centered maximal function -/
 

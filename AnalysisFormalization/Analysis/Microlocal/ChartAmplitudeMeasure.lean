@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
-import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
-import AnalysisFormalization.Analysis.Microlocal.FixedSubsequenceSeparableLimits
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
+public import AnalysisFormalization.Analysis.Microlocal.RoundChartCovariance
+public import AnalysisFormalization.Analysis.Microlocal.FixedSubsequenceSeparableLimits
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

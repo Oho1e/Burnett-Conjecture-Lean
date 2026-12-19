@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Cubic.OffNullCutoff
+module
+
+public import AnalysisFormalization.Analysis.Cubic.OffNullCutoff
+
+@[expose] public section
 
 /-! # Comparing the two cutoff placements in an L² gradient -/
 

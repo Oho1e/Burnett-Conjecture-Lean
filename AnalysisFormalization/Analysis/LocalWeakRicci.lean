@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import AnalysisFormalization.Geometry.CurvatureDifference
+module
+
+public import AnalysisFormalization.Geometry.OriginalAdmissibleLocalControl
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import AnalysisFormalization.Geometry.CurvatureDifference
+
+@[expose] public section
 
 set_option autoImplicit false
 

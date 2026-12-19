@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRescaledSymbolJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRescaledSymbolJets
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

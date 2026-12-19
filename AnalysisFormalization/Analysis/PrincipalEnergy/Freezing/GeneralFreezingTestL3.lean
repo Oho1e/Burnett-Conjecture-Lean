@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactScalarWeylTest
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactScalarWeylTest
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

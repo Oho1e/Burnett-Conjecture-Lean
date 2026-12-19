@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderSymbol
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderSymbol
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

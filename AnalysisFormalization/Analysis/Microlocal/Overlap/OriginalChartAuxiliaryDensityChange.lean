@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+
+@[expose] public section
 
 /-! Change the auxiliary metric on the same represented original chart. -/
 

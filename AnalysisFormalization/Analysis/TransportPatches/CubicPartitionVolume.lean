@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
-import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+
+@[expose] public section
 
 /-! Scale-independent overlap and the sum of the actual outer patch
 volumes. Each patch is charged its own volume. -/

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelGeometry
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import AnalysisFormalization.Geometry.Cotangent.ChartTransition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ActualChartAuxiliarySection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelGeometry
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import AnalysisFormalization.Geometry.Cotangent.ChartTransition
+
+@[expose] public section
 
 /-!
 # The auxiliary unit covector on a chart overlap
@@ -114,10 +118,12 @@ theorem measurableSet_roundOverlap (q d : CompactChartInput M) :
   exact and_congr_right fun h => by rw [overlapTransition_eq q.center d.center h]
 
 omit [IsManifold Model ∞ M] in
-private theorem chartTransition_reverse (c d : M) :
+theorem AuxiliaryRayAux.chartTransition_reverse (c d : M) :
     (chartTransition c d).symm = chartTransition d c := by
   simp only [chartTransition, OpenPartialHomeomorph.trans_symm_eq_symm_trans_symm,
     OpenPartialHomeomorph.symm_symm]
+
+open AuxiliaryRayAux
 
 private theorem roundCovector_ne_zero {K : BallData}
     (p : Chart K) : roundCovector p ≠ 0 := by

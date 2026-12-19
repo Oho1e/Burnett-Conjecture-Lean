@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 900000
@@ -24,12 +28,14 @@ def normalizedBaseSymbol (a : E → E → ℂ) (x ξ : E) : ℂ :=
 def normalizedBaseFourier (a : E → E → ℂ) (k ξ : E) : ℂ :=
   (𝓕 (fun x => normalizedBaseSymbol a x ξ)) k
 
-private theorem normalizedBase_tsupport {a : E → E → ℂ} (ξ : E) :
+theorem CompactBaseFourierAux.normalizedBase_tsupport {a : E → E → ℂ} (ξ : E) :
     tsupport (fun x => normalizedBaseSymbol a x ξ) ⊆ tsupport (fun x => a x ξ) := by
   change closure (Function.support (((1 + ‖ξ‖)⁻¹ : ℝ) • (fun x : E => a x ξ))) ⊆ _
   exact closure_mono (Function.support_const_smul_subset _ _)
 
-private def normalizedBaseSchwartz {a : E → E → ℂ} (ha : CompactBaseOrderOne a)
+open CompactBaseFourierAux
+
+def CompactBaseFourierAux.normalizedBaseSchwartz {a : E → E → ℂ} (ha : CompactBaseOrderOne a)
     (ξ : E) : SchwartzMap E ℂ :=
   (by
     obtain ⟨K,hK,hSupport⟩ := ha.support

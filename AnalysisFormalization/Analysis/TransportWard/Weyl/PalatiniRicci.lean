@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniSmoothPath
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniSmoothPath
+
+@[expose] public section
 
 /-! The coordinate Palatini identity for the actual computed Levi–Civita path. -/
 

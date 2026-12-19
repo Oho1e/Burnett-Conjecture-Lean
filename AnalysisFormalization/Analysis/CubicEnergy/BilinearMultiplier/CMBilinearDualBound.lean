@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDual
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualFourier
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearSeminorm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDual
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualFourier
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointTrilinearSeminorm
+
+@[expose] public section
 
 /-! # Whole-space bounds for the joint bilinear multiplier -/
 

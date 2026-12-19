@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylPrincipalComparison
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWeylPrincipalComparison
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

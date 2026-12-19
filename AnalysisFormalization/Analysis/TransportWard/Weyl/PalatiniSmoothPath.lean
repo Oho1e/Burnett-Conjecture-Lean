@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniMetricVariation
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+
+@[expose] public section
 
 /-! Joint regularity of the true affine metric path and its computed connection. -/
 

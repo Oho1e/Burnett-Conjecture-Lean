@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ReceivingMatrixMultiplierEnergy
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ReceivingMatrixMultiplierEnergy
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+
+@[expose] public section
 
 /-! The original whole-space coordinate defect norm on its fixed subsequence. -/
 

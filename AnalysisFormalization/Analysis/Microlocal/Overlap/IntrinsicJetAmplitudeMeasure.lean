@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeTensor
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalReceivingChartJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeTensor
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalReceivingChartJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+
+@[expose] public section
 
 /-! Positive and locally integrable components of the actual global jet covariance. -/
 

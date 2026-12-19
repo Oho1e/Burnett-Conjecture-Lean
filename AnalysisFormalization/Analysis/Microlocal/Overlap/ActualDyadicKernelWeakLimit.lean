@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelRemainder
-import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelWeakLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelRemainder
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicKernelWeakLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

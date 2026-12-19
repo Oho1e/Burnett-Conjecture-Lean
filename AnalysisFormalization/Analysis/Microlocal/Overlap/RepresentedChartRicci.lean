@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedNormalizedProducts
-import AnalysisFormalization.Analysis.Microlocal.OrderedRicciJet
-import AnalysisFormalization.Analysis.RawConnectionWeakRicci
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedNormalizedProducts
+public import AnalysisFormalization.Analysis.Microlocal.OrderedRicciJet
+public import AnalysisFormalization.Analysis.RawConnectionWeakRicci
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 600000

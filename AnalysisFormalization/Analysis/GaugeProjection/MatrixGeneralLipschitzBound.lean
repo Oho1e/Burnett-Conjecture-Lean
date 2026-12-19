@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixLipschitzCoefficientBound
-import AnalysisFormalization.Analysis.GaugeProjection.SmoothLipschitzApproximation
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixLipschitzCoefficientBound
+public import AnalysisFormalization.Analysis.GaugeProjection.SmoothLipschitzApproximation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

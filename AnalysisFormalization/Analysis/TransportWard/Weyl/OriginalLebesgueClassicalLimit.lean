@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactClassicalQuantization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

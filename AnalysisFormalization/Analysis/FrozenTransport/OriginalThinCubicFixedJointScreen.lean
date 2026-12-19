@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Witness
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalWideC03Witness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5700

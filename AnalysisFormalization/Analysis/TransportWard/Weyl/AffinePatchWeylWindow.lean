@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledPatchCutoff
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RescaledPatchCutoff
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualSymbolInputs
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeTraceLift
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2500

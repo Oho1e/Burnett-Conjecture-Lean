@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneWeightedJets
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.SmoothSymbolJetLimits
-import Mathlib.Topology.Sequences
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.OrderOneWeightedJets
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.SmoothSymbolJetLimits
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6800000

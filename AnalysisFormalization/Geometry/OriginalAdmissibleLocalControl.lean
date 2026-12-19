@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.IntrinsicDhMeasure
-import AnalysisFormalization.Geometry.ManifoldMetricSequence
-import AnalysisFormalization.Geometry.ConnectionErrorLInfinity
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+public import AnalysisFormalization.Geometry.ManifoldMetricSequence
+public import AnalysisFormalization.Geometry.ConnectionErrorLInfinity
+
+@[expose] public section
 
 /-!
 # OriginalAdmissibleLocalControl

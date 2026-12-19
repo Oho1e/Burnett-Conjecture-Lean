@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
-import AnalysisFormalization.Geometry.InverseField
-import AnalysisFormalization.Geometry.SmoothMetricConnection
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
+public import AnalysisFormalization.Geometry.InverseField
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+
+@[expose] public section
 
 /-! Quantitative estimates for the actual inverse metric on the common
 compact chart window used by the two C03 corrections. -/

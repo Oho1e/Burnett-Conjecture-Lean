@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Cubic.OffNullTail
-import AnalysisFormalization.Analysis.Fourier.Cosine
-import AnalysisFormalization.Analysis.Fourier.FiniteEnergy
+module
+
+public import AnalysisFormalization.Analysis.Cubic.OffNullTail
+public import AnalysisFormalization.Analysis.Fourier.Cosine
+public import AnalysisFormalization.Analysis.Fourier.FiniteEnergy
+
+@[expose] public section
 
 /-! # Vanishing off-cone energy of localized gradient modes -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FirstOrderActionLimit
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

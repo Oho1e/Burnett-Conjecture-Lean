@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

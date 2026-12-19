@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletFourierProfile
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.GeometricRows
-import Mathlib.Data.Finset.Max
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletFourierProfile
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.GeometricRows
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

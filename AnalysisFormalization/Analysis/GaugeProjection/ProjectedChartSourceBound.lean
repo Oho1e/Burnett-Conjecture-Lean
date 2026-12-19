@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
-import AnalysisFormalization.Analysis.GaugeProjection.UniformLocalizedMetricJets
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartRepresentatives
+public import AnalysisFormalization.Analysis.GaugeProjection.UniformLocalizedMetricJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

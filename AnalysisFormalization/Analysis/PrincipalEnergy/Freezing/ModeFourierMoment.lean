@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ProfileFourierMoment
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ProfileFourierMoment
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

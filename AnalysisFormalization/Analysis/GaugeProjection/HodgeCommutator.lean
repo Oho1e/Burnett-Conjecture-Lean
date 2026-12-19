@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.TransverseDerivativePotential
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.TransverseDerivativePotential
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000
@@ -15,8 +19,10 @@ open scoped BigOperators FourierTransform Matrix
 
 private def hodgeFrequency (ξ : E) : ComplexCovector := fun j => (ξ j : ℂ)
 
-private def hodgeTransverseMatrix (ξ : E) : ComplexComponents :=
+def HodgeCommutatorAux.hodgeTransverseMatrix (ξ : E) : ComplexComponents :=
   (directionProjection (fun j => ξ j)).map Complex.ofReal
+
+open HodgeCommutatorAux
 
 /-- One vector slot of the same Euclidean symbol used in the matrix projection. -/
 def hodgeTransverse (ξ : E) : ComplexCovector →ₗ[ℂ] ComplexCovector :=

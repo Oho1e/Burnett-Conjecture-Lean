@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

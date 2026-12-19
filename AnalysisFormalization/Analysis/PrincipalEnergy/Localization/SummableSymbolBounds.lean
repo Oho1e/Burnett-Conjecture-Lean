@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauMatrix
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.LocallySummableJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauMatrix
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.LocallySummableJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.HminusWeightedDual
-import AnalysisFormalization.Analysis.WeightedFourierTail
+module
+
+public import AnalysisFormalization.Analysis.HminusWeightedDual
+public import AnalysisFormalization.Analysis.WeightedFourierTail
+
+@[expose] public section
 
 /-!
 # CompactRellich

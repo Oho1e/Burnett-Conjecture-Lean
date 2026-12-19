@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.DyadicSquare.SquareShell
+module
+
+public import AnalysisFormalization.Analysis.DyadicSquare.SquareShell
+
+@[expose] public section
 
 /-! # A square estimate for dyadic annular multipliers -/
 

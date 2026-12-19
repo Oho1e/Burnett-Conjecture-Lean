@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CotangentPhysicalJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAuxiliaryPhysicalDensity
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CotangentPhysicalJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAuxiliaryPhysicalDensity
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+
+@[expose] public section
 
 /-! The vacuum Ricci kernel gives positivity for the original chart witnesses. -/
 

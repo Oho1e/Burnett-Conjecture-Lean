@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarSelectedGuard
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarTestedSources
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarSelectedGuard
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarTestedSources
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000
@@ -17,9 +21,11 @@ open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open AnalysisFormalization.V11 (GaugeProfileBound)
 open scoped ContDiff ENNReal NNReal BigOperators ComplexConjugate Matrix.Norms.Elementwise
 
-private abbrev Index := Fin 4
-private abbrev Field := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev ActualFarSharedEntryAux.Index := Fin 4
+open ActualFarSharedEntryAux
+
+abbrev ActualFarSharedEntryAux.Field := SchwartzMap E ℂ
+abbrev ActualFarSharedEntryAux.LP2 := FirstOrderLp 2
 
 /-- At one original far entry the transpose representative, the two literal
 projected scalar sources, and all three weak terms share one operator and

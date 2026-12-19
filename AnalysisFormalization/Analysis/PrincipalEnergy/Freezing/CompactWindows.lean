@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ChartOperators
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HomogeneousMultiplier
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ChartOperators
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.HomogeneousMultiplier
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezing
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

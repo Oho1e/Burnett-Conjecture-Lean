@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPhysicalVolumeTransport
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingPhysicalVolumeTransport
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-! Physical-volume kernels in the actual half-density coordinates of two charts. -/
 

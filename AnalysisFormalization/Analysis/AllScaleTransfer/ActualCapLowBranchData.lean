@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFirstLowSupport
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedCapEndpointM0
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFirstLowSupport
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxialWindows
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedCapEndpointM0
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

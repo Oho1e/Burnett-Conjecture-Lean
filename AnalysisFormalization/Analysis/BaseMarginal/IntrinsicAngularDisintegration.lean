@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.CompactTargetDisintegration
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.CompactTargetDisintegration
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+
+@[expose] public section
 
 /-! Disintegrate the same physical measure on the actual auxiliary unit null fibers. -/
 set_option autoImplicit false

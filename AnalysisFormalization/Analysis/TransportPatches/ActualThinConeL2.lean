@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.IntrinsicProjectedSupport
-import AnalysisFormalization.Analysis.TransportPatches.WholeCosphereDefectNorm
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.IntrinsicProjectedSupport
+public import AnalysisFormalization.Analysis.TransportPatches.WholeCosphereDefectNorm
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+
+@[expose] public section
 
 /-! Strong whole-space L² disappearance of the actual complementary gradient. -/
 
@@ -54,10 +58,12 @@ end ThinConeSymbols
 
 open ThinConeSymbols (thinComplement_contDiffOn)
 
-private theorem exists_thinComplementScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (i o : ℝ) :
+theorem ActualThinConeL2Aux.exists_thinComplementScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (i o : ℝ) :
     ∃ a : BoundedSymbol E, ∀ ξ, a ξ = ((1 - thinConeProfile m η i o ξ : ℝ) : ℂ) :=
   mikhlin_bounded_symbol _ (thinComplement_contDiffOn m hη i o)
     (fun t ht ξ => by rw [thinConeProfile_degreeZero m η i o t ht.ne' ξ])
+
+open ActualThinConeL2Aux
 
 def thinComplementScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (i o : ℝ) : BoundedSymbol E :=
   Classical.choose (exists_thinComplementScalar m hη i o)

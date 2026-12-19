@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionGradientNorms
-import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionGradientNorms
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+
+@[expose] public section
 
 set_option autoImplicit false
 

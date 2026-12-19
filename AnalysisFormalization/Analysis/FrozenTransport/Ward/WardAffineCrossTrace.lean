@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.ThreeGauge
-import AnalysisFormalization.Geometry.ConnectionCoordinateChange
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.ThreeGauge
+public import AnalysisFormalization.Geometry.ConnectionCoordinateChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6200

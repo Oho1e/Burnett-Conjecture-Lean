@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.BaseDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

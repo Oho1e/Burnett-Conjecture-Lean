@@ -1,4 +1,8 @@
-import AnalysisFormalization.Counterexamples.Rosen.Transport
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Transport
+
+@[expose] public section
 
 /-! # Intrinsic compact smooth tests on the open phase domain -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedChartAuxiliaryMeasureChange
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedChartAuxiliaryMeasureChange
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+
+@[expose] public section
 
 /-! The ambient auxiliary change on the genuine unit cosphere subtypes. -/
 

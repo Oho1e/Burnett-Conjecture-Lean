@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
-import AnalysisFormalization.Analysis.GaugeProjection.HodgeL2Bound
-import AnalysisFormalization.Analysis.GaugeProjection.InfraredCommutatorBound
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgeL2Bound
+public import AnalysisFormalization.Analysis.GaugeProjection.InfraredCommutatorBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.InversePerturbation
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
+module
+
+public import AnalysisFormalization.Geometry.InversePerturbation
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+
+@[expose] public section
 
 /-! # Inverse metric fields on a fixed compact set -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalEquivalence
-import AnalysisFormalization.Geometry.Causality.CausalVolumeTimeOnPaths
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseCausalEquivalence
+public import AnalysisFormalization.Geometry.Causality.CausalVolumeTimeOnPaths
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

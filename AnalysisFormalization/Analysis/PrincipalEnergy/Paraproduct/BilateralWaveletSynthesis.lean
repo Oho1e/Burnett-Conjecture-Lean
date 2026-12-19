@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.WaveletSynthesis
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductAllScales
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.WaveletSynthesis
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductAllScales
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

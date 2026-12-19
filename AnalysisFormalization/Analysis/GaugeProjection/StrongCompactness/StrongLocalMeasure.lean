@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalMeasureZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalMeasureZero
+
+@[expose] public section
 
 /-! The original coordinate strong criterion detects the same physical measure on the entire cutoff locus. -/
 set_option autoImplicit false

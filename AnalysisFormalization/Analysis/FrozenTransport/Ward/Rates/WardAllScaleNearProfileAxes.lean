@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
-import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicSmooth
+public import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 11500000

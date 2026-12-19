@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicMasks
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
-import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicMasks
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScalePurePhysicalDecomposition
+public import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000

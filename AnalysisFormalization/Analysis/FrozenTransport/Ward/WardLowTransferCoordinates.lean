@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereAtlas
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowGaugePhaseProfiles
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledFirstLow
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereAtlas
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowGaugePhaseProfiles
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualUnscaledFirstLow
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6600

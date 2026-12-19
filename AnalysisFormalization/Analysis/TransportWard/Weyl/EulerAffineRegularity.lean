@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03EulerCoordinateJet
+
+@[expose] public section
 
 /-! Smoothness of the actual first and second Euler variations. -/
 

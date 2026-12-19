@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonCutoffs
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonCutoffs
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+
+@[expose] public section
 
 /-!
 # Actual chart inputs for a common cutoff patch

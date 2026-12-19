@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalFlowPulseSmooth
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.OrbitTimeStripWindow
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalFlowPulseSmooth
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.OrbitTimeStripWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6200000

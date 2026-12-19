@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartFrequency
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartFrequency
+
+@[expose] public section
 
 /-!
 # The angular symbol in the source chart

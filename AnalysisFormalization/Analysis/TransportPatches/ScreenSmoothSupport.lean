@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Symbol
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

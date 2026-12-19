@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CausalOrbitPulse
-import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalFlowSmoothness
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CausalOrbitPulse
+public import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalFlowSmoothness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

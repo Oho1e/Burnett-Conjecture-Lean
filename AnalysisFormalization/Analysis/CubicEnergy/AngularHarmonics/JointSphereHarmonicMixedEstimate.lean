@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointSphereHarmonicCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.HarmonicAmbientRotationJets
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.JointSphereHarmonicCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.HarmonicAmbientRotationJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8500000

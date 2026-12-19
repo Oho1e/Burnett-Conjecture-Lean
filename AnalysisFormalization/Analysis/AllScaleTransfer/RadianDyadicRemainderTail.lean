@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxGapOnSource
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxGapOnSource
+
+@[expose] public section
 
 set_option autoImplicit false
 

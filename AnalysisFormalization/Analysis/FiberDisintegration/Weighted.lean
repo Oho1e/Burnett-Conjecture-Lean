@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FiberDisintegration.Uniqueness
-import Mathlib.Probability.Kernel.Disintegration.Integral
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import AnalysisFormalization.Analysis.FiberDisintegration.Uniqueness
+public import Mathlib.Probability.Kernel.Disintegration.Integral
+public import Mathlib.Probability.Kernel.WithDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

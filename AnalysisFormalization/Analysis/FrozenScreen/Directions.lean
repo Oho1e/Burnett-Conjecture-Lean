@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Projection
-import AnalysisFormalization.Algebra.TensorFrame
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Projection
+public import AnalysisFormalization.Algebra.TensorFrame
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearSymmetry
-import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearSymmetry
+public import AnalysisFormalization.Analysis.AngularCaps.ComparableTriadAngle
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

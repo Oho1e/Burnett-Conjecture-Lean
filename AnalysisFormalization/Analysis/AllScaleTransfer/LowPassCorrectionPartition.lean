@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000

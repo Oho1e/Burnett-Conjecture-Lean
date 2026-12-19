@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.C04IntrinsicHamiltonOverlap
-import AnalysisFormalization.Analysis.TransportClosure.HamiltonCompactBaseIntegrability
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.C04IntrinsicHamiltonOverlap
+public import AnalysisFormalization.Analysis.TransportClosure.HamiltonCompactBaseIntegrability
+
+@[expose] public section
 
 /-! Chartwise continuity of the actual Hamiltonian derivative and integrability
 against the physical measure concentrated on the auxiliary unit null section. -/

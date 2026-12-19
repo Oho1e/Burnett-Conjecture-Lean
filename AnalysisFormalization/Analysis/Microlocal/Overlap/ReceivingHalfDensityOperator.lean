@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+
+@[expose] public section
 
 /-! The actual cut half-density transport extends as a bounded L² operator. -/
 set_option autoImplicit false

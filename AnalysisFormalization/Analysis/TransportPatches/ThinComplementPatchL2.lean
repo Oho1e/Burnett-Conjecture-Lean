@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeL2
-import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeL2
+public import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
+
+@[expose] public section
 
 /-! The exact thin complement has zero defect on each sufficiently small subpatch of one mother window. -/
 set_option autoImplicit false

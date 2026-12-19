@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactBaseFourier
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RadianParameterWeights
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactBaseFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffPairing
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffPairing
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+
+@[expose] public section
 
 /-! A smaller same-chart cutoff has a representation on the original subsequence. -/
 
@@ -30,7 +34,7 @@ open scoped BigOperators ComplexConjugate ContDiff InnerProduct Manifold Topolog
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M] [IsManifold Model ∞ M]
 variable [MeasurableSpace M] [BorelSpace M] [SecondCountableTopology M]
 
-private theorem cutoffQuotient_smooth (η χ : D)
+theorem OriginalCutoffRefinementAux.cutoffQuotient_smooth (η χ : D)
     (hNZ : ∀ x ∈ tsupport (η : E → ℝ), (χ : E → ℝ) x ≠ 0) :
     ContDiff ℝ ∞ (fun x : E => (η : E → ℝ) x * ((χ : E → ℝ) x)⁻¹) := by
   rw [← contDiffOn_univ]
@@ -45,6 +49,8 @@ private theorem cutoffQuotient_smooth (η χ : D)
   · let U : Set E := (χ : E → ℝ) ⁻¹' ({0}ᶜ : Set ℝ)
     refine ⟨U, isClosed_singleton.isOpen_compl.preimage (test_smooth χ).continuous, hx, ?_⟩
     exact (test_smooth η).contDiffOn.mul ((test_smooth χ).contDiffOn.inv (fun _ h => h.2))
+
+open OriginalCutoffRefinementAux
 
 /-- The smooth quotient of two cutoffs when the denominator is nonzero on
 the numerator's closed support. -/

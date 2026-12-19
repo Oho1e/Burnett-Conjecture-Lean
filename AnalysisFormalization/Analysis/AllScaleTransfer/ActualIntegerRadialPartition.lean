@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowEndpointWindows
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowEndpointWindows
+
+@[expose] public section
 
 /-! # Integer radial windows, finite overlap, and pointwise partition identities -/
 

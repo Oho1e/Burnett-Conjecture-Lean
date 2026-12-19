@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerLowerCoefficientDecomposition
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalSchwartzCoefficients
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerLowerCoefficientDecomposition
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalSchwartzCoefficients
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1550000

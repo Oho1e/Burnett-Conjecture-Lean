@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 /-! # Overlap of dyadic dilates of a frequency annulus -/
 

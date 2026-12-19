@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformChartBudget
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7000

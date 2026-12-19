@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.DominatedIntegralJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalSymbolMixedJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

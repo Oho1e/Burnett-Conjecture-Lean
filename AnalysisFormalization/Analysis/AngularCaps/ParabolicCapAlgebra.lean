@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSymbols
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSymbols
+
+@[expose] public section
 
 /-! # Parabolic null coordinates for cap profiles -/
 

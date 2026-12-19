@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorAssembly
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualOuter
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutatorAssembly
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualOuter
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveSeparated
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveSeparated
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 /-! # Packing by disjoint ambient balls -/
 

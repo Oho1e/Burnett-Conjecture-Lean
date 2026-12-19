@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonPartition
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonPartition
+
+@[expose] public section
 
 /-! # Volume of the enlarged exceptional region -/
 
@@ -35,7 +39,7 @@ theorem eightfold_exceptional_volume {u : Set Space} (hu : u.Countable) (r : Spa
       simp_rw [volume_scale, ENNReal.tsum_mul_left]
       ac_rfl
     _ ≤ 4096 * ∑' i : u, ∫⁻ y in inner i,g y :=
-      mul_le_mul_right (ENNReal.tsum_le_tsum (fun i => (lower i).le)) 4096
+      mul_le_mul_right (tsum_le_tsum (fun i => (lower i).le)) 4096
     _ ≤ _ := mul_le_mul_right inner_mass 4096
 
 end AnalysisFormalization.Analysis.SignedFourierWindow

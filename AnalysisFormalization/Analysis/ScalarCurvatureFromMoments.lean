@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
-import AnalysisFormalization.Analysis.MeasureWeakRicci
-import Mathlib.Geometry.Manifold.BumpFunction
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+public import AnalysisFormalization.Analysis.MeasureWeakRicci
+public import Mathlib.Geometry.Manifold.BumpFunction
+
+@[expose] public section
 
 /-! Trace the Ricci moments on the actual null shell and recover Einstein moments. -/
 

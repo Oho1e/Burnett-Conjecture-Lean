@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AssembledRicciMoments
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalCosphereRicciMoments
-import AnalysisFormalization.Geometry.Cotangent.CosphereFixedChartNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AssembledRicciMoments
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalCosphereRicciMoments
+public import AnalysisFormalization.Geometry.Cotangent.CosphereFixedChartNaturality
+
+@[expose] public section
 
 /-! The original subsequence gives full tensor Einstein moments on its unit cosphere. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionFourier
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

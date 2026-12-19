@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveMeasureOfComplexDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveMeasureOfComplexDensity
+
+@[expose] public section
 
 /-! Restrictions, measurable subtype pullbacks and weights of finite positive densities. -/
 

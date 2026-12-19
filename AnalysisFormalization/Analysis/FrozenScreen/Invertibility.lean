@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Directions
-import AnalysisFormalization.Analysis.FrozenScreen.NullOrthogonality
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Directions
+public import AnalysisFormalization.Analysis.FrozenScreen.NullOrthogonality
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000

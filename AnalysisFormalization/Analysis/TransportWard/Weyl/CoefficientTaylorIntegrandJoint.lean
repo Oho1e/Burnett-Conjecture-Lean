@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.TaylorJointRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.TaylorJointRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoefficientCommutatorTaylor
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000

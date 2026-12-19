@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.BoundedSeparatedJet
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.BoundedSeparatedJet
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.LocalizedPrincipalTest
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

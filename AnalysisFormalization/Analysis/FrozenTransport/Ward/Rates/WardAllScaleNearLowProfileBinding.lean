@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileValue
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActiveProfileInputs
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileValue
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActiveProfileInputs
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5000

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWindowedEulerRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalNormalizedChartJetBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedWeylPerturbationBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCompactMatrixPair
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualWindowedEulerRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalNormalizedChartJetBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NormalizedWeylPerturbationBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCompactMatrixPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

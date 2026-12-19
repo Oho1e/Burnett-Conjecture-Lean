@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.UnitCosphereJetGram
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.UnitCosphereJetGram
+
+@[expose] public section
 
 /-! Local integrability of the original jet covariance as an operator. -/
 set_option autoImplicit false

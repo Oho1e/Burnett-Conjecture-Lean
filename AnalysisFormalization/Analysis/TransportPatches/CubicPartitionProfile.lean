@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
-import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FixedLatticeCutoffs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+
+@[expose] public section
 
 /-! One compactly supported smooth profile whose cubed lattice translates
 sum to one. All localizations can use translates and dilates of this profile. -/

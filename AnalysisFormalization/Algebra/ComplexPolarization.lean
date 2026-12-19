@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.RealPolarization
-import Mathlib.Basic.Complex.Basic
+module
+
+public import AnalysisFormalization.Algebra.RealPolarization
+public import Mathlib.Basic.Complex.Basic
+
+@[expose] public section
 
 noncomputable section
 

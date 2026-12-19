@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzKernel
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LipschitzKernel
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

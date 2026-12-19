@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2500

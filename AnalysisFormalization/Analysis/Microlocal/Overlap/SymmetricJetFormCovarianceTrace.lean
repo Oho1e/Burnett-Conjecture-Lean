@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingInnerProductConvention
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingInnerProductConvention
+
+@[expose] public section
 
 /-! The principal form is paired with the same actual covariance in every chart. -/
 set_option autoImplicit false

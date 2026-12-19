@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrderRange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrderRange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+
+@[expose] public section
 
 /-! The arbitrary-chart unweighted sources localize one intrinsic range on a common conull set. -/
 set_option autoImplicit false

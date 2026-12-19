@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxBlock
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianBoxBlock
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 

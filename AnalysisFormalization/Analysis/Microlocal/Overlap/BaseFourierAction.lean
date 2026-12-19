@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Compactness.OrderedPairings
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import AnalysisFormalization.Analysis.Compactness.OrderedPairings
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

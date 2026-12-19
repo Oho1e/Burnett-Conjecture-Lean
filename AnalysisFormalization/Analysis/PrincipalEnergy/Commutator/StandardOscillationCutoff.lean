@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

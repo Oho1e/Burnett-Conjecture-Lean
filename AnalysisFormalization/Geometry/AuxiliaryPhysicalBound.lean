@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.AuxiliaryConnection
-import AnalysisFormalization.Geometry.CovariantTensorNorm
-import AnalysisFormalization.Analysis.LocalAeBound
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import AnalysisFormalization.Geometry.ConnectionErrorLInfinity
+module
+
+public import AnalysisFormalization.Geometry.AuxiliaryConnection
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+public import AnalysisFormalization.Analysis.LocalAeBound
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import AnalysisFormalization.Geometry.ConnectionErrorLInfinity
+
+@[expose] public section
 
 /-! # From local physical derivative bounds to convergence of the connection error -/
 

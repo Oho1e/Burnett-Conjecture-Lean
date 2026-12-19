@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.RadialKernel
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.RadialKernel
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+
+@[expose] public section
 
 /-! # Shifted Schwartz kernels controlled by the maximal function -/
 

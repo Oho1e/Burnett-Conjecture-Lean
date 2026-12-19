@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalAmplitudeContraction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeRicciKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeUniqueness
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalAmplitudeContraction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeRicciKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeUniqueness
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereEinsteinMoments
+
+@[expose] public section
 
 /-! Use one original refinement for the intrinsic amplitude and the Einstein moments. -/
 

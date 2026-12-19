@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualPatchFourierSum
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
-import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
-import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualPatchFourierSum
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
+public import AnalysisFormalization.Analysis.GaugeProjection.MaximalChartFirstJet
+public import AnalysisFormalization.Geometry.MaximalChart.VacuumTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

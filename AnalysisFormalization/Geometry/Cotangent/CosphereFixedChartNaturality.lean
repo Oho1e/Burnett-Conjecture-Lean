@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+
+@[expose] public section
 
 /-! Fixed-chart pushforwards of one measure on the actual auxiliary unit cosphere. -/
 

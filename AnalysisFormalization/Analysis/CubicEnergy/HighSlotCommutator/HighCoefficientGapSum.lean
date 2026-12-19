@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000
@@ -9,8 +13,10 @@ open MeasureTheory
 open AnalysisFormalization.A02.FrequencySplit
 open scoped ENNReal NNReal ContDiff BigOperators
 
-private abbrev pairMeasure : Measure (Joint × E) :=
+abbrev HighCoefficientGapSumAux.pairMeasure : Measure (Joint × E) :=
   (volume : Measure Joint).prod (volume : Measure E)
+
+open HighCoefficientGapSumAux
 
 def highCoefficientGapDensity (A : Joint → ℂ) (a b d : SchwartzMap E ℂ)
     (u v w r t : ℝ) (YH YL : Joint → E) (c : E → ℂ) (f g h : SchwartzMap E ℂ)

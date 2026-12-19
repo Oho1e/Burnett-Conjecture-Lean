@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullApproximateConstant
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullApproximateConstant
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

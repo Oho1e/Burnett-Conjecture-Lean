@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualCyclicFourier
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFixedTestWindow
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualCyclicFourier
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFixedTestWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6700

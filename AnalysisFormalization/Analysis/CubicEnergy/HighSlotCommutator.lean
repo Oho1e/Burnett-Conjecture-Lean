@@ -1,2 +1,4 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.Foundations
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ActualCartesianHighAdjoint
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.Foundations
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ActualCartesianHighAdjoint

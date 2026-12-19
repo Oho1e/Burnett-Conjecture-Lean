@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowNormalizedKernel
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicScreen
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicMasks
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearVertexSmooth
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowNormalizedKernel
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicScreen
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearParabolicMasks
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearVertexSmooth
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8000

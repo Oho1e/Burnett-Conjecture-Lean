@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDual
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.EnergyHolder
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDual
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

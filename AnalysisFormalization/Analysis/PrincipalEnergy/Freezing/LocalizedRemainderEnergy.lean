@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroRemainderSeries
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroCubicPlacements
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummableModeFourierMoments
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroRemainderSeries
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroCubicPlacements
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummableModeFourierMoments
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

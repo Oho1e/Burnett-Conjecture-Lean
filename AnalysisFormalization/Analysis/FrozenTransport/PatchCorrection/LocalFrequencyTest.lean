@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
-import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+public import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

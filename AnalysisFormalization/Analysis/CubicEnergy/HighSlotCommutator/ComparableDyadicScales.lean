@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Algebra.BigOperators.Intervals
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicWindows
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Algebra.BigOperators.Intervals
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

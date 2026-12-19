@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateJetDilation
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateJetDilation
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7200000

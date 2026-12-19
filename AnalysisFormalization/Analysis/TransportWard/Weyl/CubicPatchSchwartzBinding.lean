@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
-import AnalysisFormalization.Analysis.Sobolev.TestJet
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearIBP
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+
+@[expose] public section
 
 set_option autoImplicit false
 

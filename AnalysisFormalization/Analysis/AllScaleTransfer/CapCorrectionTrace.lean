@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionGeometry
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedCapEndpointM0
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapCorrectionGeometry
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedCapEndpointM0
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionNormalized
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

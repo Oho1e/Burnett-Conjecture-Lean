@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalPrincipalUniqueness
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalPrincipalUniqueness
+
+@[expose] public section
 
 /-! Identify the principal symbol of a finite weighted bilateral pairing. -/
 set_option autoImplicit false

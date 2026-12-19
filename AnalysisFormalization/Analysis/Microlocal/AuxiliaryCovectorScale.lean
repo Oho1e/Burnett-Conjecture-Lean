@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.AuxiliaryAmplitudeCovariance
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AuxiliaryAmplitudeCovariance
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

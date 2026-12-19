@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauRestriction
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PhysicalPlateauRestriction
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+
+@[expose] public section
 
 /-! Extend compact-plateau compatibility over the full nonzero overlap. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientInsertion
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientInsertion
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000
@@ -99,8 +103,10 @@ private theorem conjugateCoefficient_fourier (D : SchwartzMap E ℂ) (z : E) :
   change radianFourier (fun x => conj (D x)) (tau • z) = _
   simpa only [neg_neg] using (radianFourier_conj_neg D (-(tau • z)))
 
-private def inverseProfile (a : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
+def HighSlotLowCoefficientInputsAux.inverseProfile (a : SchwartzMap E ℂ) : SchwartzMap E ℂ :=
   (FourierTransform.fourierCLE ℂ (SchwartzMap E ℂ)).symm a
+
+open HighSlotLowCoefficientInputsAux
 
 /-- The fixed L¹ mass controlling the Lipschitz norm of a low-pass window. -/
 def coefficientWindowMass (a : SchwartzMap E ℂ) : ℝ≥0 :=

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CutoffSquaredPrincipalSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalFreezingJetBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CutoffSquaredPrincipalSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalFreezingJetBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

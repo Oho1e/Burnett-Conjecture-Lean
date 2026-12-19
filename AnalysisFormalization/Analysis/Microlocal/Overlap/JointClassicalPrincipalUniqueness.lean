@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedLimit
-import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointClassicalModulatedLimit
+public import AnalysisFormalization.Analysis.GaugeProjection.OpenChartMetricRepresentatives
+
+@[expose] public section
 
 /-! The principal symbol of the same local classical operator is unique modulo compact remainders. -/
 set_option autoImplicit false

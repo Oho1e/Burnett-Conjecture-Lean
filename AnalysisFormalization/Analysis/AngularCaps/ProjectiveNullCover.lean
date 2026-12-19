@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.NullGridCoordinates
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.NullGridCoordinates
+
+@[expose] public section
 
 /-! # Covering by representatives of occupied projective null cells -/
 

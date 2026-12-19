@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearCapInputs
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearCapInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 10500

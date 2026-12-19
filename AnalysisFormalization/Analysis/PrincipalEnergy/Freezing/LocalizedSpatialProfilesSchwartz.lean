@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedSpatialProfileSums
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeightedSpatialProfileSums
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedCubicEnergyDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1100000
@@ -28,7 +32,7 @@ private theorem scaled_cutoff_support
   rw [mem_ball, dist_zero_right, scale] at h
   exact mem_closedBall.mpr ((div_le_iff₀ hℓ).mp h.le)
 
-private theorem real_spatial_mode_smooth_compact
+theorem LocalizedSpatialProfilesSchwartzAux.real_spatial_mode_smooth_compact
     (P : ℝ) (k : Index → ℤ) (ρ : CoordinateSpace → ℝ) (hρ : ContDiff ℝ ∞ ρ)
     (hSupport : tsupport ρ ⊆ ball (0 : CoordinateSpace) P) (c : CoordinateSpace)
     (ℓ : ℝ) (hℓ : 0 < ℓ) (j : Fin 2) :
@@ -55,6 +59,8 @@ private theorem real_spatial_mode_smooth_compact
       HasCompactSupport (localizedRealSpatialModeProfile P k ρ c ℓ j)
     rw [localizedRealSpatialModeProfile, ite_eq_right hj]
     exact ⟨(hρ.comp hθ).mul ((Real.contDiff_sin.comp hPhase).comp hθ), hCut.mul_right⟩
+
+open LocalizedSpatialProfilesSchwartzAux
 
 /-- The same compactly supported spatial profile, viewed as a real-valued
 Schwartz multiplier with complex codomain. -/

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Cubic.Distribution
-import AnalysisFormalization.Analysis.Cubic.LocalHminus
-import AnalysisFormalization.Analysis.Sobolev.NonzeroTest
+module
+
+public import AnalysisFormalization.Analysis.Cubic.Distribution
+public import AnalysisFormalization.Analysis.Cubic.LocalHminus
+public import AnalysisFormalization.Analysis.Sobolev.NonzeroTest
+
+@[expose] public section
 
 /-! # A cubic product with a nonzero distributional limit -/
 

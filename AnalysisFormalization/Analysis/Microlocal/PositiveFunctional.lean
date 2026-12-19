@@ -1,5 +1,9 @@
-import Mathlib.Topology.ContinuousMap.CompactlySupported
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import Mathlib.Topology.UrysohnsLemma
+
+@[expose] public section
 
 /-!
 # Local order-unit bounds for positive real functionals

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotExponentPlacements
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapSum
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapWindows
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotExponentPlacements
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapSum
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighCoefficientGapWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5100000

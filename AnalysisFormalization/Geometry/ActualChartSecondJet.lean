@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldBilinear
-import AnalysisFormalization.Geometry.AffineConnection
+module
+
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+public import AnalysisFormalization.Geometry.AffineConnection
+
+@[expose] public section
 
 /-!
 # Actual smooth chart transitions and their symmetric second derivative

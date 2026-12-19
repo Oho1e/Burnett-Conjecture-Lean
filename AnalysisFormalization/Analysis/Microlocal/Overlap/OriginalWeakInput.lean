@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
-import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
+public import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

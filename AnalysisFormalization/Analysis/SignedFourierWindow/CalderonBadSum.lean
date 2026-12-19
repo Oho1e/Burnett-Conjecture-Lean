@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+
+@[expose] public section
 
 /-! # Summation of the bad convolutions -/
 
@@ -31,7 +35,7 @@ theorem kernel_split_apply {ι : Type*} [Countable ι] (K : Space → ℂ) (hK :
     rw [eNorm_mul]
     exact mul_le_mul_left ((ofReal_norm _).symm.trans_le (ENNReal.ofReal_le_ofReal (hD _))) _
   have summable_mass : (∑' i, ∫⁻ y, ‖G i y‖ₑ) < ⊤ := by
-    apply (ENNReal.tsum_le_tsum mass_bound).trans_lt
+    apply (tsum_le_tsum mass_bound).trans_lt
     rw [ENNReal.tsum_mul_left]
     exact ENNReal.mul_lt_top ENNReal.ofReal_lt_top sumfin
   have split (y : Space) : K (x-y)*f y = K (x-y)*g y + ∑' i, G i y := by
@@ -60,6 +64,6 @@ theorem bad_sum_exterior {ι : Type*} [Countable ι] (K : Space → ℂ) (hK : C
       (kernel_bad_block_exterior K hK D hD A hA _ (hm i) (hb i) (hz i) (p i) (r i) (hs i))
   apply (lintegral_mono fun x => eNorm_tsum_le_tsum_eNorm (f := fun i => kernelApply K (b i) x)).trans
   rw [lintegral_tsum (fun i => (measurable_kernelApply _ _ hK (hm i)).eNorm.aemeasurable), ← ENNReal.tsum_mul_left]
-  exact ENNReal.tsum_le_tsum each
+  exact tsum_le_tsum each
 
 end AnalysisFormalization.Analysis.SignedFourierWindow

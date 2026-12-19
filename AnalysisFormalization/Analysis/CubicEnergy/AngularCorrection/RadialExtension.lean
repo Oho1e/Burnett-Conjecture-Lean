@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasRepresentatives
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAtlasRepresentatives
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.LipschitzGradientCorrectionBounds
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false
@@ -79,8 +83,10 @@ theorem angularExtension_symbol (η χ : ℝ → ℝ) (M : Joint × E → ℂ) :
   simp only [originalRegularizedAngularSymbol,regularizedLowCartesianSymbol,lowCartesianSymbol,
     angularExtension,Function.comp_apply,fixed]
 
-private def angularJetValues (ρ : ℝ) (K : ℕ) (M : Joint × E → ℂ) : Set ℝ :=
+def RadialExtensionAux.angularJetValues (ρ : ℝ) (K : ℕ) (M : Joint × E → ℂ) : Set ℝ :=
   insert 0 {r | ∃ n ≤ K, ∃ x ∈ angularBlock ρ, r = ‖iteratedFDeriv ℝ n (angularExtension M) x‖}
+
+open RadialExtensionAux
 
 /-- A finite-order seminorm using radial coordinates for both spheres. -/
 def angularJetNorm (ρ : ℝ) (K : ℕ) (M : Joint × E → ℂ) : ℝ :=

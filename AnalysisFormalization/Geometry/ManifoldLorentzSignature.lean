@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.BasisFrame
-import AnalysisFormalization.Geometry.InverseField
-import AnalysisFormalization.Geometry.ManifoldBilinear
+module
+
+public import AnalysisFormalization.Geometry.BasisFrame
+public import AnalysisFormalization.Geometry.InverseField
+public import AnalysisFormalization.Geometry.ManifoldBilinear
+
+@[expose] public section
 
 /-! The pointwise signature of the covariant metric supplies a Lorentz frame
 for the inverse matrix computed in an actual chart. -/

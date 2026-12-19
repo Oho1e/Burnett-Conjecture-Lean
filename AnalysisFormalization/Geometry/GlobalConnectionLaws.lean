@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.GlobalCovariantDerivative
-import AnalysisFormalization.Geometry.ChartDifferential
+module
+
+public import AnalysisFormalization.Geometry.GlobalCovariantDerivative
+public import AnalysisFormalization.Geometry.ChartDifferential
+
+@[expose] public section
 
 /-!
 # Algebraic laws of the actual global covariant derivative

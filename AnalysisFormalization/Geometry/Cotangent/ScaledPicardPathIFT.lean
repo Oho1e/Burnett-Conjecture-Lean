@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.ContinuousPathIntegral
-import AnalysisFormalization.Geometry.Cotangent.PathSuperposition
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.ContinuousPathIntegral
+public import AnalysisFormalization.Geometry.Cotangent.PathSuperposition
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

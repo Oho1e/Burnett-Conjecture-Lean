@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.InfraredCubicContinuity
-import AnalysisFormalization.Analysis.TransportPatches.OriginalThinC03Consumer
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.InfraredCubicContinuity
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalThinC03Consumer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4600

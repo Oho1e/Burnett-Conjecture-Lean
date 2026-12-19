@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandPartition
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockOperator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandPartition
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BlockOperator
+
+@[expose] public section
 
 /-! # Pointwise convergence of finite dyadic multiplier sums -/
 

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudeOverlap
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
-import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
-import AnalysisFormalization.Analysis.Microlocal.ComplexMeasureBorelIntegral
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudeOverlap
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumePairingLimits
+public import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
+public import AnalysisFormalization.Analysis.Microlocal.ComplexMeasureBorelIntegral
+
+@[expose] public section
 
 /-! Read an actual local angular test from the normalized ordered amplitude entries. -/
 

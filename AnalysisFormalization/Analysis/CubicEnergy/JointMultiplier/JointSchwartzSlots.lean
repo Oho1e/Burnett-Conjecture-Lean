@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSlotPartition
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSlotPartition
+
+@[expose] public section
 
 /-! # Even Schwartz windows for the three-slot partition -/
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactLimitFunctional
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactLimitFunctional
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -11,11 +15,13 @@ open AnalysisFormalization.Microlocal.SmoothAngularTests AnalysisFormalization.M
 open AnalysisFormalization.Microlocal.CompactFunctionalProducer AnalysisFormalization.Microlocal.SeparablePositive
 open scoped InnerProduct BigOperators ContDiff Topology ComplexConjugate
 
-private def baseConjugate (p : BasePolynomial × BasePolynomial) :
+def CompactSquarePositivityAux.baseConjugate (p : BasePolynomial × BasePolynomial) :
     BasePolynomial × BasePolynomial :=
   (p.1, -p.2)
 
-private def baseProduct (p q : BasePolynomial × BasePolynomial) :
+open CompactSquarePositivityAux
+
+def CompactSquarePositivityAux.baseProduct (p q : BasePolynomial × BasePolynomial) :
     BasePolynomial × BasePolynomial :=
   (MvPolynomial.X none * (p.1 * q.1) - MvPolynomial.X none * (p.2 * q.2),
    MvPolynomial.X none * (p.1 * q.2) + MvPolynomial.X none * (p.2 * q.1))
@@ -28,11 +34,11 @@ private theorem baseProduct_apply (K : BallData) (p q : BasePolynomial × BasePo
     baseSymbol K (baseProduct p q) x = baseSymbol K p x * baseSymbol K q x :=
   complexBase_mul K p q x
 
-private def angleConjugate (p : RationalPolynomial × RationalPolynomial) :
+def CompactSquarePositivityAux.angleConjugate (p : RationalPolynomial × RationalPolynomial) :
     RationalPolynomial × RationalPolynomial :=
   (p.1, -p.2)
 
-private def angleProduct (p q : RationalPolynomial × RationalPolynomial) :
+def CompactSquarePositivityAux.angleProduct (p q : RationalPolynomial × RationalPolynomial) :
     RationalPolynomial × RationalPolynomial :=
   (p.1 * q.1 - p.2 * q.2, p.1 * q.2 + p.2 * q.1)
 
@@ -54,7 +60,7 @@ private theorem angleProduct_apply (p q : RationalPolynomial × RationalPolynomi
       ((e q.1 : ℂ) + Complex.I * (e q.2 : ℂ))
   apply Complex.ext <;> simp [Complex.mul_re, Complex.mul_im]
 
-private def pairTerm (p q : TermParameters) : TermParameters :=
+def CompactSquarePositivityAux.pairTerm (p q : TermParameters) : TermParameters :=
   (baseProduct p.1 (baseConjugate q.1), angleProduct (angleConjugate q.2) p.2)
 
 /-- Cartesian list of terms for one symbol times the complex conjugate of another. -/

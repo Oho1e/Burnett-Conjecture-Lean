@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauUniformPair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixPairing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauUniformPair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5900000

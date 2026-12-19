@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionDivergence
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniVacuumAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionDivergence
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PalatiniVacuumAction
+
+@[expose] public section
 
 /-! The actual first ΓΓ variation against a compact test in the V03 coordinates. -/
 

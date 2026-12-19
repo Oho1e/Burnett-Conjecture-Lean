@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+
+@[expose] public section
 
 /-! Reflection of actual separated pairings for the real original jet. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

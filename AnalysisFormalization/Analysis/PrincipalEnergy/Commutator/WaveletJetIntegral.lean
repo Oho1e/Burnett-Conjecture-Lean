@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletSynthesisDerivative
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletCenterVariation
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
-import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletSynthesisDerivative
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletCenterVariation
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzCoordinateJet
+public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

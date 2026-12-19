@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualFourierSeriesEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualLeftFourierAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRemainderEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingWeakJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualFourierSeriesEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ActualLeftFourierAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedRemainderEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalFreezingWeakJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8900000

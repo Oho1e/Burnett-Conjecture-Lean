@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartPhysicalJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartPhysicalJetMeasure
+
+@[expose] public section
 
 /-! Push a chart's physical measure to the actual unit cotangent rays. -/
 

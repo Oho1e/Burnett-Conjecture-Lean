@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedWeakFourier
-import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedWeakFourier
+public import AnalysisFormalization.Analysis.Microlocal.SeparableSquareOperators
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1700000

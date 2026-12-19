@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.ContinuousOrientation
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.AmbientEinsteinLift
+module
+
+public import AnalysisFormalization.Geometry.Causality.ContinuousOrientation
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.AmbientEinsteinLift
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

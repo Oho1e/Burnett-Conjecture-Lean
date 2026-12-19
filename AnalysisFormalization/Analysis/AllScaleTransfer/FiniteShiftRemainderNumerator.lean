@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioTrace
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

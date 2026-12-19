@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderSemilinear
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicAlgebra
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderSemilinear
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicAlgebra
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,19 +14,21 @@ open AnalysisFormalization.Analysis.SignedFourierWindow
 open MeasureTheory Finset AnalysisFormalization.RicciSymbol
 open scoped BigOperators ContDiff ComplexConjugate ENNReal
 
-private abbrev Fields (J : Type) := J → SchwartzMap E ℂ
-private abbrev P : ℝ≥0∞ := ENNReal.ofReal 3
-private abbrev DerivativeIndices (J : Type) := (Index × J) × (Index × J)
+abbrev LowerOrderCompleteCubicAux.Fields (J : Type) := J → SchwartzMap E ℂ
+open LowerOrderCompleteCubicAux
 
-private def valueEval (x : E) : SchwartzMap E ℂ →ₗ[ℝ] ℂ where
+abbrev LowerOrderCompleteCubicAux.P : ℝ≥0∞ := ENNReal.ofReal 3
+abbrev LowerOrderCompleteCubicAux.DerivativeIndices (J : Type) := (Index × J) × (Index × J)
+
+def LowerOrderCompleteCubicAux.valueEval (x : E) : SchwartzMap E ℂ →ₗ[ℝ] ℂ where
   toFun f := f x
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
-private def derivativeLinear (a : Index) : SchwartzMap E ℂ →ₗ[ℝ] SchwartzMap E ℂ :=
+def LowerOrderCompleteCubicAux.derivativeLinear (a : Index) : SchwartzMap E ℂ →ₗ[ℝ] SchwartzMap E ℂ :=
   (LineDeriv.lineDerivOpCLM ℝ (SchwartzMap E ℂ) (EuclideanSpace.single a (1 : ℝ))).toLinearMap
 
-private def coefficientLinear {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
+def LowerOrderCompleteCubicAux.coefficientLinear {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (k : EnergyIndex J) : Fields J →ₗ[ℝ] SchwartzMap E ℂ := ∑ i, c k i • LinearMap.proj i
 
 private theorem coefficientLinear_apply {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
@@ -30,7 +36,7 @@ private theorem coefficientLinear_apply {J : Type} [Fintype J] (c : EnergyIndex 
     coefficientLinear c k u = linearEnergyCoefficient c u k := by
   simp [coefficientLinear,LinearMap.sum_apply,linearEnergyCoefficient]
 
-private def testLinear {J : Type} (m : E → ℝ)
+def LowerOrderCompleteCubicAux.testLinear {J : Type} (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (j : J) (x : E) : Fields J →ₗ[ℝ] ℂ where
   toFun w := conj (radianAction m (w j) x)
@@ -40,7 +46,7 @@ private def testLinear {J : Type} (m : E → ℝ)
     change conj (radianAction m (r • u j) x) = r • conj (radianAction m (u j) x)
     simp only [radian_action_real_smul,Pi.smul_apply,Complex.real_smul,map_mul,Complex.conj_ofReal]
 
-private def threeProduct {F : Type} [AddCommMonoid F] [Module ℝ F] (a b c : F →ₗ[ℝ] ℂ) :
+def LowerOrderCompleteCubicAux.threeProduct {F : Type} [AddCommMonoid F] [Module ℝ F] (a b c : F →ₗ[ℝ] ℂ) :
     (Fin 3 → F) →ₘₗ[ℝ] ℂ :=
   (MultilinearMap.mkPiAlgebra ℝ (Fin 3) ℂ).compLinearMap (Fin.cons a (Fin.cons b (fun _ : Fin 1 => c)))
 
@@ -51,7 +57,7 @@ private theorem threeProduct_apply {F : Type} [AddCommMonoid F] [Module ℝ F]
   simp only [threeProduct,MultilinearMap.compLinearMap_apply,MultilinearMap.mkPiAlgebra_apply,
     Fin.prod_univ_three,Fin.cons_zero,Fin.cons_one,atTwo]
 
-private def integrateComponents {F I : Type} [AddCommMonoid F] [Module ℝ F] [Fintype I]
+def LowerOrderCompleteCubicAux.integrateComponents {F I : Type} [AddCommMonoid F] [Module ℝ F] [Fintype I]
     (M : I → E → ((Fin 3 → F) →ₘₗ[ℝ] ℂ))
     (hM : ∀ i (v : Fin 3 → F), Integrable (fun x => M i x v)) :
     (Fin 3 → F) →ₘₗ[ℝ] ℂ where
@@ -67,14 +73,14 @@ private def integrateComponents {F I : Type} [AddCommMonoid F] [Module ℝ F] [F
     intro _ v j r f
     simp_rw [MultilinearMap.map_update_smul, RingHom.id_apply, integral_smul,Finset.smul_sum]
 
-private def quasiPointwise {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
+def LowerOrderCompleteCubicAux.quasiPointwise {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (k : EnergyIndex J) (x : E) : (Fin 3 → Fields J) →ₘₗ[ℝ] ℂ :=
   threeProduct ((valueEval x).comp (coefficientLinear c k))
     ((valueEval x).comp ((derivativeLinear k.1.1).comp ((derivativeLinear k.1.2).comp (LinearMap.proj k.2.2))))
     (testLinear m spectrum k.2.1 x)
 
-private theorem quasiPointwise_apply {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
+theorem LowerOrderCompleteCubicAux.quasiPointwise_apply {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (k : EnergyIndex J) (x : E) (v : Fin 3 → Fields J) :
     quasiPointwise c m spectrum k x v = linearEnergyCoefficient c (v 0) k x *
@@ -84,7 +90,7 @@ private theorem quasiPointwise_apply {J : Type} [Fintype J] (c : EnergyIndex J �
     energyPartial k.1.1 (energyPartial k.1.2 (v 1 k.2.2)) x * conj (radianAction m (v 2 k.2.1) x) = _
   rw [coefficientLinear_apply]
 
-private def quasiIntegrated {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
+def LowerOrderCompleteCubicAux.quasiIntegrated {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (hm : ∀ g : SchwartzMap E ℂ, MemLp (radianAction m g) P volume) :
     (Fin 3 → Fields J) →ₘₗ[ℝ] ℂ :=
@@ -101,14 +107,14 @@ private theorem quasiIntegrated_apply {J : Type} [Fintype J] (c : EnergyIndex J 
       quasilinearMixedPairing m (linearEnergyCoefficient c (v 0)) (v 1) (v 2) := by
   simp [quasiIntegrated,integrateComponents,quasiPointwise_apply,quasilinearMixedPairing]
 
-private def semiPointwise {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
+def LowerOrderCompleteCubicAux.semiPointwise {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (k : J) (x : E) : (Fin 3 → Fields J) →ₘₗ[ℝ] ℂ :=
   ∑ i : DerivativeIndices J, (q i.1.1 i.2.1 i.1.2 i.2.2 k : ℂ) •
     threeProduct ((valueEval x).comp ((derivativeLinear i.1.1).comp (LinearMap.proj i.1.2)))
       ((valueEval x).comp ((derivativeLinear i.2.1).comp (LinearMap.proj i.2.2))) (testLinear m spectrum k x)
 
-private theorem semiPointwise_apply {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
+theorem LowerOrderCompleteCubicAux.semiPointwise_apply {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (k : J) (x : E) (v : Fin 3 → Fields J) :
     semiPointwise q m spectrum k x v =
@@ -123,7 +129,7 @@ private theorem semiPointwise_apply {J : Type} [Fintype J] (q : Index → Index 
       energyPartial i.2.1 (v 1 i.2.2) x * conj (radianAction m (v 2 k) x)
   ring
 
-private def semiIntegrated {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
+def LowerOrderCompleteCubicAux.semiIntegrated {J : Type} [Fintype J] (q : Index → Index → J → J → J → ℝ) (m : E → ℝ)
     (spectrum : ∀ g : SchwartzMap E ℂ, Integrable (radianActionSpectrum m g))
     (K : ℝ≥0∞) (bound : ∀ g : SchwartzMap E ℂ, MemLp (radianAction m g) P volume ∧
       eLpNorm (radianAction m g) P volume ≤ K*eLpNorm (g : E → ℂ) P volume) :

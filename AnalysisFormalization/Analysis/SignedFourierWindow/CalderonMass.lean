@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonGood
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonGood
+
+@[expose] public section
 
 /-! # The total L¹ mass of the mean-zero blocks -/
 
@@ -22,6 +26,6 @@ theorem bad_blocks_total {ι : Type*} [Countable ι] (f : Space → ℂ) (hf : I
       ofReal_integral_norm_eq_lintegral_eNorm hf.integrableOn] at e_bound
     simpa using e_bound
   rw [lintegral_iUnion hm hd, ← ENNReal.tsum_mul_left]
-  exact ENNReal.tsum_le_tsum block_mass
+  exact tsum_le_tsum block_mass
 
 end AnalysisFormalization.Analysis.SignedFourierWindow

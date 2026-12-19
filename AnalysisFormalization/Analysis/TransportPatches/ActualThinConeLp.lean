@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeL2
-import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorInterpolation
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeL2
+public import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorInterpolation
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+
+@[expose] public section
 
 /-! Finite-exponent estimates for the same actual thin complement. -/
 

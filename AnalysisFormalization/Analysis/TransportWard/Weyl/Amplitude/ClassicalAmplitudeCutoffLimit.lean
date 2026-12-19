@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudePhysicalCutoff
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudePhysicalCutoff
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4900000

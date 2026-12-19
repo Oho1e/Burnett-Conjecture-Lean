@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.LocalWeakRicci
+module
+
+public import AnalysisFormalization.Analysis.LocalWeakRicci
+
+@[expose] public section
 
 set_option autoImplicit false
 

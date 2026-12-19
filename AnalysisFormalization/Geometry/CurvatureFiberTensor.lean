@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.CurvatureJetElimination
-import AnalysisFormalization.Geometry.SmoothTangentValueExtension
-import Mathlib.Topology.Algebra.Module.Multilinear.Basic
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import AnalysisFormalization.Geometry.CurvatureJetElimination
+public import AnalysisFormalization.Geometry.SmoothTangentValueExtension
+public import Mathlib.Topology.Algebra.Module.Multilinear.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 

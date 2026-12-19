@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 

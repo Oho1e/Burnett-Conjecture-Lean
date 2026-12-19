@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PatchFourierPhase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

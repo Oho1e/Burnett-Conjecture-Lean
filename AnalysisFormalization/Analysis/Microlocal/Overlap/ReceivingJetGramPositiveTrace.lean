@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTracePositive
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTracePositive
+
+@[expose] public section
 
 /-! Positivity and trace of the covariance endomorphism in the auxiliary metric. -/
 set_option autoImplicit false

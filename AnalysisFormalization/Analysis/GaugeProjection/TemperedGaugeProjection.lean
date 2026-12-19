@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSchwartzAction
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

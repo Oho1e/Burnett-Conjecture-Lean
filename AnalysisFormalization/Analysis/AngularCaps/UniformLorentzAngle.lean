@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.LorentzNullLines
-import Mathlib.Analysis.InnerProductSpace.Continuous
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.LorentzNullLines
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 500000

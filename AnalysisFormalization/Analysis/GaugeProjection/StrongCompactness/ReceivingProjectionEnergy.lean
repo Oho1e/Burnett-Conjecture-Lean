@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionEnergyPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectionEnergyPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+
+@[expose] public section
 
 /-! The actual projected energy on one receiving chart and one derivative slot. -/
 set_option autoImplicit false

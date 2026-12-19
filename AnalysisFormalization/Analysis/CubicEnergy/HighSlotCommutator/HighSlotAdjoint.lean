@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
-import Mathlib.MeasureTheory.Group.Prod
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+public import Mathlib.MeasureTheory.Group.Prod
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+
+@[expose] public section
 
 set_option autoImplicit false
 

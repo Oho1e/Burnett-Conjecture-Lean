@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularOrderMinusOneQuantization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularOrderMinusOneQuantization
+
+@[expose] public section
 
 /-! A concrete full symbol decomposition produces the exact local classical representation. -/
 

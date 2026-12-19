@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioFTC
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegralIoc
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioBounds
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveRatioFTC
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteRatioIntegralIoc
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioBounds
+
+@[expose] public section
 
 /-! # One-sided derivative estimates for the ratio remainder -/
 

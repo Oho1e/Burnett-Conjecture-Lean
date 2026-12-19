@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactKernelOrderZero
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

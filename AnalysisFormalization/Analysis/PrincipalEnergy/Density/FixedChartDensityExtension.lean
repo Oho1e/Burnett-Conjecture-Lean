@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactScalarMultiplier
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactScalarMultiplier
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7200000

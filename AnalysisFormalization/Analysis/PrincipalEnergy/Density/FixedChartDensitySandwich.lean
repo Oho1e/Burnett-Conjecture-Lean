@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensityExtension
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensityExtension
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CompactActualFourier
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7600000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualParaproduct
-import Mathlib.Topology.Algebra.InfiniteSum.Real
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualParaproduct
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

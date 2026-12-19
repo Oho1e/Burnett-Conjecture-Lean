@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerSymmetry
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalEulerPath
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerSymmetry
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalEulerPath
+
+@[expose] public section
 
 /-! The actual affine Euler derivative has the frozen `-C` coefficient on
 the second spatial jet of the variation. -/

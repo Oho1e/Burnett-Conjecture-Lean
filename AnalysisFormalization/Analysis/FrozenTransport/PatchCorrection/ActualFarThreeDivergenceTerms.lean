@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarPatchEnvelope
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ExplicitThreeDivergenceTerms
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarPatchEnvelope
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ExplicitThreeDivergenceTerms
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000
@@ -17,9 +21,11 @@ open AnalysisFormalization.Microlocal.PhysicalDensity (OrderedPair)
 open AnalysisFormalization.V11 (GaugeProfileBound)
 open scoped ContDiff ENNReal NNReal BigOperators ComplexConjugate Matrix.Norms.Elementwise
 
-private abbrev Field := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev Index := Fin 4
+abbrev ActualFarThreeDivergenceTermsAux.Field := SchwartzMap E ℂ
+open ActualFarThreeDivergenceTermsAux
+
+abbrev ActualFarThreeDivergenceTermsAux.LP2 := FirstOrderLp 2
+abbrev ActualFarThreeDivergenceTermsAux.Index := Fin 4
 
 /-- The full far operator gives all three weak divergence terms on the
 same physical low field and arbitrary Schwartz high slots. -/

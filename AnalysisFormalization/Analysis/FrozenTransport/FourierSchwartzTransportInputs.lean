@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalGlobalDefectNorm
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalGlobalDefectNorm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4200

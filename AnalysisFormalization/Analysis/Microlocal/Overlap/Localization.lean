@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import AnalysisFormalization.Geometry.ChartVolume
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import AnalysisFormalization.Geometry.ChartVolume
+public import Mathlib.Topology.Compactness.Lindelof
+
+@[expose] public section
 
 /-!
 Transport of smooth cutoffs and a countable cover by compactly nested coordinate windows.

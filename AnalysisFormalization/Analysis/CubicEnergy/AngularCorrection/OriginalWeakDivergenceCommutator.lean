@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHighAdjointFirstOrder
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularRoughCommutator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalHighAdjointFirstOrder
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularRoughCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000
@@ -37,14 +41,16 @@ private theorem inner_realSchwartzCoefficient (d : SchwartzMap E ℝ) (w : Schwa
   simp only [RCLike.inner_apply', map_mul, realSchwartzCoefficient, Complex.conj_ofReal]
   ring
 
-private abbrev Field := SchwartzMap E ℂ
-private abbrev Index := Fin 4
+abbrev OriginalWeakDivergenceCommutatorAux.Field := SchwartzMap E ℂ
+open OriginalWeakDivergenceCommutatorAux
+
+abbrev OriginalWeakDivergenceCommutatorAux.Index := Fin 4
 
 /-- The divergence-form expression `-∂ₐ(dᵃᵇ∂ᵦ)` on the Schwartz core. -/
 def schwartzDivergence (d : Index → Index → SchwartzMap E ℝ) (v : Field) : Field :=
   -(∑ a : Index, ∑ b : Index, coordinateDerivative a (realSchwartzMultiply (d a b) (coordinateDerivative b v)))
 
-private def derivativeArray (u : Field) (x : E) : PiLp 2 (fun _ : Index => ℂ) :=
+def OriginalWeakDivergenceCommutatorAux.derivativeArray (u : Field) (x : E) : PiLp 2 (fun _ : Index => ℂ) :=
   WithLp.toLp 2 (fun a => coordinateDerivative a u x)
 
 private theorem memLp_derivativeArray (p : ℝ≥0∞) (u : Field) :

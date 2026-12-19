@@ -1,9 +1,13 @@
-import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
-import AnalysisFormalization.Counterexamples.RotatingNull.RotatingTensor
-import AnalysisFormalization.Counterexamples.RotatingNull.HamiltonIdentification
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import AnalysisFormalization.Counterexamples.RotatingNull.AngularHamilton
+public import AnalysisFormalization.Counterexamples.RotatingNull.RotatingTensor
+public import AnalysisFormalization.Counterexamples.RotatingNull.HamiltonIdentification
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+
+@[expose] public section
 
 /-! # Tensor moments and transport on the interval unit phase -/
 

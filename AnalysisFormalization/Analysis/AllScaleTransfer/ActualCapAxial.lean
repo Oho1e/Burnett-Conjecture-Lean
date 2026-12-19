@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapBoxExtension
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapBoxExtension
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 

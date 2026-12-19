@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.HomogeneousReceivingBridge
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+
+@[expose] public section
 
 /-! Use the very same C01 cutoff in the actual receiving-chart derivative tests. -/
 

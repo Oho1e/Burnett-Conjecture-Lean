@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.Rosen.TestClass
-import AnalysisFormalization.Geometry.InverseField
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.TestClass
+public import AnalysisFormalization.Geometry.InverseField
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+
+@[expose] public section
 
 /-! # Transport and local moments for weighted null graphs -/
 

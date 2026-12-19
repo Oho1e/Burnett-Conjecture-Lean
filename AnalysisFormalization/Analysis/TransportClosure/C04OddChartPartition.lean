@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.HamiltonCosphereIntegrability
-import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.HamiltonCosphereIntegrability
+public import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+
+@[expose] public section
 
 /-! A finite smooth base partition turns the same-measure chartwise odd
 transport identities into the global C04 identity. -/

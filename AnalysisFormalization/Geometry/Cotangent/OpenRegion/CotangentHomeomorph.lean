@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Cotangent
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Cotangent
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000
@@ -21,10 +25,12 @@ def cotangentOver (U : Opens M) : Set (CotangentBundle M) := (fun p => p.1) ⁻�
 theorem isOpen_cotangentOver (U : Opens M) : IsOpen (cotangentOver U) :=
   U.isOpen.preimage continuous_cotangent_projection
 
-private def cotangentOpenLift (U : Opens M) (p : cotangentOver U) : CotangentBundle U :=
+def CotangentHomeomorphAux.cotangentOpenLift (U : Opens M) (p : cotangentOver U) : CotangentBundle U :=
   ⟨⟨p.val.1, p.property⟩, p.val.2⟩
 
-private theorem continuous_cotangentOpenLift (U : Opens M) : Continuous (cotangentOpenLift U) := by
+open CotangentHomeomorphAux
+
+theorem CotangentHomeomorphAux.continuous_cotangentOpenLift (U : Opens M) : Continuous (cotangentOpenLift U) := by
   apply continuous_iff_continuousAt.mpr
   intro p
   let c : U := ⟨p.val.1, p.property⟩

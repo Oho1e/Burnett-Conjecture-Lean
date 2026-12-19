@@ -1,5 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.NullTrajectoryContinuation
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.NullTrajectoryContinuation
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+public import Mathlib.Analysis.ODE.ExistUnique
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -351,10 +356,12 @@ variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M]
 abbrev PuncturedNullCotangent (g : Field (M := M)) (hn : IsNondegenerate g) :=
   {p : CotangentBundle M // p ∈ puncturedCotangent ∧ dualEnergy g hn p = 0}
 
-private noncomputable def chosenMaximalNullTrajectory (g : Field (M := M)) (hg : IsSmooth g)
+noncomputable def CauchyCrossingEnergyAux.chosenMaximalNullTrajectory (g : Field (M := M)) (hg : IsSmooth g)
     (hn : IsNondegenerate g) (hs : IsSymmetric g) (z : PuncturedNullCotangent g hn) :
     CanonicalTrajectory g z.val :=
   Classical.choose (exists_maximal_null_canonicalTrajectory g hg hn hs z.val z.property.1 z.property.2)
+
+open CauchyCrossingEnergyAux
 
 private theorem chosenMaximalNullTrajectory_spec (g : Field (M := M)) (hg : IsSmooth g)
     (hn : IsNondegenerate g) (hs : IsSymmetric g) (z : PuncturedNullCotangent g hn) :
@@ -363,7 +370,7 @@ private theorem chosenMaximalNullTrajectory_spec (g : Field (M := M)) (hg : IsSm
     ∀ t ∈ A.domain, A.curve t ∈ puncturedCotangent ∧ dualEnergy g hn (A.curve t) = 0 :=
   Classical.choose_spec (exists_maximal_null_canonicalTrajectory g hg hn hs z.val z.property.1 z.property.2)
 
-private theorem chosenMaximalNullTrajectory_uniqueCrossing (g : Field (M := M)) (hg : IsSmooth g)
+theorem CauchyCrossingEnergyAux.chosenMaximalNullTrajectory_uniqueCrossing (g : Field (M := M)) (hg : IsSmooth g)
     (hn : IsNondegenerate g) (hs : IsSymmetric g) (hL : HasLorentzSignature g)
     (S : Set M) (hC : RegularCauchySliceProperty g S) (z : PuncturedNullCotangent g hn) :
     let A := chosenMaximalNullTrajectory g hg hn hs z
@@ -438,6 +445,8 @@ theorem globalCrossingEnergy_eq_crossingEnergy (r : Metric (M := M))
 end AnalysisFormalization.Geometry.CotangentHamiltonCrossingEnergy
 
 namespace AnalysisFormalization.Geometry.CotangentHamiltonCrossingEnergy
+
+open CauchyCrossingEnergyAux
 
 open Set Filter
 open scoped Topology Manifold ContDiff

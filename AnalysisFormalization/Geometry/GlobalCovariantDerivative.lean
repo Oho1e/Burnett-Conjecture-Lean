@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ChartConnectionNaturality
-import AnalysisFormalization.Geometry.SmoothMetricConnection
+module
+
+public import AnalysisFormalization.Geometry.ChartConnectionNaturality
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+
+@[expose] public section
 
 /-!
 # A global derivative from genuine preferred-chart affine operators

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SummedFourierAction
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2650000

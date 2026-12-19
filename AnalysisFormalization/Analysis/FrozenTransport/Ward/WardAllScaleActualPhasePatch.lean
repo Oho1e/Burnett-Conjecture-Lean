@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
-import AnalysisFormalization.Analysis.FrozenTransport.UniformThinCubicPatch
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualLowFields
+public import AnalysisFormalization.Analysis.FrozenTransport.UniformThinCubicPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalCubicPatchNorms
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

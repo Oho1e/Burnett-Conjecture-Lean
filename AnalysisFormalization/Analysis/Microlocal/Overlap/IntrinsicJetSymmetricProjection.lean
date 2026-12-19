@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicSymmetricJet
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicSymmetricJet
+
+@[expose] public section
 
 /-! Orthogonal symmetric restriction of the original ordered jet operator. -/
 set_option autoImplicit false

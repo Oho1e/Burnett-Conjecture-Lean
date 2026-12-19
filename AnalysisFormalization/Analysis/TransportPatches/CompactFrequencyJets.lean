@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+
+@[expose] public section
 
 /-! Bounds on the actual frequency derivatives of a compact family of symbols. -/
 set_option autoImplicit false

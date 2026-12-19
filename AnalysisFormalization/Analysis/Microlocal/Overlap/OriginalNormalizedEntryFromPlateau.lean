@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauEntryMeasures
-import AnalysisFormalization.Analysis.Microlocal.Overlap.InverseEntryToVector
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientPlateauEntryMeasures
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.InverseEntryToVector
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+
+@[expose] public section
 
 /-! Consume the original-sequence overlap theorem as an ordered measure identity. -/
 

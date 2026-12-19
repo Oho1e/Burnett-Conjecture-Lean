@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalTestRecovery
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalTestRecovery
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

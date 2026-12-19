@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhaseInclusion
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffWeightedEntry
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalMatchingCutoffEntryMeasures
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SubsequenceRefinement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchPhaseInclusion
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffWeightedEntry
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalMatchingCutoffEntryMeasures
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SubsequenceRefinement
+
+@[expose] public section
 
 /-!
 # Ambient entry measures on a common cutoff patch

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+public import Mathlib.Topology.Compactness.Lindelof
+
+@[expose] public section
 
 /-! Countably many compact preferred-chart windows cover the base by open
 sets on which the cutoff reweighting is bounded. -/

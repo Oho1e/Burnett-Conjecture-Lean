@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.SharedInfraredAngularMatrix
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideOrderedSymbols
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.SharedInfraredAngularMatrix
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideOrderedSymbols
+
+@[expose] public section
 
 /-! The two concrete frozen wide errors acting on the one original projected field. -/
 
@@ -19,8 +23,10 @@ open AnalysisFormalization.P01 (principalGaugeProjectionMatrix regularizedProjec
   regularizedGaugeProjectionSymbol gaugeProjectionInfrared gaugeProjectionSymbol_scale)
 open scoped BigOperators ContDiff Matrix
 
-private def orderedBasis (j : OrderedPair) : ScreenMatrix :=
+def ActualWideInfraredMultipliersAux.orderedBasis (j : OrderedPair) : ScreenMatrix :=
   fun i k => if i = j.1 ∧ k = j.2 then 1 else 0
+
+open ActualWideInfraredMultipliersAux
 
 /-- The compact-family wide construction provides smoothness for these
 same cutoffs and ordered screen entries. -/

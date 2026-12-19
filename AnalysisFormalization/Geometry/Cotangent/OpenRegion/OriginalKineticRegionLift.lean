@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalKineticAssembly
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.GloballyHyperbolicLift
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalKineticAssembly
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.GloballyHyperbolicLift
+
+@[expose] public section
 
 set_option autoImplicit false
 

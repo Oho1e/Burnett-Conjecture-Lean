@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SkewDerivativePlacement
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SkewDerivativePlacement
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

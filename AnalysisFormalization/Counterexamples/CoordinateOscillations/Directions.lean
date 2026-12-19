@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.Cone
-import AnalysisFormalization.Counterexamples.CoordinateOscillations.WeakLimit
+module
+
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.Cone
+public import AnalysisFormalization.Counterexamples.CoordinateOscillations.WeakLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -29,7 +33,8 @@ theorem coeff_bound (n : ℕ) (i : Fin 6) : |coeff n i| ≤ 2 := by
     inv_le_one_of_one_le₀ (one_le_exp (Nat.cast_nonneg n))
   have hc : 0 ≤ (n : ℝ)⁻¹ := by positivity
   have hd : 0 ≤ (exp n)⁻¹ := by positivity
-  fin_cases i <;> norm_num [coeff, abs_le] <;> constructor! <;> linarith
+  fin_cases i <;> norm_num [coeff, abs_le]
+  all_goals first | linarith | constructor <;> linarith
 
 theorem rate_limit (i : Fin 6) : Tendsto (fun n => rate n i) atTop atTop := by
   have hn := tendsto_natCast_atTop_atTop (R := ℝ)

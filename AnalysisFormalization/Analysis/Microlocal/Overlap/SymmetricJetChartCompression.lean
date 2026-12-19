@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderCutoffCommutator
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FirstOrderCutoffCommutator
+
+@[expose] public section
 
 /-! Actual linear chart lifts of compact smooth symmetric jet sections. -/
 set_option autoImplicit false

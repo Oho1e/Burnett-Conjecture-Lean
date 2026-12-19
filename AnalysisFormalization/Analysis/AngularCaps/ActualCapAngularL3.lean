@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapAngularCube
-import AnalysisFormalization.Analysis.AngularCaps.CapAngularL2
-import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapAngularCube
+public import AnalysisFormalization.Analysis.AngularCaps.CapAngularL2
+public import AnalysisFormalization.Analysis.AngularCaps.CapMultiplierLp
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

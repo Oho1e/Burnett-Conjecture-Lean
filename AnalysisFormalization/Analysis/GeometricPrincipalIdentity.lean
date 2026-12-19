@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.VacuumWeakRicci
+module
+
+public import AnalysisFormalization.Analysis.VacuumWeakRicci
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WeakBoundForm
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WeakBoundForm
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

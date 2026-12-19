@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualThinCubicReplacement
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualThinCubicReplacement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5600

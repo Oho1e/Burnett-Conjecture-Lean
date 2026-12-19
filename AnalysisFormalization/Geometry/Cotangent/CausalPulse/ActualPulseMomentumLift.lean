@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFirstIntegral
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFirstIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

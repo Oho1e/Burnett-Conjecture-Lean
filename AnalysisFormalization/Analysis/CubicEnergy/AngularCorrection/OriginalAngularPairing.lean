@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.OriginalAngularExpansion
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.OriginalAngularExpansion
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 9000000

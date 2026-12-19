@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.PerturbationJet
-import AnalysisFormalization.Geometry.InverseSequence
-import AnalysisFormalization.Geometry.BackgroundConnection
+module
+
+public import AnalysisFormalization.Geometry.PerturbationJet
+public import AnalysisFormalization.Geometry.InverseSequence
+public import AnalysisFormalization.Geometry.BackgroundConnection
+
+@[expose] public section
 
 /-! # Uniform connection error from coordinate first-jet bounds -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Fourier.SharpProjection
-import AnalysisFormalization.Analysis.Cubic.OffNullCompactGradient
-import AnalysisFormalization.Analysis.Cubic.OffNullGradientBridge
+module
+
+public import AnalysisFormalization.Analysis.Fourier.SharpProjection
+public import AnalysisFormalization.Analysis.Cubic.OffNullCompactGradient
+public import AnalysisFormalization.Analysis.Cubic.OffNullGradientBridge
+
+@[expose] public section
 
 /-! # Strong L² convergence for fixed off-cone Fourier multipliers -/
 

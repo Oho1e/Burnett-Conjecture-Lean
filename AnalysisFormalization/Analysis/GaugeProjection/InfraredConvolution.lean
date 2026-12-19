@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionLp
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000
@@ -17,10 +21,12 @@ open scoped FourierTransform ContDiff Topology
 
 private theorem tau_pos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def projectionLowSymbol (ν : E) : ℂ :=
+def InfraredConvolutionAux.projectionLowSymbol (ν : E) : ℂ :=
   ((1 - gaugeProjectionInfrared (tau * ‖ν‖) : ℝ) : ℂ)
 
-private theorem projectionLowSymbol_smooth : ContDiff ℝ ∞ projectionLowSymbol := by
+open InfraredConvolutionAux
+
+theorem InfraredConvolutionAux.projectionLowSymbol_smooth : ContDiff ℝ ∞ projectionLowSymbol := by
   rw [contDiff_iff_contDiffAt]
   intro ν
   by_cases hν : ν = 0
@@ -35,7 +41,7 @@ private theorem projectionLowSymbol_smooth : ContDiff ℝ ∞ projectionLowSymbo
       (contDiffAt_const.sub <| gaugeProjectionInfrared_contDiff.contDiffAt.comp ν <|
         contDiffAt_const.mul (contDiffAt_id.norm ℝ hν))
 
-private theorem projectionLowSymbol_compact : HasCompactSupport projectionLowSymbol := by
+theorem InfraredConvolutionAux.projectionLowSymbol_compact : HasCompactSupport projectionLowSymbol := by
   have hsupport : Function.support projectionLowSymbol ⊆ Metric.closedBall (0 : E) (2 / tau) := by
     intro ν hν
     by_contra h

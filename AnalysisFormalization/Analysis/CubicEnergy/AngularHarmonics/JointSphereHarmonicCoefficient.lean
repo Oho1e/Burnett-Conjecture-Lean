@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicParameterCoefficient
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicParameterCoefficient
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7800000
@@ -28,10 +32,12 @@ def jointSphereHarmonicCoefficient (F : E × RotationSpace → ℝ) (i : SphereH
 def jointAngularParameterDerivative (v : E) (F : E × RotationSpace → ℝ) (q : E × RotationSpace) : ℝ :=
   fderiv ℝ F q (v, 0)
 
-private def jointCoefficientDerivativeIntegrand (F : E × RotationSpace → ℝ)
+def JointSphereHarmonicCoefficientAux.jointCoefficientDerivativeIntegrand (F : E × RotationSpace → ℝ)
     (i : SphereHarmonicIndex) (p : E) (x : RoundSphere3) : E →L[ℝ] ℝ :=
   sphereHarmonicFamily i x •
     ((fderiv ℝ F (p, x)).comp (ContinuousLinearMap.inl ℝ E RotationSpace))
+
+open JointSphereHarmonicCoefficientAux
 
 omit [NormedSpace ℝ E] in
 private theorem jointAngular_fixed_angle_continuous (F : E × RotationSpace → ℝ)

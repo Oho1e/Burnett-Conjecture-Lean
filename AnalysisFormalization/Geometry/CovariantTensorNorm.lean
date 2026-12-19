@@ -1,9 +1,13 @@
-import AnalysisFormalization.Geometry.GramCoordinateBound
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.LinearAlgebra.Matrix.Kronecker
-import Mathlib.LinearAlgebra.Matrix.Vec
+module
+
+public import AnalysisFormalization.Geometry.GramCoordinateBound
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import Mathlib.LinearAlgebra.Matrix.Vec
+
+@[expose] public section
 
 /-! # Gram norms and coordinate control for covariant tensors -/
 
@@ -184,7 +188,7 @@ private theorem exists_pos_diagonal_bound {X : Type*} [TopologicalSpace X]
   calc
     R x i i ≤ |R x i i| := le_abs_self _
     _ = ‖R x i i‖ := (Real.norm_eq_abs _).symm
-    _ ≤ ‖fun i => R x i i‖ := norm_le_pi_norm _ i
+    _ ≤ ‖fun i => R x i i‖ := norm_le_pi_norm (fun j => R x j j) i
     _ ≤ M := bound _ (Set.mem_image_of_mem _ hx)
 
 theorem exists_uniform_norm3_control {X : Type*} [TopologicalSpace X]

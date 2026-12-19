@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCompleteness
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicCompleteness
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

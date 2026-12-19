@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.LaplacianRadialPowers
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHomogeneousMonomialBasis
-import Mathlib.LinearAlgebra.Dimension.Constructions
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.LaplacianRadialPowers
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHomogeneousMonomialBasis
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5200000
@@ -11,10 +15,12 @@ namespace AnalysisFormalization.A06
 
 open MvPolynomial
 
-private def radiusSquaredMulLinear : SpherePolynomial →ₗ[ℝ] SpherePolynomial where
+def SphereFischerDecompositionAux.radiusSquaredMulLinear : SpherePolynomial →ₗ[ℝ] SpherePolynomial where
   toFun P := radiusSquared * P
   map_add' P Q := mul_add radiusSquared P Q
   map_smul' a P := mul_smul_comm a radiusSquared P
+
+open SphereFischerDecompositionAux
 
 /-- Multiplication by the actual radius square raises the homogeneous degree by two. -/
 def homogeneousRadiusSquaredMul (d : ℕ) : SphereHomogeneous d →ₗ[ℝ] SphereHomogeneous (d+2) :=
@@ -60,11 +66,11 @@ private theorem homogeneousPolynomialLaplacian_harmonic (d : ℕ) (H : sphereHar
   change polynomialLaplacian ((H : SphereHomogeneous (d+2)) : SpherePolynomial) = 0
   exact mem_sphereHarmonicSubmodule_iff.mp H.property
 
-private def fischerSum (d : ℕ) :
+def SphereFischerDecompositionAux.fischerSum (d : ℕ) :
     (sphereHarmonicSubmodule (d+2) × SphereHomogeneous d) →ₗ[ℝ] SphereHomogeneous (d+2) :=
   (sphereHarmonicSubmodule (d+2)).subtype.coprod (homogeneousRadiusSquaredMul d)
 
-private theorem fischerSum_injective (d : ℕ) : Function.Injective (fischerSum d) := by
+theorem SphereFischerDecompositionAux.fischerSum_injective (d : ℕ) : Function.Injective (fischerSum d) := by
   intro P Q eq
   have lap := congrArg (homogeneousPolynomialLaplacian d) eq
   change homogeneousPolynomialLaplacian d ((P.1 : SphereHomogeneous (d+2)) +
@@ -80,7 +86,7 @@ private theorem fischerSum_injective (d : ℕ) : Function.Injective (fischerSum 
   rw [radial] at eq
   exact add_right_cancel eq
 
-private theorem fischerSum_surjective (d : ℕ) : Function.Surjective (fischerSum d) := by
+theorem SphereFischerDecompositionAux.fischerSum_surjective (d : ℕ) : Function.Surjective (fischerSum d) := by
   intro P
   obtain ⟨Q,eq⟩ := radiusSquaredLaplacian_surjective d (homogeneousPolynomialLaplacian d P)
   have harmonic : P - homogeneousRadiusSquaredMul d Q ∈ sphereHarmonicSubmodule (d+2) := by

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedPairings
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCutoffDerivativeWeakZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMixedPairings
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectOriginalGradient
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedCutoffDerivativeWeakZero
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

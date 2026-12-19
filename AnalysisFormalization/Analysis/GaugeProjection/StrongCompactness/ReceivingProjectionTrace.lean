@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingProjectionEnergy
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedEnergyZero
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingProjectionEnergy
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ProjectedEnergyZero
+
+@[expose] public section
 
 /-! The full projected energy detects the covariance over the actual cutoff locus. -/
 set_option autoImplicit false

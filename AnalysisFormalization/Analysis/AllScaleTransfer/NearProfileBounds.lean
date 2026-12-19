@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ParabolicChartBounds
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereCutoffJets
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearComparableProfileBinding
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileBinding
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ParabolicChartBounds
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereCutoffJets
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearComparableProfileBinding
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowProfileBinding
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

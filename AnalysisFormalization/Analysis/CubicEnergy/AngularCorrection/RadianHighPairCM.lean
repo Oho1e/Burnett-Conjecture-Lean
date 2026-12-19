@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateQuotientCMCore
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CoordinateQuotientCMCore
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000
@@ -14,7 +18,7 @@ open AnalysisFormalization.A02.FrequencySplit (E Joint Freq8 splitFreq radianFou
 open AnalysisFormalization.A06 (radianHighPair radianHighPairWeight radianFourier_conj_neg)
 open scoped ComplexConjugate ContDiff ENNReal FourierTransform
 
-private def conjugateSchwartzTest (w : SchwartzMap E ℂ) : SchwartzMap E ℂ where
+def RadianHighPairCMAux.conjugateSchwartzTest (w : SchwartzMap E ℂ) : SchwartzMap E ℂ where
   toFun := Complex.conjLIE ∘ (w : E → ℂ)
   smooth' := Complex.conjCLE.contDiff.comp w.smooth'
   decay' k n := by
@@ -22,6 +26,8 @@ private def conjugateSchwartzTest (w : SchwartzMap E ℂ) : SchwartzMap E ℂ wh
     refine ⟨D, fun x => ?_⟩
     rw [Complex.conjLIE.norm_iteratedFDeriv_comp_left]
     exact hD x
+
+open RadianHighPairCMAux
 
 private theorem conjugateSchwartzTest_eLpNorm (w : SchwartzMap E ℂ) (q : ℝ≥0∞) :
     eLpNorm (conjugateSchwartzTest w : E → ℂ) q volume =

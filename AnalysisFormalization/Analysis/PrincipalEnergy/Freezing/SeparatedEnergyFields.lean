@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CoefficientGradientLp
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewCoordinateL3
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewCommutatorL32
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CoefficientGradientLp
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewCoordinateL3
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SeparatedSkewCommutatorL32
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 600000

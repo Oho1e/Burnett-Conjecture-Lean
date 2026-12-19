@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.AmbientPolynomialLaplacian
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.AmbientPolynomialLaplacian
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7200000

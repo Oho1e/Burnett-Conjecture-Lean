@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzGradientNorm
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzGradientNorm
+
+@[expose] public section
 
 set_option autoImplicit false
 

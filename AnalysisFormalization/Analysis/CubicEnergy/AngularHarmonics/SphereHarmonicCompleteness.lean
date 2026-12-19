@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicOrthogonality
-import Mathlib.Topology.ContinuousMap.StoneWeierstrass
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.Analysis.InnerProductSpace.l2Space
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicOrthogonality
+public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

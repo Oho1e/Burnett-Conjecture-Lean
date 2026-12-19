@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
-import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
+module
+
+public import AnalysisFormalization.Geometry.AuxiliaryAdmissibility
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeakInputs
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedWeylGradientInput
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricSegment
+public import AnalysisFormalization.Analysis.TransportPatches.PatchLpInput
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.IndependentFarCutoffs
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.IndependentFarCutoffs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

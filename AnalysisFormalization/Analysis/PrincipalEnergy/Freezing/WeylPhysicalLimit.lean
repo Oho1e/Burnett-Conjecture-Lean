@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylPhysicalKernel
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.WeylPhysicalKernel
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2600000
@@ -96,7 +100,7 @@ theorem separated_radian_quantization_tendsto (σ : ℝ) (bₙ : ℕ → E → �
     (fun n => Eventually.of_forall (gB n))
     (Eventually.of_forall fun η => tendsto_const_nhds.mul (inner η))
 
-private theorem normalized_radial_cutoff_compact (b : E → ℝ) (n : ℕ) :
+theorem WeylPhysicalLimitAux.normalized_radial_cutoff_compact (b : E → ℝ) (n : ℕ) :
     HasCompactSupport (fun ξ : E => ((mikhlinBall (((n : ℝ)+1)⁻¹ • ξ) * b (tau • ξ) : ℝ) : ℂ)) := by
   apply HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) (2 * ((n : ℝ)+1)))
   intro ξ hx
@@ -107,6 +111,8 @@ private theorem normalized_radial_cutoff_compact (b : E → ℝ) (n : ℕ) :
     rw [dist_zero_right, norm_smul, Real.norm_of_nonneg (by positivity), ← div_eq_inv_mul]
     exact (le_div_iff₀ (by positivity)).mpr h.le
   exact hx (by simp only [mikhlinBall.zero_of_le_dist far, zero_mul, Complex.ofReal_zero])
+
+open WeylPhysicalLimitAux
 
 /-- The smooth symbol is exhausted by explicit normalized frequency cutoffs. -/
 def normalizedRadianCutoffProfile (b : E → ℝ) (hb : ContDiff ℝ ∞ b) (n : ℕ) : SchwartzMap E ℂ := by

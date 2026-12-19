@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.RiemannianVolume
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+module
+
+public import AnalysisFormalization.Geometry.RiemannianVolume
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+
+@[expose] public section
 
 /-!
 # Coordinate volume under actual chart changes

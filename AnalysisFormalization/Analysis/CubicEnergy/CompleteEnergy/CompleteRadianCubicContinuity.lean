@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompactFrequencyRegularization
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
-import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompactFrequencyRegularization
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
+public import AnalysisFormalization.Analysis.Fourier.FixedInfraredSchwartz
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

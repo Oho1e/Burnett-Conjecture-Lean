@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseEnergy
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseEnergy
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! Identify the actual projected measure using scalar compact tests. -/
 set_option autoImplicit false

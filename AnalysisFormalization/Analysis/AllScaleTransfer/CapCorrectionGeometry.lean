@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapAxialChartBudget
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapSignedBoxes
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapAxialChartBudget
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapSignedBoxes
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedAnnularCutoff
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

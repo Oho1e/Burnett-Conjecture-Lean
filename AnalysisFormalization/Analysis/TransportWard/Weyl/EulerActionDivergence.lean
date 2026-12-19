@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionVariation
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionVariation
+
+@[expose] public section
 
 /-! Ordinary integration-by-parts identity for the same coordinate Euler expression. -/
 
@@ -40,9 +44,11 @@ private theorem contDiffOn_coordinateMetricFirstJet {ι : Type*} [Fintype ι]
   let π : (ι → ℝ) →L[ℝ] ℝ := ContinuousLinearMap.proj t.2
   exact π.contDiff.comp_contDiffOn hDir
 
-private def eulerFluxTerm {ι : Type*} [Fintype ι] (S : ι → Mat)
+def EulerActionDivergenceAux.eulerFluxTerm {ι : Type*} [Fintype ι] (S : ι → Mat)
     (g : E → ι → ℝ) (a : Index) (i : ι) (t : ActionSlot ι) (y : E) : ℝ :=
   metricActionCoefficient S (a, i) t (assembleMetricComponents S (g y)) * coordinateMetricFirstJet g y t
+
+open EulerActionDivergenceAux
 
 /-- Boundary flux of the first ΓΓ variation with the actual scalar field test. -/
 def eulerVariationBoundaryVector {ι : Type*} [Fintype ι] (S : ι → Mat) (g h : E → ι → ℝ)

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialProfilesSchwartz
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModeFourierMoment
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialProfilesSchwartz
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

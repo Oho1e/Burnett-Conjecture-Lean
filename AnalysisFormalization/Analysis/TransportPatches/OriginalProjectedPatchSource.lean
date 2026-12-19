@@ -1,11 +1,15 @@
-import AnalysisFormalization.Analysis.TransportPatches.ProjectedDivergenceScale
-import AnalysisFormalization.Analysis.TransportPatches.ExtendedPatchDivergenceCoefficient
-import AnalysisFormalization.Analysis.TransportPatches.OriginalPatchCoefficientBounds
-import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionSchwartz
-import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
-import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
-import AnalysisFormalization.Analysis.TransportPatches.CubicPatchProductRule
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartSourceBound
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ProjectedDivergenceScale
+public import AnalysisFormalization.Analysis.TransportPatches.ExtendedPatchDivergenceCoefficient
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalPatchCoefficientBounds
+public import AnalysisFormalization.Analysis.TransportPatches.PatchCorrectionSchwartz
+public import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPatchProductRule
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedChartSourceBound
+
+@[expose] public section
 
 /-! Application of the scale bound to the actual original vacuum fields
 on the same cubic patches. No coefficient extension is supplied as data. -/

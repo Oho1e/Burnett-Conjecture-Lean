@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Calculus.ContDiff.Defs
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-! # Difference estimates for smooth homogeneous angular symbols -/
 
@@ -18,6 +22,7 @@ variable {V : Type*} [NormedAddCommGroup V] [NormedSpace ℝ V] [FiniteDimension
 def DegreeZero (m : V → ℂ) : Prop :=
   ∀ (r : ℝ), 0 < r → ∀ x, m (r • x) = m x
 
+omit [FiniteDimensional ℝ V] in
 private theorem norm_unit_rescale (y : V) (hy : y ≠ 0) : ‖‖y‖⁻¹ • y‖ = 1 := by
   rw [norm_smul, Real.norm_of_nonneg (inv_nonneg.mpr (norm_nonneg y))]
   exact inv_mul_cancel₀ (norm_ne_zero_iff.mpr hy)

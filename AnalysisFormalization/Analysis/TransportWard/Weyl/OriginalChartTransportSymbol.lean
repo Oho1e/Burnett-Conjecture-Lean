@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
-import AnalysisFormalization.Analysis.TransportClosure.C04OddChartPartition
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.C04HamiltonChartRegularity
+public import AnalysisFormalization.Analysis.TransportClosure.C04OddChartPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

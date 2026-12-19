@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalDistribution
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalDistribution
+
+@[expose] public section
 
 /-! # The integrated distribution estimate for bounded inputs -/
 

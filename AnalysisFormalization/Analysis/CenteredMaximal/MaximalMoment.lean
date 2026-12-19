@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLayerBound
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLayerBound
+
+@[expose] public section
 
 /-! # The strong power bound for bounded inputs -/
 

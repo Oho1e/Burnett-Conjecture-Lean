@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.PhysicalDifferences
-import AnalysisFormalization.Analysis.SignedFourierWindow.DyadicDifferences
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.PhysicalDifferences
+public import AnalysisFormalization.Analysis.SignedFourierWindow.DyadicDifferences
+
+@[expose] public section
 
 /-! # The integral Hörmander bound for finitely many annular windows -/
 

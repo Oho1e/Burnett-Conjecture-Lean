@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartAngularSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartAngularSymbol
+
+@[expose] public section
 
 /-!
 # Smoothness of the infrared correction

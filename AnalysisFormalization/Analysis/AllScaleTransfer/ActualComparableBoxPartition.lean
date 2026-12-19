@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FixedShiftRadianBoxTransfer
-import AnalysisFormalization.Analysis.AllScaleTransfer.ComparableIntegerRadialShifts
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FixedShiftRadianBoxTransfer
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ComparableIntegerRadialShifts
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000
@@ -13,7 +17,7 @@ open AnalysisFormalization.A02.FrequencySplit
 open AnalysisFormalization.Analysis.CapFourier AnalysisFormalization.Analysis.ProjectiveNullCaps
 open scoped ContDiff
 
-private theorem thirdProfile_hasCompactSupport (a b : ℝ) (ha : 0 < a) (hab : a ≤ b) :
+theorem ActualComparableBoxPartitionAux.thirdProfile_hasCompactSupport (a b : ℝ) (ha : 0 < a) (hab : a ≤ b) :
     HasCompactSupport (fun z : E => (comparableThirdCutoff a b 1 z : ℂ)) := by
   refine HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) (2 * b)) ?_
   intro z hz
@@ -22,6 +26,8 @@ private theorem thirdProfile_hasCompactSupport (a b : ℝ) (ha : 0 < a) (hab : a
     exact hz (by simp only [h, Complex.ofReal_zero])
   have closedBand := (comparableThirdCutoff_smooth_support ha hab zero_lt_one).2 (subset_tsupport _ active)
   simpa only [mem_closedBall, dist_zero_right, mul_one] using closedBand.2
+
+open ActualComparableBoxPartitionAux
 
 /-- The third-slot cutoff at unit scale, as a Schwartz profile. -/
 def comparableThirdSchwartzProfile (a b : ℝ) (ha : 0 < a) (hab : a ≤ b) : SchwartzMap E ℂ :=
@@ -38,10 +44,10 @@ theorem comparableThirdSchwartzProfile_scaled (a b : ℝ) (ha : 0 < a) (hab : a 
   simp only [comparableThirdCutoff, mul_one]
   rw [scaled b, scaled (a / 2), show a / 2 * r = a * r / 2 by ring]
 
-private theorem comparableLower_pos (κ L U : ℝ) (hκ : 0 < κ) (hL : 0 < L) (hU : 0 < U) :
+theorem ActualComparableBoxPartitionAux.comparableLower_pos (κ L U : ℝ) (hκ : 0 < κ) (hL : 0 < L) (hU : 0 < U) :
     0 < comparableRadialLower κ L U := lt_min (by norm_num) (by positivity)
 
-private theorem comparableLower_le_upper (κ L U : ℝ) :
+theorem ActualComparableBoxPartitionAux.comparableLower_le_upper (κ L U : ℝ) :
     comparableRadialLower κ L U ≤ comparableRadialUpper κ L U :=
   (min_le_left _ _).trans ((show (1 / 2 : ℝ) ≤ 2 by norm_num).trans (le_max_left _ _))
 

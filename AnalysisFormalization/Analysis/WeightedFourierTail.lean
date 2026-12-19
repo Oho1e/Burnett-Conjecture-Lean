@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.LocalHminusFourier
+module
+
+public import AnalysisFormalization.Analysis.LocalHminusFourier
+
+@[expose] public section
 
 /-!
 # WeightedFourierTail

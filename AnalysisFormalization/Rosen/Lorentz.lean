@@ -1,5 +1,9 @@
-import AnalysisFormalization.Rosen.Geometry
-import AnalysisFormalization.Rosen.Screen
+module
+
+public import AnalysisFormalization.Rosen.Geometry
+public import AnalysisFormalization.Rosen.Screen
+
+@[expose] public section
 
 /-! # Lorentz signature and a smooth timelike direction -/
 

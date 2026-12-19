@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauFrequency
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichBaseIntegrand
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauFrequency
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichBaseIntegrand
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.SignedRadianGapSeries
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SignedRadianGapSeries
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

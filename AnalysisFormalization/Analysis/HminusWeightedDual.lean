@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.H1FourierEnergy
+module
+
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+
+@[expose] public section
 
 /-! # A Fourier-weighted bound for the dual of the test graph -/
 

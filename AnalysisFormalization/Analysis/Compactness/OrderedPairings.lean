@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Compactness.CountableTests
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.Compactness.CountableTests
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 set_option autoImplicit false
 

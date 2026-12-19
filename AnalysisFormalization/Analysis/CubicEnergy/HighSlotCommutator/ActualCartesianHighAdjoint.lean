@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotAngularJets
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CartesianHighSlotAngularJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

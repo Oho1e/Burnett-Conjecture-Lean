@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactHighAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LocalOscillationRamp
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactHighAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.BumpScale
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

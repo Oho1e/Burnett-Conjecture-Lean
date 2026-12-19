@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Projection
-import AnalysisFormalization.Analysis.FrozenScreen.Directions
-import Mathlib.Data.Real.Sqrt
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Projection
+public import AnalysisFormalization.Analysis.FrozenScreen.Directions
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.TensorFrame
-import Mathlib.LinearAlgebra.BilinearForm.Properties
+module
+
+public import AnalysisFormalization.Algebra.TensorFrame
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+
+@[expose] public section
 
 /-! # Coordinates and index raising for a bilinear form
 

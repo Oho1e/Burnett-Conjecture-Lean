@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.AuxiliaryPhysicalBound
-import AnalysisFormalization.Analysis.PositiveDensity
+module
+
+public import AnalysisFormalization.Geometry.AuxiliaryPhysicalBound
+public import AnalysisFormalization.Analysis.PositiveDensity
+
+@[expose] public section
 
 /-! # Coordinate volume from a locally positive definite metric -/
 
@@ -108,7 +112,7 @@ theorem metricConnectionError_uniform_and_LInfinity
         atTop (𝓝 0) :=
   AuxiliaryPhysicalBound.metricConnectionError_uniform_and_LInfinity_of_local_physical_bounds
     (metricMeasure r) U K hU hKU hK
-    (fun V hV hVU hne => (metricMeasure_open_pos r U hU hrc hrp hV hne hVU).ne')
+    (fun _ hV hVU hne => (metricMeasure_open_pos r U hU hrc hrp hV hne hVU).ne')
     r g₀ g hrc hrp hn₀ hn hs₀ hs hc₀ hc hb hconv
 
 end AnalysisFormalization.Geometry.RiemannianVolume

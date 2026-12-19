@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalCompactBudgets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformClassicalCompactBudgets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

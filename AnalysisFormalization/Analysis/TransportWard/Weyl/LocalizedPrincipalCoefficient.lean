@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerRemainderPairing
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerRemainderPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

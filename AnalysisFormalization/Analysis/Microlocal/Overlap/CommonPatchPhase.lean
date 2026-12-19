@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientOverlap
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapWeightedEntryMeasures
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CommonPatchAmbientOverlap
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapWeightedEntryMeasures
+
+@[expose] public section
 
 /-! The round chart-window map commutes with the inclusions into the ambient overlap. -/
 

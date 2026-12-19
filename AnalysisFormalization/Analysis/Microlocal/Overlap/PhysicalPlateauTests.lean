@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryWeightedTests
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartJetPhysicalWeight
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryWeightedTests
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartJetPhysicalWeight
+
+@[expose] public section
 
 /-! The physical scalar contraction of the original ordered entries on an overlap. -/
 

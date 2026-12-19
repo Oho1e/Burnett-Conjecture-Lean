@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.ChartDensitySymmetry
-import AnalysisFormalization.Analysis.Microlocal.CompactFrequencyCutoff
-import AnalysisFormalization.Analysis.MeasureWeakRicci
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.ChartDensitySymmetry
+public import AnalysisFormalization.Analysis.Microlocal.CompactFrequencyCutoff
+public import AnalysisFormalization.Analysis.MeasureWeakRicci
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

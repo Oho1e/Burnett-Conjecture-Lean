@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 /-! # Differentiation and jet bounds for a finite ratio average -/
 

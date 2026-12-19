@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedBands
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedBands
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-! # Agreement of the shifted window integral with the L² multiplier -/
 
@@ -15,7 +19,9 @@ open AnalysisFormalization.Analysis.ShiftedFourierWindow
 open MeasureTheory AnalysisFormalization.Fourier FourierTransform
 open scoped FourierTransform RealInnerProductSpace ContDiff
 
-private def waveWindow (ξ q : Space) := Complex.exp ((↑(2*Real.pi*inner ℝ ξ q):ℂ)*Complex.I)
+def WindowL2Aux.waveWindow (ξ q : Space) := Complex.exp ((↑(2*Real.pi*inner ℝ ξ q):ℂ)*Complex.I)
+
+open WindowL2Aux
 
 private theorem waveWindow_unit (ξ q : Space) : ‖waveWindow ξ q‖ = 1 :=
   Complex.norm_exp_ofReal_mul_I (2 * Real.pi * inner ℝ ξ q)

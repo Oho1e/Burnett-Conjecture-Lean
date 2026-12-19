@@ -1,5 +1,9 @@
-import AnalysisFormalization.Results.MinkowskiCausalRelation
-import AnalysisFormalization.Results.MinkowskiNonvacuity
+module
+
+public import AnalysisFormalization.Results.MinkowskiCausalRelation
+public import AnalysisFormalization.Results.MinkowskiNonvacuity
+
+@[expose] public section
 
 set_option autoImplicit false
 

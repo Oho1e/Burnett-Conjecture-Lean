@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Sobolev.Pairing
-import AnalysisFormalization.Analysis.Sobolev.L2Bounds
-import AnalysisFormalization.Analysis.IBP.CompactIBP
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.Pairing
+public import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+public import AnalysisFormalization.Analysis.IBP.CompactIBP
+
+@[expose] public section
 
 /-!
 # StrongL2Hminus

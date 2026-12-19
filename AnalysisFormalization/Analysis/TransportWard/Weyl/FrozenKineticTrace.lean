@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.HermitianHessianForm
-import AnalysisFormalization.Algebra.QuadraticExpansion
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.HermitianHessianForm
+public import AnalysisFormalization.Algebra.QuadraticExpansion
+
+@[expose] public section
 
 /-! The real trace of the original F06 connection products. -/
 

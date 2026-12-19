@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.SeparableCrossPairings
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.PositiveKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.SeparableCrossPairings
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.PositiveKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 

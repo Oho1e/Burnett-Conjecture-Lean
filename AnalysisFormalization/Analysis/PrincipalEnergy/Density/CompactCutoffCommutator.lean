@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySymbolProfile
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffMultiplierBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensitySymbolProfile
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.CompactCutoffMultiplierBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12500000

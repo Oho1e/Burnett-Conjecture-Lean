@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.FrozenChartPhase
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedAmplitudeCovariance
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.FrozenChartPhase
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedAmplitudeCovariance
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
+
+@[expose] public section
 
 /-! The thin-cone complement annihilates the original projected covariance. -/
 

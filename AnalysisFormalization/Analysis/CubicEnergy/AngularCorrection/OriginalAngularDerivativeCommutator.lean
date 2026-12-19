@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderOriginalAngularPairing
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderOriginalAngularPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.RadianHighDerivativeCommutator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

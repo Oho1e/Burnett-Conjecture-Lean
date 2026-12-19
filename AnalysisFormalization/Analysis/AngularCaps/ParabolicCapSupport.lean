@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapAlgebra
+
+@[expose] public section
 
 /-! # Coordinate bounds on a parabolically rescaled cap -/
 

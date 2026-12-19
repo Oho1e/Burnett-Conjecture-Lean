@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroFrequencyProfiles
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DyadicOrderZeroWindows
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.OrderZeroFrequencyProfiles
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DyadicOrderZeroWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

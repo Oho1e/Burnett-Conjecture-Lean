@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
-import AnalysisFormalization.Analysis.LocalWeakDerivative
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedNorms
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+
+@[expose] public section
 
 /-! The extension entering the actual projected divergence is smooth on
 the whole coordinate space and carries the first-jet patch bound. -/

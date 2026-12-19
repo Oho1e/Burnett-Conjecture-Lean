@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.FrozenChartPhase
-import AnalysisFormalization.Analysis.TransportPatches.ScreenGlobalCutoffSupport
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.FrozenChartPhase
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenGlobalCutoffSupport
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-! The same actual global wide screen varies Lipschitzly in the chart base. -/
 

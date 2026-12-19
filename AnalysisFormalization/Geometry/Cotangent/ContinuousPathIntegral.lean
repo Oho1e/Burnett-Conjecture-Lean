@@ -1,6 +1,10 @@
-import Mathlib.Analysis.ODE.PicardLindelof
-import Mathlib.Analysis.Normed.Operator.Banach
-import Mathlib.Analysis.SpecificLimits.Normed
+module
+
+public import Mathlib.Analysis.ODE.PicardLindelof
+public import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.SpecificLimits.Normed
+
+@[expose] public section
 
 namespace AnalysisFormalization.Geometry.CotangentHamiltonInitialFamily
 
@@ -12,23 +16,25 @@ variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 abbrev TimePath (ρ : ℝ) (Y : Type*) [TopologicalSpace Y] :=
   C(Icc (-ρ) ρ, Y)
 
-private noncomputable def intervalClamp {ρ : ℝ} (hρ : 0 ≤ ρ) (t : ℝ) : Icc (-ρ) ρ :=
+noncomputable def ContinuousPathIntegralAux.intervalClamp {ρ : ℝ} (hρ : 0 ≤ ρ) (t : ℝ) : Icc (-ρ) ρ :=
   projIcc (-ρ) ρ (by linarith) t
+
+open ContinuousPathIntegralAux
 
 private theorem continuous_intervalClamp {ρ : ℝ} (hρ : 0 ≤ ρ) :
     Continuous (intervalClamp hρ) := continuous_projIcc (h := by linarith)
 
-private noncomputable def coefficientAction {ρ : ℝ} (hρ : 0 ≤ ρ)
+noncomputable def ContinuousPathIntegralAux.coefficientAction {ρ : ℝ} (hρ : 0 ≤ ρ)
     (A : TimePath ρ (E →L[ℝ] E)) (u : TimePath ρ E) (t : ℝ) : E :=
   A (intervalClamp hρ t) (u (intervalClamp hρ t))
 
-private theorem continuous_coefficientAction {ρ : ℝ} (hρ : 0 ≤ ρ)
+theorem ContinuousPathIntegralAux.continuous_coefficientAction {ρ : ℝ} (hρ : 0 ≤ ρ)
     (A : TimePath ρ (E →L[ℝ] E)) (u : TimePath ρ E) :
     Continuous (coefficientAction hρ A u) := by
   exact (A.continuous.comp (continuous_intervalClamp hρ)).clm_apply
     (u.continuous.comp (continuous_intervalClamp hρ))
 
-private noncomputable def volterraLinear {ρ : ℝ} (hρ : 0 ≤ ρ)
+noncomputable def ContinuousPathIntegralAux.volterraLinear {ρ : ℝ} (hρ : 0 ≤ ρ)
     (A : TimePath ρ (E →L[ℝ] E)) : TimePath ρ E →ₗ[ℝ] TimePath ρ E where
   toFun u :=
     ⟨fun t => ∫ s in (0 : ℝ)..(t : ℝ), coefficientAction hρ A u s,
@@ -51,7 +57,7 @@ private noncomputable def volterraLinear {ρ : ℝ} (hρ : 0 ≤ ρ)
     rw [← intervalIntegral.integral_smul]
     simp only [coefficientAction, ContinuousMap.smul_apply, map_smul]
 
-private theorem norm_volterraLinear_apply_le {ρ : ℝ} (hρ : 0 ≤ ρ)
+theorem ContinuousPathIntegralAux.norm_volterraLinear_apply_le {ρ : ℝ} (hρ : 0 ≤ ρ)
     (A : TimePath ρ (E →L[ℝ] E)) (u : TimePath ρ E) :
     ‖volterraLinear hρ A u‖ ≤ (ρ * ‖A‖) * ‖u‖ := by
   apply (ContinuousMap.norm_le (volterraLinear hρ A u) (by positivity)).mpr

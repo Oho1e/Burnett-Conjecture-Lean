@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
-import Mathlib.MeasureTheory.Function.LpSpace.Complete
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+public import Mathlib.MeasureTheory.Function.LpSpace.Complete
+
+@[expose] public section
 
 /-! # Extension of convolution from Schwartz inputs to L² -/
 

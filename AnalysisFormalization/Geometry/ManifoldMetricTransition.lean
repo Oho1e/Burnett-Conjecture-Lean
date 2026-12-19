@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ManifoldMetric
-import AnalysisFormalization.Geometry.ChartVolume
-import AnalysisFormalization.Geometry.TensorCoordinateChange
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetric
+public import AnalysisFormalization.Geometry.ChartVolume
+public import AnalysisFormalization.Geometry.TensorCoordinateChange
+
+@[expose] public section
 
 /-!
 # One bilinear field in two actual manifold charts

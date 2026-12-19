@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassLp
+
+@[expose] public section
 
 /-! # A fixed infrared cutoff on Schwartz functions -/
 
@@ -19,10 +23,12 @@ open scoped Topology ContDiff FourierTransform ENNReal
 
 private theorem tau_positive : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
-private def lowInfraredComplement (η : ℝ → ℝ) (p : E) : ℂ :=
+def FixedInfraredSchwartzAux.lowInfraredComplement (η : ℝ → ℝ) (p : E) : ℂ :=
   ((1 - η (tau * ‖p‖) : ℝ) : ℂ)
 
-private theorem lowInfraredComplement_contDiff
+open FixedInfraredSchwartzAux
+
+theorem FixedInfraredSchwartzAux.lowInfraredComplement_contDiff
     (η : ℝ → ℝ) (hη : ContDiff ℝ ∞ η) {r : ℝ} (hr : 0 < r)
     (hzero : ∀ s ≤ r, η s = 0) : ContDiff ℝ ∞ (lowInfraredComplement η) := by
   rw [contDiff_iff_contDiffAt]
@@ -38,7 +44,7 @@ private theorem lowInfraredComplement_contDiff
   · exact Complex.ofRealCLM.contDiff.contDiffAt.comp p
       (contDiffAt_const.sub (hη.contDiffAt.comp p (contDiffAt_const.mul (contDiffAt_id.norm ℝ hp))))
 
-private theorem lowInfraredComplement_hasCompactSupport
+theorem FixedInfraredSchwartzAux.lowInfraredComplement_hasCompactSupport
     (η : ℝ → ℝ) {R : ℝ} (hone : ∀ s ≥ R, η s = 1) :
     HasCompactSupport (lowInfraredComplement η) := by
   apply HasCompactSupport.of_support_subset_isCompact (isCompact_closedBall (0 : E) (R / tau))
@@ -50,7 +56,7 @@ private theorem lowInfraredComplement_hasCompactSupport
     simpa only [mul_comm] using h.le
   exact hp (by simp [lowInfraredComplement, hone _ large])
 
-private def lowInfraredSchwartz (η : ℝ → ℝ) (hη : ContDiff ℝ ∞ η)
+def FixedInfraredSchwartzAux.lowInfraredSchwartz (η : ℝ → ℝ) (hη : ContDiff ℝ ∞ η)
     (r R : ℝ) (hr : 0 < r) (hzero : ∀ s ≤ r, η s = 0) (hone : ∀ s ≥ R, η s = 1) : SchwartzMap E ℂ :=
   (lowInfraredComplement_hasCompactSupport η hone).toSchwartzMap
     (lowInfraredComplement_contDiff η hη hr hzero)

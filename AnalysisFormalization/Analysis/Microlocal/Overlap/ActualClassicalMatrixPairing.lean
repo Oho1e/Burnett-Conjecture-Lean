@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalPuncturedPrincipal
+
+@[expose] public section
 
 /-! Actual finite matrix tests of the original receiving-chart gradients. -/
 

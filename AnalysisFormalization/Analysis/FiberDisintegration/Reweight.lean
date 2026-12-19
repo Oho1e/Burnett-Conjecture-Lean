@@ -1,5 +1,9 @@
-import Mathlib.Probability.Kernel.WithDensity
-import Mathlib.Probability.Kernel.Composition.MapComap
+module
+
+public import Mathlib.Probability.Kernel.WithDensity
+public import Mathlib.Probability.Kernel.Composition.MapComap
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

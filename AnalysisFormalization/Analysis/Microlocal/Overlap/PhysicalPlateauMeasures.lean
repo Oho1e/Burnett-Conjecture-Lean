@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartPhysicalJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveDensityTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartPhysicalJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PositiveDensityTransport
+
+@[expose] public section
 
 /-! The positive measures of two original charts on their common plateau. -/
 

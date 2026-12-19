@@ -1,10 +1,14 @@
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import AnalysisFormalization.Geometry.IntrinsicCov2
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import AnalysisFormalization.Geometry.IntrinsicCov2
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+
+@[expose] public section
 
 set_option autoImplicit false
 

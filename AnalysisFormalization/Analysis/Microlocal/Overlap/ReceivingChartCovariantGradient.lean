@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.MaximalChart.ReceivingChartCovariantJet
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.ReceivingChartCovariantJet
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartVolumeInputs
+
+@[expose] public section
 
 /-! The original auxiliary derivative and the original partial derivative
 have the same localized half-density inputs up to a strong L² error. -/
@@ -25,7 +29,7 @@ open scoped ContDiff Manifold Topology
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M] [IsManifold Model ∞ M]
   [SecondCountableTopology M]
 
-private theorem fixedCovariantJet_component_smoothOn (r : Metric (M := M)) (H : Field (M := M))
+theorem ReceivingChartCovariantGradientAux.fixedCovariantJet_component_smoothOn (r : Metric (M := M)) (H : Field (M := M))
     (hH : IsSmooth H) (c : AtlasChart M) (i : JetSlot) :
     ContDiffOn ℝ ∞ (fun x => fixedCovariantJet r.inner H c x i.1 i.2.1 i.2.2) c.chart.target := by
   have hConn := fixedForm_connection_smooth r.inner (isSmooth_inner r)
@@ -38,6 +42,8 @@ private theorem fixedCovariantJet_component_smoothOn (r : Metric (M := M)) (H : 
   unfold fixedCovariantJet covariantJet
   exact (hJ.sub (ContDiffOn.sum (fun a _ => (hΓ a i.1 i.2.1).mul (hC a i.2.2)))).sub
     (ContDiffOn.sum (fun a _ => (hΓ a i.1 i.2.2).mul (hC i.2.1 a)))
+
+open ReceivingChartCovariantGradientAux
 
 /-- The covariant derivative of the perturbation, multiplied by the fixed cutoff
 and the background volume half-density used for the coordinate test. -/

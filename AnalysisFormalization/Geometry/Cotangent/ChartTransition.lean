@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.Core
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.Core
+
+@[expose] public section
 
 /-!
 # Covectors in two preferred charts

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRadialBoxGapBound
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRadialBoxGapBound
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartAngularSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartAngularSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

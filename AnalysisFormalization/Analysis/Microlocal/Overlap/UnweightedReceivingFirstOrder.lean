@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NestedReceivingFirstOrderLocalization
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCutoff
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NestedReceivingFirstOrderLocalization
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingCutoff
+
+@[expose] public section
 
 /-! A local strong H⁻¹ source stated in the ordinary, unweighted chart coordinates. -/
 set_option autoImplicit false

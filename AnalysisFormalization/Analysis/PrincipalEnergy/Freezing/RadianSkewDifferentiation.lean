@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
-import Mathlib.Analysis.Fourier.FourierTransformDeriv
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
+public import Mathlib.Analysis.Fourier.FourierTransformDeriv
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

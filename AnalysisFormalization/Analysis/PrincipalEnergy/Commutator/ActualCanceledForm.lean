@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualInputCutoffLimit
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.AdjointCutoffLimit
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullConstantDistribution
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FormalCommutatorAdjoint
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualInputCutoffLimit
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.AdjointCutoffLimit
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullConstantDistribution
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FormalCommutatorAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

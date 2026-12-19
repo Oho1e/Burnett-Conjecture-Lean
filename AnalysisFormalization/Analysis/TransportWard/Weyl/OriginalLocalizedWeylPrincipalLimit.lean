@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalLebesgueClassicalLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalLocalizedWeylInputBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylGradientLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalLebesgueClassicalLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalLocalizedWeylInputBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylGradientLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

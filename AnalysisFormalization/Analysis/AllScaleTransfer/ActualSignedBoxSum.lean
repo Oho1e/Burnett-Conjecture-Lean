@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveActualCapBoxExtension
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.PositiveActualCapBoxExtension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
-import AnalysisFormalization.Analysis.H1FourierEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+public import AnalysisFormalization.Analysis.H1FourierEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

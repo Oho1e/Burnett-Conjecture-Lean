@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
-import Mathlib.LinearAlgebra.Matrix.Kronecker
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-! Covariance operators and adjoints with the auxiliary fiber Gram matrices. -/
 

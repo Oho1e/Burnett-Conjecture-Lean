@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Cubic.OffNullGeometry
-import AnalysisFormalization.Analysis.Fourier.SchwartzTail
-import AnalysisFormalization.Analysis.Fourier.Modulation
+module
+
+public import AnalysisFormalization.Analysis.Cubic.OffNullGeometry
+public import AnalysisFormalization.Analysis.Fourier.SchwartzTail
+public import AnalysisFormalization.Analysis.Fourier.Modulation
+
+@[expose] public section
 
 /-! # Fourier energy in regions separated from nearly null frequencies -/
 

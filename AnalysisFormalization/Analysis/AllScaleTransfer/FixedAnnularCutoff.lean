@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualGapBoxSeries
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualGapBoxSeries
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-! # Smooth cutoffs and bounded jets on compact frequency blocks -/
 

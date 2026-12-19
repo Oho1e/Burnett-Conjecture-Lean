@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.FrameComposition
-import AnalysisFormalization.Algebra.MinkowskiNull
+module
+
+public import AnalysisFormalization.Algebra.FrameComposition
+public import AnalysisFormalization.Algebra.MinkowskiNull
+
+@[expose] public section
 
 /-!
 # Normalizing every nonzero Minkowski-null covector

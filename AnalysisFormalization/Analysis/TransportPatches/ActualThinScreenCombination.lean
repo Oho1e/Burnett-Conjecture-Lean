@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeLp
-import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinConeLp
+public import AnalysisFormalization.Analysis.TransportPatches.WideBaselineL2
+
+@[expose] public section
 
 /-! The actual thin-screen field and its two exact Fourier identities. -/
 set_option autoImplicit false
@@ -19,10 +23,12 @@ open AnalysisFormalization.P01 (ProjectionSchwartzMatrix projectionMatrixDerivat
 open AnalysisFormalization.A07 (coordinateDerivative)
 open scoped BigOperators ContDiff InnerProduct Matrix Topology
 
-private theorem exists_thinConeScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (inner outer : ℝ) :
+theorem ActualThinScreenCombinationAux.exists_thinConeScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (inner outer : ℝ) :
     ∃ a : BoundedSymbol E, ∀ ξ, a ξ = (thinConeProfile m η inner outer ξ : ℂ) :=
   mikhlin_bounded_symbol _ (thinConeProfile_contDiffOn m hη inner outer)
     (fun t ht ξ => thinConeProfile_degreeZero m η inner outer t ht.ne' ξ)
+
+open ActualThinScreenCombinationAux
 
 def thinConeScalar (m : Tensor2) {η : ℝ} (hη : 0 < η) (inner outer : ℝ) : BoundedSymbol E :=
   Classical.choose (exists_thinConeScalar m hη inner outer)

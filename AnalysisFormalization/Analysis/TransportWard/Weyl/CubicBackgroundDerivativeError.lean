@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffH1Energy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairH1Bound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffH1Energy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CanceledPairH1Bound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2300000

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Compactness.DiagonalSubsequence
-import AnalysisFormalization.Analysis.Microlocal.CompactJetSmoothPairings
-import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
-import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+module
+
+public import AnalysisFormalization.Analysis.Compactness.DiagonalSubsequence
+public import AnalysisFormalization.Analysis.Microlocal.CompactJetSmoothPairings
+public import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
+public import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

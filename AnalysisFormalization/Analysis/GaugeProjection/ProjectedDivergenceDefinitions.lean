@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixLipschitzCoefficientBound
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixLipschitzCoefficientBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000
@@ -34,18 +38,20 @@ def ProjectedSourceCoefficients.ofReal (a : Fin 4 → Fin 4 → E → ℝ)
       rw [one_mul] at h
       exact h }
 
-private abbrev sourceDirection (a : Fin 4) : E := EuclideanSpace.single a 1
+abbrev ProjectedDivergenceDefinitionsAux.sourceDirection (a : Fin 4) : E := EuclideanSpace.single a 1
+
+open ProjectedDivergenceDefinitionsAux
 
 /-- The pointwise derivative \(\partial_a a^{ab}\) of the chosen coefficient. -/
 def projectedSourceCoefficientDerivative (A : ProjectedSourceCoefficients) (a b : Fin 4) (x : E) : ℂ :=
   fderiv ℝ (A.entry a b) x (sourceDirection a)
 
-private theorem projectedSourceCoefficientDerivative_continuous
+theorem ProjectedDivergenceDefinitionsAux.projectedSourceCoefficientDerivative_continuous
     (A : ProjectedSourceCoefficients) (a b : Fin 4) :
     Continuous (projectedSourceCoefficientDerivative A a b) :=
   ((A.smooth a b).continuous_fderiv (by simp)).clm_apply continuous_const
 
-private theorem projectedSourceCoefficientDerivative_norm_le
+theorem ProjectedDivergenceDefinitionsAux.projectedSourceCoefficientDerivative_norm_le
     (A : ProjectedSourceCoefficients) (a b : Fin 4) (x : E) :
     ‖projectedSourceCoefficientDerivative A a b x‖ ≤ (A.slope : ℝ) := by
   have h := (fderiv ℝ (A.entry a b) x).le_opNorm (sourceDirection a)
@@ -54,7 +60,7 @@ private theorem projectedSourceCoefficientDerivative_norm_le
   rw [hUnit, mul_one] at h
   exact h.trans (norm_fderiv_le_of_lipschitz ℝ (A.lipschitz a b))
 
-private def projectedSourceDerivativeSymbol (A : ProjectedSourceCoefficients) (a b : Fin 4) : BoundedSymbol E :=
+def ProjectedDivergenceDefinitionsAux.projectedSourceDerivativeSymbol (A : ProjectedSourceCoefficients) (a b : Fin 4) : BoundedSymbol E :=
   { toFun := projectedSourceCoefficientDerivative A a b
     measurable := (projectedSourceCoefficientDerivative_continuous A a b).aestronglyMeasurable
     bound := A.slope

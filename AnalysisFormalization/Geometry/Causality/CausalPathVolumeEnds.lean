@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Causality.CausalChartRelation
-import AnalysisFormalization.Geometry.Causality.CausalCompactEnds
-import AnalysisFormalization.Geometry.Causality.VolumeTimeEnds
+module
+
+public import AnalysisFormalization.Geometry.Causality.CausalChartRelation
+public import AnalysisFormalization.Geometry.Causality.CausalCompactEnds
+public import AnalysisFormalization.Geometry.Causality.VolumeTimeEnds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

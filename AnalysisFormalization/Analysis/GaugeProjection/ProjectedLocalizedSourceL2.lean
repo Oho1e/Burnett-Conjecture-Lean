@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionRealization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearUniformCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearUniformCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.CompleteCubicEuclidean
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FieldAndCoefficientChecks
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualPatchFourierSum
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
-import AnalysisFormalization.Analysis.TransportPatches.OriginalTransportPatchFamily
-import AnalysisFormalization.Analysis.TransportPatches.ScreenWideSupport
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualPatchFourierSum
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.IntrinsicCommonWideCorrectionJets
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalTransportPatchFamily
+public import AnalysisFormalization.Analysis.TransportPatches.ScreenWideSupport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 10000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeWeightedPushforward
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeWeightedPushforward
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+
+@[expose] public section
 
 /-! All auxiliary changes of the original covariance on one extraction. -/
 set_option autoImplicit false

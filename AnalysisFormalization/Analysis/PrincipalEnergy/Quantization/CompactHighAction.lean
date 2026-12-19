@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactCoordinateBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactCoordinateBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

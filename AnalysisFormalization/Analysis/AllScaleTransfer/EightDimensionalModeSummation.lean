@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-! # Absolute summation of paired Fourier modes over radial gaps -/
 

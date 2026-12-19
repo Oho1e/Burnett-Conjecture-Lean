@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceReconstruction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalAmplitudeEntryMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceReconstruction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalAmplitudeEntryMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

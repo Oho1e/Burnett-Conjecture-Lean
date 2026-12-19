@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ChartDensitySchwartz
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylRemainderPair
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ChartDensitySchwartz
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylRemainderPair
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

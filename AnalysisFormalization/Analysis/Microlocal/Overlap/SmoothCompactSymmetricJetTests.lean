@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartSections
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetChartSections
+
+@[expose] public section
 
 /-! Smooth compact tests on the actual symmetric jet bundle. -/
 

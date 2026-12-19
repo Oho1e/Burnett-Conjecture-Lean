@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadialRatioCorrection
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadialRatioCorrection
+
+@[expose] public section
 
 set_option autoImplicit false
 

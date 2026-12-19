@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalBranchRegularity
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalCapRegularityGeometry
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalBranchRegularity
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalCapRegularityGeometry
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9000

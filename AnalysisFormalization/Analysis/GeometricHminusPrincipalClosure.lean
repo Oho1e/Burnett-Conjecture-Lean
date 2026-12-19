@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GeometricHminusCovariantRemainders
-import AnalysisFormalization.Analysis.GeometricPrincipalIdentity
-import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
+module
+
+public import AnalysisFormalization.Analysis.GeometricHminusCovariantRemainders
+public import AnalysisFormalization.Analysis.GeometricPrincipalIdentity
+public import AnalysisFormalization.Analysis.GeometricHminusBoundedForcing
+
+@[expose] public section
 
 set_option autoImplicit false
 

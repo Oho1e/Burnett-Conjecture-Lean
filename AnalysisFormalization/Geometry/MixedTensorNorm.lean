@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.CovariantTensorNorm
-import AnalysisFormalization.Geometry.ConnectionError
-import AnalysisFormalization.Geometry.InverseField
+module
+
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+public import AnalysisFormalization.Geometry.ConnectionError
+public import AnalysisFormalization.Geometry.InverseField
+
+@[expose] public section
 
 /-!
 # The physical norm of a tensor with one upper and two lower indices

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCutoffPatchLp
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalDensity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylCutoffPatchLp
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.UniformWeightedEuclidean
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductMassEstimates
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualParaproductResolution
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductMassEstimates
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualParaproductResolution
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

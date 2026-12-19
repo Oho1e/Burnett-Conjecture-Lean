@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFixedJointScreen
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalFrequencyTestJets
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.OriginalThinCubicFixedJointScreen
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalFrequencyTestJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5700

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FormalCommutatorAdjoint
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LargeBallWeakBound
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FormalCommutatorAdjoint
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.LargeBallWeakBound
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1800000

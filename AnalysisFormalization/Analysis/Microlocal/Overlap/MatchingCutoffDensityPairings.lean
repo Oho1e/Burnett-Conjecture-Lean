@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalTransportedAngularPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapBaseTestPullback
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotDensity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientMultiplier
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalTransportedAngularPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OverlapBaseTestPullback
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TargetSlotDensity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientMultiplier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

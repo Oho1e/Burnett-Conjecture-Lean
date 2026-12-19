@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OriginalCoordinateCurl
+
+@[expose] public section
 
 set_option autoImplicit false
 

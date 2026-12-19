@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ConnectionErrorSequence
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AnalysisFormalization.Geometry.ConnectionErrorSequence
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+
+@[expose] public section
 
 /-! # The first perturbation jet for a computed auxiliary connection -/
 

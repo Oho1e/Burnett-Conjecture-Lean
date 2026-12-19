@@ -1,19 +1,23 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
-import AnalysisFormalization.Analysis.HminusWeightedDual
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.Calculus.ContDiff.Defs
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.MeasureTheory.Group.Integral
-import Mathlib.MeasureTheory.Integral.MeanInequalities
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import AnalysisFormalization.Analysis.Fourier.L2Extension
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
-import AnalysisFormalization.Analysis.Fourier.Projection
-import AnalysisFormalization.Analysis.LocalHminusFourier
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.Infrared
+public import AnalysisFormalization.Analysis.HminusWeightedDual
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.MeasureTheory.Integral.MeanInequalities
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import AnalysisFormalization.Analysis.Fourier.L2Extension
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+public import AnalysisFormalization.Analysis.Fourier.Projection
+public import AnalysisFormalization.Analysis.LocalHminusFourier
+
+@[expose] public section
 
 /-!
 # Bessel regularization of a first-order coordinate system
@@ -270,7 +274,7 @@ open AnalysisFormalization.Microlocal.AngularCommutator
 open AnalysisFormalization.X02.SobolevTestJet AnalysisFormalization.Analysis.LocalHminusFourier
 open scoped FourierTransform ContDiff Topology
 
-private theorem physicalCoefficient_bound (a : D) :
+theorem BesselLocalizationAux.physicalCoefficient_bound (a : D) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ x : Space, ‖((a : Space → ℝ) x : ℂ)‖ ≤ B := by
   obtain ⟨B, hB, h⟩ := ((test_compactSupport a).image (test_smooth a).continuous).isBounded.exists_pos_norm_le
   refine ⟨B, hB.le, fun x => ?_⟩
@@ -279,6 +283,8 @@ private theorem physicalCoefficient_bound (a : D) :
   · exact h _ ⟨x, hx, rfl⟩
   · rw [image_eq_zero_of_notMem_tsupport hx, norm_zero]
     exact hB.le
+
+open BesselLocalizationAux
 
 def physicalCoefficient (a : D) : BoundedSymbol Space where
   toFun x := ((a : Space → ℝ) x : ℂ)

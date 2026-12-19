@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedChartMoment
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RepresentedChartMoment
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 540000

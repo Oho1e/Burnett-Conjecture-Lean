@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixAllSchwartzBound
-import AnalysisFormalization.Analysis.GaugeProjection.CoefficientProductLimit
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixAllSchwartzBound
+public import AnalysisFormalization.Analysis.GaugeProjection.CoefficientProductLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleOrderedTestEnergy
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicHighPassTest
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicActionPairing
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleOrderedTestEnergy
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicHighPassTest
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicActionPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 40000

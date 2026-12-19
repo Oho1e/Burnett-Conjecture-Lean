@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactChartTraceNormalization
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartTraceNormalizedAmplitudeKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactChartTraceNormalization
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartTraceNormalizedAmplitudeKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

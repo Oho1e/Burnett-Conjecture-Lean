@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularDefectConsumer
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAngularDefectConsumer
+
+@[expose] public section
 
 /-! The local angular limits integrate the actual compact-base complex measures. -/
 
@@ -31,10 +35,12 @@ local notation "E" => CoordinateSpace
 
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace E M] [IsManifold Model ∞ M]
 
-private def angularJetChartWeight (r : Metric (M := M)) (q : CompactChartInput M)
+def OriginalAngularCosphereConsumerAux.angularJetChartWeight (r : Metric (M := M)) (q : CompactChartInput M)
     (a : E → E → ℂ) (i j : Index) (z : Chart q.ball) : ℂ :=
   let ξ := auxiliaryUnitCovector (chartAuxiliaryInverse r q z.1) (roundCovector z)
   a z.1 z.2 * (ξ i : ℂ) * (ξ j : ℂ)
+
+open OriginalAngularCosphereConsumerAux
 
 /-- Evaluate the scalar principal symbol on the actual oriented ray in the chart and
 multiply by both covariant components of its auxiliary unit covector. The test

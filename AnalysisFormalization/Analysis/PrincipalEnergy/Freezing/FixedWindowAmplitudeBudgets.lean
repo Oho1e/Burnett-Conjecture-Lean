@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AmplitudePartialDerivatives
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.MultilinearCoordinateBounds
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalAmplitudeExtraction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ScaledAmplitudeWindowJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowRepresentation
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AmplitudePartialDerivatives
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.MultilinearCoordinateBounds
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalAmplitudeExtraction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ScaledAmplitudeWindowJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedWindowRepresentation
+
+@[expose] public section
 
 set_option autoImplicit false
 

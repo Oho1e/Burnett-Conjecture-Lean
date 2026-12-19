@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalGeometricSymmetricJetOperatorLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalGeometricSymmetricJetOperatorLimit
+
+@[expose] public section
 
 /-! A common subsequence for the quadratic covariance and Einstein moments. -/
 set_option autoImplicit false

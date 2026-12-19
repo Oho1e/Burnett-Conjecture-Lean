@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LebesgueGradientInput
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

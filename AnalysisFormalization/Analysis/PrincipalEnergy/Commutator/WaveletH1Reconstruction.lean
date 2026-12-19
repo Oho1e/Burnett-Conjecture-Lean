@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzWaveletAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.SchwartzWaveletAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000
@@ -12,9 +16,11 @@ open MeasureTheory Filter AnalysisFormalization.Fourier
 open AnalysisFormalization.Analysis.SymmetricEnergy (coordinateDirection coordinateH1)
 open scoped Topology BigOperators
 
-private theorem reproducingScale_positive {t : ℝ} (ht : 0<t) (N j : ℕ) : 0<reproducingScale t N j := by
+theorem WaveletH1ReconstructionAux.reproducingScale_positive {t : ℝ} (ht : 0<t) (N j : ℕ) : 0<reproducingScale t N j := by
   unfold reproducingScale compactWaveletScale
   positivity
+
+open WaveletH1ReconstructionAux
 
 /-- The finite reconstruction as an actual Schwartz function, with the two
 scale cutoffs from the original L² resolution. -/

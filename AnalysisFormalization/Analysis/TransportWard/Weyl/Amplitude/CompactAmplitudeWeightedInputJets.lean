@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedParameterJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedSchwartzFourierFamily
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactClassicalAmplitudeReduction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedParameterJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.WeightedSchwartzFourierFamily
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactClassicalAmplitudeReduction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5700000
@@ -54,13 +58,15 @@ theorem radian_two_point_parameter_jet_zero_off_input
     funext fun q => h.inputSupport q.1 y q.2 outside
   rw [zero,iteratedFDeriv_fun_zero,Pi.zero_apply]
 
-private theorem scaled_parameter_jet_zero_off_input
+theorem CompactAmplitudeWeightedInputJetsAux.scaled_parameter_jet_zero_off_input
     (a : E → E → E → ℂ) (Rx Ry : ℝ) (h : CompactRadianTwoPointOrderOne a Rx Ry)
     (n : ℕ) (y : E) (p : RadianParameter) (outside : y ∉ closedBall (0 : E) Ry) :
     radianScaledParameterJet (radianTwoPointParameter a y) n p = 0 := by
   unfold radianScaledParameterJet
   rw [radian_two_point_parameter_jet_zero_off_input a Rx Ry h n y p outside]
   rfl
+
+open CompactAmplitudeWeightedInputJetsAux
 
 /-- The actual scaled parameter jet is a Schwartz function of the fixed
 compact input base variable. -/

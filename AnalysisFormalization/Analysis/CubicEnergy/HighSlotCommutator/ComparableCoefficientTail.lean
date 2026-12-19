@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.PhysicalDifferences
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.PhysicalDifferences
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonCancellation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

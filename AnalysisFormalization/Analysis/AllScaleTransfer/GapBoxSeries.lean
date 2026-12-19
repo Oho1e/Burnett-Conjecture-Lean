@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeReconstruction
-import AnalysisFormalization.Analysis.AllScaleTransfer.JointModeDecay
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointCubeReconstruction
+public import AnalysisFormalization.Analysis.AllScaleTransfer.JointModeDecay
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 /-! # Separated Fourier series for localized frequency profiles -/
 

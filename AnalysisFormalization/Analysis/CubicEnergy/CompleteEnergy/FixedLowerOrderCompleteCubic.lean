@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderCompleteCubic
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.LowerOrderCompleteCubic
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

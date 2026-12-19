@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensityPairing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Density.FixedChartDensityPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8500000

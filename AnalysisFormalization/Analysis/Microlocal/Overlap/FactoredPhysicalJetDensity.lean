@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartJetPhysicalWeight
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartJetPhysicalWeight
+
+@[expose] public section
 
 /-! Physical contractions of factored coordinate-jet densities. -/
 

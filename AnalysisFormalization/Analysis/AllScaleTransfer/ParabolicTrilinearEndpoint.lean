@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import AnalysisFormalization.Analysis.AngularCaps.LinearLpPullback
-import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import AnalysisFormalization.Analysis.AngularCaps.LinearLpPullback
+public import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

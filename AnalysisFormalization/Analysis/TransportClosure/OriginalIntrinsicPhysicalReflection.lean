@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportClosure.OriginalChartPhysicalReflection
-import AnalysisFormalization.Analysis.TransportClosure.IntrinsicCotangentAntipodal
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalChartPhysicalReflection
+public import AnalysisFormalization.Analysis.TransportClosure.IntrinsicCotangentAntipodal
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GluedPhysicalMeasure
+
+@[expose] public section
 
 /-! The actual original physical measure is invariant under fiber reflection. -/
 set_option autoImplicit false

@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportPatches.ProjectedNullScreenSupport
-import AnalysisFormalization.Analysis.FrozenScreen.Invertibility
-import AnalysisFormalization.Analysis.FrozenScreen.Constraints
-import AnalysisFormalization.Analysis.FrozenScreen.Symbol
-import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ProjectedNullScreenSupport
+public import AnalysisFormalization.Analysis.FrozenScreen.Invertibility
+public import AnalysisFormalization.Analysis.FrozenScreen.Constraints
+public import AnalysisFormalization.Analysis.FrozenScreen.Symbol
+public import AnalysisFormalization.Analysis.Microlocal.AuxiliaryCovectorScale
+
+@[expose] public section
 
 /-! The actual V06 screen fixes the projected complex Ricci kernel on the null cone. -/
 

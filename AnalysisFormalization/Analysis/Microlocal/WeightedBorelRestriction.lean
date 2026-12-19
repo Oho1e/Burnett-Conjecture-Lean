@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.VectorMeasure.WithDensity
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrder
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrder
+
+@[expose] public section
 
 /-! Recover the principal chart row from the actual action on a vanishing scalar times a jet. -/
 set_option autoImplicit false

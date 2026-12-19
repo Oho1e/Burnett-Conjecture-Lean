@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleSignedPartition
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleSignedPartition
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLowTransferDerivatives
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactFrequencyLeftAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartInfrared
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactFrequencyLeftAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MovingChartInfrared
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

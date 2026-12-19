@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierReconstruction
-import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierReconstruction
+public import AnalysisFormalization.Analysis.SpatialFreezing.SpatialLatticeSummability
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLow
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ModulatedAngularAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2550000
@@ -19,8 +23,10 @@ A smooth \(S^0_{1,0}\) symbol satisfies this bound for a finite symbol budget. -
 def MikhlinOrderZeroBudget (m : E → ℝ) (D : ℝ) : Prop :=
   ∀ n : ℕ, n ≤ 8 → ∀ ξ : E, ξ ≠ 0 → ‖ξ‖ ^ n * ‖iteratedFDeriv ℝ n m ξ‖ ≤ D
 
-private def orderZeroAnnularExtension (ξ : E) : ℝ :=
+def OrderZeroFrequencyProfilesAux.orderZeroAnnularExtension (ξ : E) : ℝ :=
   mikhlinBall ((1 / 2 : ℝ) • ξ) * (1 - mikhlinBall ((4 : ℝ) • ξ))
+
+open OrderZeroFrequencyProfilesAux
 
 private theorem real_norm_scale (s : ℝ) (hs : 0 ≤ s) (ξ : E) : ‖s • ξ‖ = s * ‖ξ‖ := by
   rw [norm_smul, Real.norm_of_nonneg hs]

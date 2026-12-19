@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWeightedSummation
+
+@[expose] public section
 
 /-! # The finite dyadic trilinear bound from the three window placements -/
 

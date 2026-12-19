@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartTransportSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalReceivingPatchCubicBudget
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFixedTestWindow
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalCorrectionSuppliedChartPatches
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartTransportSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalReceivingPatchCubicBudget
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFixedTestWindow
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalCorrectionSuppliedChartPatches
+
+@[expose] public section
 
 set_option autoImplicit false
 

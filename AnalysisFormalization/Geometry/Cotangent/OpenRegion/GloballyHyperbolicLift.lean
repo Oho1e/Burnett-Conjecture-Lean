@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.PulseEinsteinLift
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompleteNullTimeFromCausality
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.PulseEinsteinLift
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CompleteNullTimeFromCausality
+
+@[expose] public section
 
 set_option autoImplicit false
 

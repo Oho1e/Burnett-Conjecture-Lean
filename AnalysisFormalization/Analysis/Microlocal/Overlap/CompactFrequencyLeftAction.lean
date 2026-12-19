@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BoundedKernelWeakLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

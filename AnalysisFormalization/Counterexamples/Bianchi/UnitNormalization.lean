@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.RadialExtension
-import AnalysisFormalization.Counterexamples.Bianchi.NormChange
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.RadialExtension
+public import AnalysisFormalization.Counterexamples.Bianchi.NormChange
+
+@[expose] public section
 
 set_option autoImplicit false
 

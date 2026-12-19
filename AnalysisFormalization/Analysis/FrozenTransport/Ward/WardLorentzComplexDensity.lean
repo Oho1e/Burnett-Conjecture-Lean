@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineHessianDensity
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexKernel
-import AnalysisFormalization.Analysis.FrozenScreen.Phase
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAffineHessianDensity
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexKernel
+public import AnalysisFormalization.Analysis.FrozenScreen.Phase
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6900

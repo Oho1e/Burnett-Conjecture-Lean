@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicL2
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereCasimir
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicL2
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.RoundSphereCasimir
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

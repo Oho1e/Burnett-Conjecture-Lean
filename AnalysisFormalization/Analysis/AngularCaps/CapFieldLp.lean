@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.FieldLpLift
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.FieldLpLift
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionProfile
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionProfile
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-! Cubed cutoffs on each fixed localization scale, with nested plateaus
 and uniform derivative constants from two fixed smooth profiles. -/

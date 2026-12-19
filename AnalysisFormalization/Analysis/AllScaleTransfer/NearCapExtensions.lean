@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAnalyticNearLp3
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereAtlasNorms
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAnalyticNearLp3
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereAtlasNorms
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticEulerAction
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RealEnergyFieldJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticEulerAction
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RealEnergyFieldJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3700000

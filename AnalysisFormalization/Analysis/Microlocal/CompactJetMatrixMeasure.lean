@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.OrderedCompactFunctionals
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Representation
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.OrderedCompactFunctionals
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Representation
+
+@[expose] public section
 
 set_option autoImplicit false
 

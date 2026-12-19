@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantFirstOrderLocalization
-import AnalysisFormalization.Analysis.Microlocal.CoordinateCurlRows
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingCovariantFirstOrderLocalization
+public import AnalysisFormalization.Analysis.Microlocal.CoordinateCurlRows
+
+@[expose] public section
 
 /-! The actual localized auxiliary covariant gradient has the curl kernel
 on the same receiving-chart covariance. -/

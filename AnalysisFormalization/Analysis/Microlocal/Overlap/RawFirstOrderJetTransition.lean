@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
-import AnalysisFormalization.Geometry.MetricJetNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
+public import AnalysisFormalization.Geometry.MetricJetNaturality
+
+@[expose] public section
 
 /-! The actual smooth transition on all ordered covariant jet components. -/
 set_option autoImplicit false

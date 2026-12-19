@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.RightSchwartzSymbol
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.RightSchwartzSymbol
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+
+@[expose] public section
 
 /-! Exact scalar input-side coefficient commutator and its first Taylor
 term in the actual Fourier frequency. -/

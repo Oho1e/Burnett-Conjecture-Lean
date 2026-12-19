@@ -1,7 +1,12 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCompleteActualPatch
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFarWardNumerator
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarFrequencyEnergy
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCompleteActualPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFarWardNumerator
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarFrequencyEnergy
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.OriginalPatchSourceIdentity
+
+@[expose] public section
+
 set_option autoImplicit false
 set_option maxHeartbeats 9000000
 set_option maxRecDepth 7400

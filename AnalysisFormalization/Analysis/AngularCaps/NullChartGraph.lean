@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.UniformNullCharts
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.UniformNullCharts
+
+@[expose] public section
 
 /-! # Quantitative graphs in affine null charts -/
 
@@ -80,7 +84,7 @@ theorem nullSector_unitRep_dist_le {m : Form} (hm : Symmetric m)
     have scale_positive : 0 < 2 * a := by positivity
     have comparison : |x j - y j| ≤ 4 * B * ε / (2 * a) :=
       (le_div_iff₀ scale_positive).mpr (by simpa only [mul_comm |x j - y j|] using lower.trans (transverse_bound.trans upper))
-    exact comparison.trans_eq (by field_simp [ha.ne'] <;> ring)
+    exact comparison.trans_eq (by field_simp [ha.ne']; ring)
   have factor_nonnegative : 0 ≤ 2 * B / a := by positivity
   have coordinates (k : Index) : |(x - y) k| ≤ (1 + 2 * B / a) * ε := by
     change |x k - y k| ≤ _

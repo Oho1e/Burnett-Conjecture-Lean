@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalLp
+
+@[expose] public section
 
 /-! # Ball selection for the Calderón–Zygmund decomposition -/
 

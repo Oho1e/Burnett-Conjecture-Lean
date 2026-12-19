@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.ActualCrossingFirstIntegral
-import AnalysisFormalization.Geometry.Cotangent.ActualWeightedLiftMoments
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.ActualCrossingFirstIntegral
+public import AnalysisFormalization.Geometry.Cotangent.ActualWeightedLiftMoments
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

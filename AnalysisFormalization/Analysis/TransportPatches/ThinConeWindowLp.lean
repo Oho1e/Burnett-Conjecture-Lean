@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
-import AnalysisFormalization.Analysis.TransportPatches.WideWindowSphereJets
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualThinScreenCombination
+public import AnalysisFormalization.Analysis.TransportPatches.WideWindowSphereJets
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeMikhlinApplications
+
+@[expose] public section
 
 /-! The fixed thin profile and its complement are bounded uniformly over the frozen centers. -/
 set_option autoImplicit false

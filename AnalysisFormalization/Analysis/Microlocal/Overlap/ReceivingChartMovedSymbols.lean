@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactFrequencyLeftAction
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactFrequencyLeftAction
+
+@[expose] public section
 
 /-! The actual inverse-adjoint principal symbol and the compact-frequency
 correction for its fixed infrared normalization on one chart window. -/

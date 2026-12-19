@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowLowerLp
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowLowerLp
+
+@[expose] public section
 
 /-! # Reflection of finite signed window kernels -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+
+@[expose] public section
 
 /-! The actual finite-coordinate Euler polynomial and its quadratic Taylor defect
 along one common field and jet variation. -/

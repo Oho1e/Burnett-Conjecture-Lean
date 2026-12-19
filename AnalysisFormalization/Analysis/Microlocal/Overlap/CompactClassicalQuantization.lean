@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
+
+@[expose] public section
 
 /-! Bounded L² quantization for compact-base classical full symbols. -/
 

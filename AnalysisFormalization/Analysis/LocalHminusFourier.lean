@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Sobolev.Pairing
-import AnalysisFormalization.Analysis.Fourier.L2Extension
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.Pairing
+public import AnalysisFormalization.Analysis.Fourier.L2Extension
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # LocalHminusFourier

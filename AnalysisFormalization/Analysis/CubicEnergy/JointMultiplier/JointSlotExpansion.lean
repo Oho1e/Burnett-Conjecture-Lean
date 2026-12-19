@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSchwartzSlots
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointSchwartzSlots
+
+@[expose] public section
 
 /-! # Finite window expansion of the actual trilinear block -/
 

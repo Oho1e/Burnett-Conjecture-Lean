@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftQuantizationAlgebra
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianLeftQuantizationAlgebra
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

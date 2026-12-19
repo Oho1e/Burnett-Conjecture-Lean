@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialFourierSeries
-import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedSpatialFourierSeries
+public import Mathlib.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1000000

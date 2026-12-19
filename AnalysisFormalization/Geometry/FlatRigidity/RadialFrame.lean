@@ -1,12 +1,16 @@
-import AnalysisFormalization.Geometry.FlatRigidity.Intrinsic
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Normed.Operator.Mul
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Topology.ContinuousMap.Compact
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.Intrinsic
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Normed.Operator.Mul
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -17,25 +21,25 @@ section
 open scoped Matrix.Norms.Operator
 open AnalysisFormalization.Geometry.FlatRigidity (FrameMatrix)
 
-private abbrev frameOperatorAddGroup : NormedAddCommGroup (FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.RadialFrameInstances.frameOperatorAddGroup : NormedAddCommGroup (FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousLinearMap.toNormedAddCommGroup
 
-attribute [local instance] frameOperatorAddGroup
+attribute [local instance] AnalysisFormalization.FlatRigidity.RadialFrameInstances.frameOperatorAddGroup
 
-private abbrev frameOperatorSpace : NormedSpace ℝ (FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.RadialFrameInstances.frameOperatorSpace : NormedSpace ℝ (FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousLinearMap.toNormedSpace
 
-attribute [local instance] frameOperatorSpace
+attribute [local instance] AnalysisFormalization.FlatRigidity.RadialFrameInstances.frameOperatorSpace
 
-private abbrev radialCoefficientAddGroup : NormedAddCommGroup C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.RadialFrameInstances.radialCoefficientAddGroup : NormedAddCommGroup C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousMap.instNormedAddCommGroup
 
-attribute [local instance] radialCoefficientAddGroup
+attribute [local instance] AnalysisFormalization.FlatRigidity.RadialFrameInstances.radialCoefficientAddGroup
 
-private abbrev radialCoefficientSpace : NormedSpace ℝ C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
+abbrev AnalysisFormalization.FlatRigidity.RadialFrameInstances.radialCoefficientSpace : NormedSpace ℝ C(Set.Icc (0 : ℝ) 1, FrameMatrix →L[ℝ] FrameMatrix) :=
   ContinuousMap.normedSpace
 
-attribute [local instance] radialCoefficientSpace
+attribute [local instance] AnalysisFormalization.FlatRigidity.RadialFrameInstances.radialCoefficientSpace
 
 namespace AnalysisFormalization.FlatRigidity
 
@@ -172,12 +176,14 @@ namespace AnalysisFormalization.FlatFrame
 variable {T V E : Type*} [TopologicalSpace T] [CompactSpace T]
   [NormedAddCommGroup V] [NormedSpace ℝ V] [NormedAddCommGroup E] [NormedSpace ℝ E]
 
-private def pointwiseMap (D : C(T, V →L[ℝ] E)) : V →ₗ[ℝ] C(T, E) where
+def RadialFrameAux.pointwiseMap (D : C(T, V →L[ℝ] E)) : V →ₗ[ℝ] C(T, E) where
   toFun v := ⟨fun t => D t v, (ContinuousLinearMap.apply ℝ E v).continuous.comp D.continuous⟩
   map_add' x y := ContinuousMap.ext fun t => map_add (D t) x y
   map_smul' c x := ContinuousMap.ext fun t => map_smul (D t) c x
 
-private theorem pointwiseMap_bound (D : C(T, V →L[ℝ] E)) (v : V) :
+open RadialFrameAux
+
+theorem RadialFrameAux.pointwiseMap_bound (D : C(T, V →L[ℝ] E)) (v : V) :
     ‖pointwiseMap D v‖ ≤ ‖D‖ * ‖v‖ := by
   apply (ContinuousMap.norm_le (pointwiseMap D v) (mul_nonneg (norm_nonneg D) (norm_nonneg v))).mpr
   intro t

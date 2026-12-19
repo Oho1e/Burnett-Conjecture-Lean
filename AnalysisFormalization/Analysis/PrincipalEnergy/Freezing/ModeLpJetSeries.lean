@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
-import Mathlib.MeasureTheory.Function.LpSpace.Complete
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PatchLpDuality
+public import Mathlib.MeasureTheory.Function.LpSpace.Complete
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointTrace
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianLowEndpointTrace
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualIntegerRadialPartition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

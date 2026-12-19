@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientL2
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradientTransition
-import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedGradientL2
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradientTransition
+public import AnalysisFormalization.Geometry.FlatRigidity.WeakCurvature
+
+@[expose] public section
 
 /-!
 # Transported covariant gradients as finite sums in the target chart

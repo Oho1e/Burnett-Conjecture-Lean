@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffOverlap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.OrderOneCutoffOverlap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

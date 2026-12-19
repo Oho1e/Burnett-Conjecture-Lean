@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportClosure.HamiltonAntipodalParity
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.HamiltonAntipodalParity
+
+@[expose] public section
 
 /-! Odd real homogeneous tests on the same actual cosphere measure. -/
 

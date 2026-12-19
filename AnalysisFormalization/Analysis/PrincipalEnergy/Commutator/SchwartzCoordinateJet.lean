@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
-import AnalysisFormalization.Analysis.Fourier.L2Extension
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.CoordinateH1Energy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletOperator
+public import AnalysisFormalization.Analysis.Fourier.L2Extension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3400000

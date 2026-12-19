@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PointwiseVacuum
+
+@[expose] public section
 
 /-! A fixed orthonormal basis for the actual symmetric lower metric fields. -/
 

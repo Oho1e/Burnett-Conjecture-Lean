@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactBaseCommutatorL2
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.CompactBaseCommutatorL2
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000
@@ -9,7 +13,7 @@ namespace AnalysisFormalization.Analysis.CarlesonEmbedding
 open MeasureTheory Filter AnalysisFormalization.Fourier AnalysisFormalization.Analysis.FirstOrderDyadic
 open scoped FourierTransform
 
-private theorem translate_hasTemperateGrowth (c : Space) :
+theorem SymbolTranslationAux.translate_hasTemperateGrowth (c : Space) :
     (fun x : Space => x+c).HasTemperateGrowth := by
   have hF : fderiv ℝ (fun x : Space => x+c)=fun _ => ContinuousLinearMap.id ℝ Space := by
     funext x
@@ -20,6 +24,8 @@ private theorem translate_hasTemperateGrowth (c : Space) :
     exact Function.HasTemperateGrowth.const _
   · rw [pow_one]
     exact (norm_add_le _ _).trans (by nlinarith only [mul_nonneg (norm_nonneg c) (norm_nonneg x)])
+
+open SymbolTranslationAux
 
 /-- The Haar translation on the complete Schwartz space, not merely on
 compactly supported input tests. -/

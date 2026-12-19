@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ManifoldTensorNorm
-import Mathlib.Topology.UniformSpace.UniformConvergence
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
+module
+
+public import AnalysisFormalization.Geometry.ManifoldTensorNorm
+public import Mathlib.Topology.UniformSpace.UniformConvergence
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+
+@[expose] public section
 
 /-!
 # Global physical C0_loc convergence supplies actual chart conditions

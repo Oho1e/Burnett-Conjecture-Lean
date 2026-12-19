@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformActualBranches
-import Mathlib.LinearAlgebra.Multilinear.Curry
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleUniformTensorPatch
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleUniformActualBranches
+public import Mathlib.LinearAlgebra.Multilinear.Curry
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleUniformTensorPatch
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7800

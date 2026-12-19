@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredTestDerivative
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedPrincipalCoefficient
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenEulerQuadraticJet
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FixedInfraredTestDerivative
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LocalizedPrincipalCoefficient
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenEulerQuadraticJet
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SelfAdjointDomain
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.SelfAdjointDomain
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

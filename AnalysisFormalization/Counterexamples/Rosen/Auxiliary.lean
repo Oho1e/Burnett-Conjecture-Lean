@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.Rosen.Example
-import AnalysisFormalization.Geometry.AuxiliaryConnection
-import AnalysisFormalization.Geometry.CovariantTensorNorm
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Example
+public import AnalysisFormalization.Geometry.AuxiliaryConnection
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+
+@[expose] public section
 
 /-! # Compact bounds for derivatives in the flat auxiliary metric -/
 

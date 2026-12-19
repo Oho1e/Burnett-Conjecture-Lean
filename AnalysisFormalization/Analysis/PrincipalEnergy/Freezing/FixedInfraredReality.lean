@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealSkewTest
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,10 +14,12 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open Metric
 open scoped ComplexConjugate ContDiff
 
-private def freezingInfraredBump : ContDiffBump (0 : E) :=
+def FixedInfraredRealityAux.freezingInfraredBump : ContDiffBump (0 : E) :=
   ⟨1 / 2, 1, by norm_num, by norm_num⟩
 
-private theorem freezingTauPos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
+open FixedInfraredRealityAux
+
+theorem FixedInfraredRealityAux.freezingTauPos : 0 < tau := mul_pos (by norm_num) Real.pi_pos
 
 /-- A fixed real radial infrared cutoff in the normalized frequency variable. -/
 def radialFreezingInfraredCutoff : SchwartzMap E ℂ := by

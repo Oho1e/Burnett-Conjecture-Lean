@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.TensorFrame
-import AnalysisFormalization.Algebra.MinkowskiNull
+module
+
+public import AnalysisFormalization.Algebra.TensorFrame
+public import AnalysisFormalization.Algebra.MinkowskiNull
+
+@[expose] public section
 
 /-!
 # The physical form under an actual Lorentz-frame certificate

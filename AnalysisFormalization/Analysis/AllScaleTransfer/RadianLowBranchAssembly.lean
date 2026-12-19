@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianZeroRatioSplit
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchAssembly
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianZeroRatioSplit
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchAssembly
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

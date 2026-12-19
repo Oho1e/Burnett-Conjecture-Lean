@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryRay
+
+@[expose] public section
 
 /-! The pointwise frequency action on the actual source round ray. -/
 

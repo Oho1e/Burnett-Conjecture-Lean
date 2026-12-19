@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+public import Mathlib.MeasureTheory.Group.Prod
+
+@[expose] public section
 
 /-! # Cyclic invariance and finite sums of the trilinear form -/
 

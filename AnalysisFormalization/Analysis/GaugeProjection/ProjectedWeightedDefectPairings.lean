@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMatrixPairing
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectStablePairings
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectMatrixPairing
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectStablePairings
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8400000

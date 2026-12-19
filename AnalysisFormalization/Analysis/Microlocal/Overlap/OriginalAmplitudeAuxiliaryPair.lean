@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAuxiliaryGlobalExistence
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalAmplitudeContraction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudeTraceChange
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalAuxiliaryGlobalExistence
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalAmplitudeContraction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudeTraceChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

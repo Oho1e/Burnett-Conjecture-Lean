@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealCubeFourierModes
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AngularRescaledJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CubeFourierDecay
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RealCubeFourierModes
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AngularRescaledJets
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

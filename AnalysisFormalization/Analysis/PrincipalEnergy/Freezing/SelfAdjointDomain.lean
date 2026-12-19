@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.TestRealization
-import Mathlib.Analysis.InnerProductSpace.LinearPMap
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.TestRealization
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

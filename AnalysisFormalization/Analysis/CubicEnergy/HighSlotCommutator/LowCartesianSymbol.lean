@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3600000

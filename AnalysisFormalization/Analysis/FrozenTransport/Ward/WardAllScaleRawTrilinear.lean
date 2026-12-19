@@ -1,11 +1,15 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorAssembly
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualComparable
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTensorAssembly
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLorentzScreenPairing
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualComparable
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleTwoGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleComparableTransfer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7200
@@ -33,7 +37,9 @@ private theorem wardComparableSymbol_eq (ϑ : ℝ → ℝ) (κ : ℝ) (F : Joint
     wardComparableSymbol ϑ κ F x = (comparableSlotWeight ϑ κ x.1 x.2 (wardSignedThird x) : ℂ) *
       wardExtendedTriadSymbol F x := rfl
 
-private abbrev WardEntry := ComplexComponents →ₗ[ℂ] ℂ
+abbrev WardAllScaleRawTrilinearAux.WardEntry := ComplexComponents →ₗ[ℂ] ℂ
+
+open WardAllScaleRawTrilinearAux
 
 def WardAllScaleRawTrilinearSupport.wardEntryLinear (a b : Index) : WardEntry where
   toFun H := H a b
@@ -55,7 +61,7 @@ theorem WardAllScaleRawTrilinearSupport.wardRaisedEntryLinear_apply (m : Tensor2
 
 open WardAllScaleRawTrilinearSupport (wardRaisedEntryLinear_apply)
 
-private def wardPotentialEntryLinear (p : E) (i : Index) : WardEntry :=
+def WardAllScaleRawTrilinearAux.wardPotentialEntryLinear (p : E) (i : Index) : WardEntry :=
   ((‖p‖⁻¹ : ℝ) : ℂ) • (LinearMap.proj i).comp (normalizedGaugePotentialLinear (endpointDirection p))
 
 private theorem wardPotentialEntryLinear_apply (p : E) (i : Index) (H : ComplexComponents) :
@@ -73,7 +79,7 @@ theorem WardAllScaleRawTrilinearSupport.wardRaisedGaugeLinear_apply (m : Tensor2
 
 open WardAllScaleRawTrilinearSupport (wardRaisedGaugeLinear_apply)
 
-private def wardGaugeDotEntryLinear (m : Tensor2) (p q : E) : WardEntry :=
+def WardAllScaleRawTrilinearAux.wardGaugeDotEntryLinear (m : Tensor2) (p q : E) : WardEntry :=
   ∑ i : Index, (q i : ℂ) • wardRaisedGaugeLinear m p i
 
 private theorem wardGaugeDotEntryLinear_apply (m : Tensor2) (p q : E) (H : ComplexComponents) :
@@ -81,7 +87,7 @@ private theorem wardGaugeDotEntryLinear_apply (m : Tensor2) (p q : E) (H : Compl
   simp only [wardGaugeDotEntryLinear, LinearMap.sum_apply, LinearMap.smul_apply, smul_eq_mul,
     wardRaisedGaugeLinear_apply, mul_comm]
 
-private def wardScreenQuadraticLinear (m : Tensor2) (p : E) : WardEntry :=
+def WardAllScaleRawTrilinearAux.wardScreenQuadraticLinear (m : Tensor2) (p : E) : WardEntry :=
   ∑ a : Index, ∑ b : Index, ((p a : ℂ) * (p b : ℂ)) • wardRaisedEntryLinear m a b
 
 private theorem wardScreenQuadraticLinear_apply (m : Tensor2) (p : E) (H : ComplexComponents) :
@@ -145,13 +151,13 @@ theorem wardTwoGaugeGaugeRawTrilinear_apply (m : Tensor2) (w : ℝ) (a : E → �
   intro c _
   ring
 
-private def wardHighGaugeFirstTrilinear (m : Tensor2) (q r : E) : WardTensorTrilinear :=
+def WardAllScaleRawTrilinearAux.wardHighGaugeFirstTrilinear (m : Tensor2) (q r : E) : WardTensorTrilinear :=
   (-(1 / 2) : ℂ) • (∑ a : Index, ∑ b : Index, wardThreeProduct (wardRaisedEntryLinear m a b)
        (wardEntryLinear a b) (wardGaugeDotEntryLinear m r q)) +
     ∑ a : Index, ∑ b : Index, ∑ c : Index, (q a : ℂ) • wardThreeProduct (wardRaisedEntryLinear m a b)
       (wardEntryLinear b c) (wardRaisedGaugeLinear m r c)
 
-private def wardHighGaugeSecondTrilinear (m : Tensor2) (p r : E) : WardTensorTrilinear :=
+def WardAllScaleRawTrilinearAux.wardHighGaugeSecondTrilinear (m : Tensor2) (p r : E) : WardTensorTrilinear :=
   (-(1 / 2) : ℂ) • (∑ a : Index, ∑ b : Index, wardThreeProduct (wardEntryLinear a b)
        (wardRaisedEntryLinear m a b) (wardGaugeDotEntryLinear m r p)) +
     ∑ a : Index, ∑ b : Index, ∑ c : Index, (p a : ℂ) • wardThreeProduct (wardEntryLinear b c)

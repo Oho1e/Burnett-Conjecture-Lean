@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenKineticTrace
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CoordinatePhase
-import AnalysisFormalization.Analysis.TransportWard.Amplitude
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenKineticTrace
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CoordinatePhase
+public import AnalysisFormalization.Analysis.TransportWard.Amplitude
+
+@[expose] public section
 
 /-! The actual frozen Fourier ΓΓ coefficient and the ordered complex pairing. -/
 

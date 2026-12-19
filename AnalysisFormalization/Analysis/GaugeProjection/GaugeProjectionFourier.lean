@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
-import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.GaugeProjectionSymbol
+public import AnalysisFormalization.Analysis.Fourier.RadianCoordinateDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000
@@ -16,9 +20,11 @@ open scoped BigOperators FourierTransform Matrix
 abbrev ComplexCovector := Fin 4 → ℂ
 abbrev ComplexComponents := Matrix (Fin 4) (Fin 4) ℂ
 
-private def complexFrequency (ξ : E) : ComplexCovector := fun i => (ξ i : ℂ)
+def GaugeProjectionFourierAux.complexFrequency (ξ : E) : ComplexCovector := fun i => (ξ i : ℂ)
 
-private def complexDirectionProjection (ξ : E) : ComplexComponents :=
+open GaugeProjectionFourierAux
+
+def GaugeProjectionFourierAux.complexDirectionProjection (ξ : E) : ComplexComponents :=
   (directionProjection (fun i => ξ i)).map Complex.ofReal
 
 private theorem complexDirectionProjection_transpose (ξ : E) :

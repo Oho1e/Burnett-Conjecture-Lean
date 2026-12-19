@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowEndpointParaproductLp3
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowEndpointParaproductLp3
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

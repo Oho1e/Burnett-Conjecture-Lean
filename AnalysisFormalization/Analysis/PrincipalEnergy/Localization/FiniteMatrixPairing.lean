@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixNear
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteMatrixNear
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

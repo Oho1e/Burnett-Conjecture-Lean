@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicBaseMarginal
+
+@[expose] public section
 
 /-! Smooth compact tests determine integrable signed densities almost everywhere. -/
 set_option autoImplicit false

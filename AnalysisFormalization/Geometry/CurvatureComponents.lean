@@ -1,4 +1,9 @@
-import AnalysisFormalization.Geometry.IntrinsicCurvature
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicCurvature
+public import Mathlib.Analysis.Calculus.FDeriv.WithLp
+
+@[expose] public section
 
 set_option autoImplicit false
 

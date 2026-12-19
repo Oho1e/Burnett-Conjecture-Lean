@@ -1,10 +1,14 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalCutoffRefinement
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalGlobalAngularConsumer
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffGradient
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Analysis.Normed.Operator.Compact.Basic
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalCutoffRefinement
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularBilateralPrincipal
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalGlobalAngularConsumer
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalCutoffGradient
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+
+@[expose] public section
 
 /-! A given locally represented classical test on the actual two cutoff gradients. -/
 

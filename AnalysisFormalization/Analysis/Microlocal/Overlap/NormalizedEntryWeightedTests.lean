@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralTransfer
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralTransfer
+
+@[expose] public section
 
 /-! Bounded Borel tensor tests of the ordered measures on a common plateau. -/
 

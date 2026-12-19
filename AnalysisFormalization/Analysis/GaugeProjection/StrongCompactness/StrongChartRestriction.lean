@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongOpenSet
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.StrongOpenSet
+
+@[expose] public section
 
 /-! Strong convergence tested in charts whose sources are contained in the open region. -/
 set_option autoImplicit false

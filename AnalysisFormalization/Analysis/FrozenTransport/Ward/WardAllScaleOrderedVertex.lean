@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicCoefficientV03Bridge
-import AnalysisFormalization.Analysis.TransportWard.ComplexWard
-import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenCubicCoefficientV03Bridge
+public import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+public import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6600
@@ -16,7 +20,9 @@ open scoped Matrix
 
 open FrozenCoordinateJets (frozenActionAxisJet_eq_plane)
 
-private abbrev WardActionAxis := ActionSlot OrderedPair
+abbrev WardAllScaleOrderedVertexAux.WardActionAxis := ActionSlot OrderedPair
+open WardAllScaleOrderedVertexAux
+
 abbrev WardActionEntry := OrderedPair × WardActionAxis × WardActionAxis
 
 private theorem wardMetricBasis_expand (H : Mat) :

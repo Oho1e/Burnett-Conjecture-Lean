@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JetCovarianceOperatorGram
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeTensor
-import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
-import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JetCovarianceOperatorGram
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetAmplitudeTensor
+public import AnalysisFormalization.Geometry.Cotangent.CosphereMeasure
+public import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+
+@[expose] public section
 
 /-! The derivative embedding on the actual auxiliary unit cosphere is a Gram isometry. -/
 

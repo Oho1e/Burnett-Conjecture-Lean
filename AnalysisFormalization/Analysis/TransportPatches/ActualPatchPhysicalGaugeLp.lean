@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedFiniteLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 4400

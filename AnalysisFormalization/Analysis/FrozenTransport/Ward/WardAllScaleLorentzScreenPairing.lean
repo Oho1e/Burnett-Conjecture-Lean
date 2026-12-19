@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexDensity
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinPhysical
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexKernel
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexDensity
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualThinPhysical
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeTensor
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleLowGaugeLiePowers
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardLorentzComplexKernel
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleHighGaugePowers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7000

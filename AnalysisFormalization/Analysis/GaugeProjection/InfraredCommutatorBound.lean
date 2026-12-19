@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.InfraredCommutator
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.InfraredCommutator
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ConvolutionEnvelope
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000

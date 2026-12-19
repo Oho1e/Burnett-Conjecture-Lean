@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichFrequency
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.Normed.Operator.NormedSpace
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichFrequency
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FourierPhaseJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProductPartialJets
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

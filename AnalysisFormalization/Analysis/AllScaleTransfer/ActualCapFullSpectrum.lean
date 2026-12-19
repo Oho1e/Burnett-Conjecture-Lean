@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapFirstLow
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableAxialBoxBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianNormalizedFourBranches
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapFirstLow
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableAxialBoxBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianNormalizedFourBranches
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

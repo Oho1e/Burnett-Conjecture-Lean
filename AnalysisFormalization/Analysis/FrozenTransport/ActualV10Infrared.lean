@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.ActualThinFarCubicProfile
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.ActualThinFarCubicProfile
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000

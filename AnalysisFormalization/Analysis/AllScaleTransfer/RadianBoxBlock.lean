@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualGapBoxSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRadialSeries
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualGapBoxSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianRadialSeries
+
+@[expose] public section
 
 /-! # Fourier expansion of a profile on a radian radial block -/
 

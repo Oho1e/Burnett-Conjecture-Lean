@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowHormander
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignWindowSum
-import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakType
-import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationMoment
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelBilinearDual
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeWindowHormander
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinFinite
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignWindowSum
+public import AnalysisFormalization.Analysis.SignedFourierWindow.CalderonWeakType
+public import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationMoment
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelBilinearDual
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

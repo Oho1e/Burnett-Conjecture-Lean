@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartAmplitudePairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartTwoWindowComparison
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeightedSource
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartAmplitudePairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartTwoWindowComparison
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartWeightedSource
+
+@[expose] public section
 
 /-! The angular limit of a receiving-window pairing from its actual
 half-density replacement by finitely many original ordered slots. -/
@@ -33,7 +37,7 @@ open scoped BigOperators ComplexConjugate ContDiff InnerProduct Manifold Topolog
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace E M] [IsManifold Model ∞ M]
 variable [MeasurableSpace M] [BorelSpace M] [SecondCountableTopology M] [T2Space M]
 
-private theorem coeffMul_tsupport_subset (a : D) (f : SchwartzMap E ℂ) :
+theorem ReceivingChartFixedInputLimitAux.coeffMul_tsupport_subset (a : D) (f : SchwartzMap E ℂ) :
     tsupport (coeffMul a f : E → ℂ) ⊆ tsupport (a : E → ℝ) := by
   apply closure_mono
   intro x hx
@@ -42,6 +46,8 @@ private theorem coeffMul_tsupport_subset (a : D) (f : SchwartzMap E ℂ) :
   exact hx (by
     change ((a : E → ℝ) x : ℂ) * f x = 0
     rw [hz, Complex.ofReal_zero, zero_mul])
+
+open ReceivingChartFixedInputLimitAux
 
 /-- The finite source replacement and every angular test use the fixed
 original subsequence and its original cutoff and ordered covariance. -/

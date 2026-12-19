@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.OriginalLipschitzEnergy
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AmplitudeBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.OriginalLipschitzEnergy
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AmplitudeBounds
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

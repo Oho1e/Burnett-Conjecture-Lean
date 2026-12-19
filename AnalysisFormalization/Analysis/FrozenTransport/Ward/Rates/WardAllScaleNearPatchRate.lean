@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhasePatchSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFieldRadialLimit
-import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearActualGradient
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhasePatchSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFieldRadialLimit
+public import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7800

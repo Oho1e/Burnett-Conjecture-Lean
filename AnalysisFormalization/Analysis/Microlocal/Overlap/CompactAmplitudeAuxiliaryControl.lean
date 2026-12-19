@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeCommonControl
-import AnalysisFormalization.Analysis.Microlocal.Overlap.MeasurableLiftedChartAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceCommonControlConsumer
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeCommonControl
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.MeasurableLiftedChartAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceCommonControlConsumer
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000

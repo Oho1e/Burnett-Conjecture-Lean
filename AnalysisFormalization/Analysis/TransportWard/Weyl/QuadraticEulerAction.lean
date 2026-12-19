@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.AffineActionHessian
-import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerSymmetry
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerAffineRegularity
-import Mathlib.Analysis.Calculus.Deriv.Shift
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.AffineActionHessian
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.LinearizedEulerSymmetry
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerAffineRegularity
+public import Mathlib.Analysis.Calculus.Deriv.Shift
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6300000
@@ -40,7 +44,9 @@ private theorem coordinateMetricFirstJet_line {ι : Type*} [Fintype ι]
   simp only [coordinateMetricFirstJet, hd, add_apply,
     smul_apply, fieldSegment, Pi.add_apply, Pi.smul_apply]
 
-private abbrev ActionState (ι : Type*) := Mat × (ActionSlot ι → ℝ)
+abbrev QuadraticEulerActionAux.ActionState (ι : Type*) := Mat × (ActionSlot ι → ℝ)
+
+open QuadraticEulerActionAux
 
 local instance quadraticActionStateDerivativeNormedGroup {ι : Type*} [Fintype ι] :
     NormedAddCommGroup (ActionState ι →L[ℝ] ℝ) :=

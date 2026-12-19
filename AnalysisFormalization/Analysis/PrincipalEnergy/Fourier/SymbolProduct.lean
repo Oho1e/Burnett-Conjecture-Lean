@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

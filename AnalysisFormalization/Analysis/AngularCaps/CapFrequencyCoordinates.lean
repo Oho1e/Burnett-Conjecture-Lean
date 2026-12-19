@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
-import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
+public import AnalysisFormalization.Analysis.AngularCaps.ActualEnlargedCapJets
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 /-! # Frequency chart and its parabolic Jacobian -/
 
@@ -13,10 +17,12 @@ namespace AnalysisFormalization.Analysis.CapFourier
 
 open AnalysisFormalization.Analysis.ProjectiveNullCaps
 
-private def packCoordinates (u : NullFrequencyCoordinates) : Space :=
+def CapFrequencyCoordinatesAux.packCoordinates (u : NullFrequencyCoordinates) : Space :=
   WithLp.toLp 2 ![u.1, u.2.1, u.2.2 0, u.2.2 1]
 
-private def unpackCoordinates (x : Space) : NullFrequencyCoordinates :=
+open CapFrequencyCoordinatesAux
+
+def CapFrequencyCoordinatesAux.unpackCoordinates (x : Space) : NullFrequencyCoordinates :=
   (x 0, x 1, WithLp.toLp 2 ![x 2, x 3])
 
 /-- The two null coordinates are followed by the two screen coordinates. -/

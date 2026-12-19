@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.VectorMeasure.Operations
+module
+
+public import Mathlib.MeasureTheory.VectorMeasure.Operations
+
+@[expose] public section
 
 set_option autoImplicit false
 

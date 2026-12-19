@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapRadialSeminorm
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapAxial
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapRadialSeminorm
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularModeJets
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3900000

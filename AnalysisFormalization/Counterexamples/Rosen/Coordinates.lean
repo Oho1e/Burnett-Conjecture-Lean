@@ -1,12 +1,16 @@
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # Coordinate change and contracted source of the Rosen metric -/
 
@@ -126,7 +130,7 @@ theorem pulledRosen_contractedSource_zero (B ψ : ℝ → ℝ) (point : Fin 4 �
     ring
   have alongV : deriv (fun t => 2 * B (point 0) * deriv B (point 0) * t) (point 1) =
       2 * B (point 0) * deriv B (point 0) := by
-    simpa using ((hasDerivAt_id (point 1)).const_mul (2 * B (point 0) * deriv B (point 0))).deriv
+    simp
   unfold contractedSource
   simp_rw [deriv_densitizedInverse_update B ψ point hBd.continuousAt h]
   fin_cases i <;> simp [explicitFlux, Fin.sum_univ_succ, Function.update_of_ne, alongU, alongV]
@@ -153,7 +157,7 @@ theorem rosenCoordinates_jacobian (B : ℝ → ℝ) (point : Fin 4 → ℝ)
          0,                          0,           0, 1] := by
   have alongU := (hB.hasDerivAt.mul_const (point 1)).deriv
   have alongV : deriv (fun t => B (point 0) * t) (point 1) = B (point 0) := by
-    simpa using ((hasDerivAt_id (point 1)).const_mul (B (point 0))).deriv
+    simp
   ext i j
   fin_cases i <;> fin_cases j <;>
     simp [coordinateJacobian, rosenCoordinates, Function.update_of_ne, alongU, alongV]
@@ -167,7 +171,7 @@ theorem pulledRosenField_eq_jacobian_pullback (B ψ : ℝ → ℝ) (point : Fin 
   rw [rosenCoordinates_jacobian B point hB]
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [Matrix.mul_apply, Matrix.transpose_apply, Fin.sum_univ_succ,
+    simp [Matrix.mul_apply, Fin.sum_univ_succ,
       originalRosenField, rosenCoordinates, pulledRosenField, pulledMetricAt]
   ring
 
@@ -251,7 +255,7 @@ theorem rosenScreenOrthonormalFrame_congr (s t : ℝ) (hs : 0 < s) (ht : 0 < t) 
   ext i j
   fin_cases i <;> fin_cases j <;>
     simp [rosenScreenOrthonormalFrame, pulledMetricAt, rosenStandardLorentz, Matrix.mul_apply,
-      Fin.sum_univ_succ, Matrix.transpose_apply]
+      Fin.sum_univ_succ]
   all_goals nlinarith only [half, normalize s hs, normalize t ht]
 
 theorem determinant_ne_zero_of_rosenLorentz_congr (E g : CoordinateMetric)

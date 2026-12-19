@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedLowerOrderCompleteCubic
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.CompactReceivingCubicCoefficients
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedLowerOrderCompleteCubic
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.FixedInfraredStructure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6200
@@ -37,11 +41,13 @@ private def derivativeOnCoefficientSlot : Lin ≃ Quad where
   left_inv _ := rfl
   right_inv _ := rfl
 
-private def cubicDirectTest (b : E → ℝ) (u : RealEnergyField OrderedPair) (k : Lin) : ℂ :=
+def FrozenCubicActionPairingAux.cubicDirectTest (b : E → ℝ) (u : RealEnergyField OrderedPair) (k : Lin) : ℂ :=
   ∫ x, energyPartial k.1.1.1 (u.1 k.1.2.1) x * energyPartial k.1.1.2 (u.1 k.1.2.2) x *
     conj (radianAction b (u.1 k.2) x)
 
-private def cubicDerivativeTest (b : E → ℝ) (u : RealEnergyField OrderedPair) (k : Lin) : ℂ :=
+open FrozenCubicActionPairingAux
+
+def FrozenCubicActionPairingAux.cubicDerivativeTest (b : E → ℝ) (u : RealEnergyField OrderedPair) (k : Lin) : ℂ :=
   ∫ x, u.1 k.2 x * energyPartial k.1.1.2 (u.1 k.1.2.2) x *
     conj (radianAction b (energyPartial k.1.1.1 (u.1 k.1.2.1)) x)
 

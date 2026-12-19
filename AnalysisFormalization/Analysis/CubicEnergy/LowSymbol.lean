@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSymbols
-import AnalysisFormalization.Analysis.CubicEnergy.SegmentIntegral
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSymbols
+public import AnalysisFormalization.Analysis.CubicEnergy.SegmentIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

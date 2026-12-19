@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

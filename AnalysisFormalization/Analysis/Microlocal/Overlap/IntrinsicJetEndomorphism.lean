@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorNaturality
+
+@[expose] public section
 
 /-! The chart matrices represent an actual endomorphism of the complexified jet fiber. -/
 set_option autoImplicit false

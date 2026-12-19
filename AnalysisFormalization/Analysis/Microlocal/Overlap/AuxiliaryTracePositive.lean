@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
-import AnalysisFormalization.Geometry.CovariantTensorNorm
-import Mathlib.LinearAlgebra.Multilinear.Basis
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+public import AnalysisFormalization.Geometry.CovariantTensorNorm
+public import Mathlib.LinearAlgebra.Multilinear.Basis
+
+@[expose] public section
 
 /-! Positive definiteness of the auxiliary Gram trace on positive amplitude covariances. -/
 

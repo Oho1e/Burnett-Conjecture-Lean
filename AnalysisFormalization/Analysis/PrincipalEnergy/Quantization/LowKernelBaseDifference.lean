@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FixedLowInverseProfiles
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FixedLowInverseProfiles
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

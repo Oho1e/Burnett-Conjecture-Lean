@@ -1,5 +1,9 @@
-import Mathlib.Topology.Sequences
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import Mathlib.Topology.Sequences
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+@[expose] public section
 
 /-!
 # Simultaneous subsequences for countable scalar tests

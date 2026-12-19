@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicPolynomial
-import Mathlib.Tactic.LinearCombination
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.GeneralCubicFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCubicPolynomial
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 11000000

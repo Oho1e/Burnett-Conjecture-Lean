@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproducingWindows
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproductionL2
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ReproducingWindows
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

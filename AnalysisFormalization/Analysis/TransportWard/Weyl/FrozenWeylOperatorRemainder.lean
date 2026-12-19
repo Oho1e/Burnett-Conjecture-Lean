@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.BaseDerivativeBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenWeylSymbolRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.BaseDerivativeBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FrozenWeylSymbolRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.FourierCoordinateAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1900000

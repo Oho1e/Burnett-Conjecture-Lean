@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Cubic.OffNullGradient
-import AnalysisFormalization.Analysis.Cubic.OffNullCutoff
+module
+
+public import AnalysisFormalization.Analysis.Cubic.OffNullGradient
+public import AnalysisFormalization.Analysis.Cubic.OffNullCutoff
+
+@[expose] public section
 
 /-! # Gradient energy with a smooth compactly supported cutoff -/
 

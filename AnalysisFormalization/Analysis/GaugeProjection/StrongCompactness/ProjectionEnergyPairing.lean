@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedPhysicalDensity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectActualComponents
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedPhysicalDensity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+
+@[expose] public section
 
 /-! Parseval expresses each projected energy using unprojected Schwartz inputs. -/
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactFrequencyL2
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.WeightedFourier
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactFrequencyL2
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.WeightedFourier
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredCubicCoefficients
+
+@[expose] public section
 
 /-!
 Uniform coefficient freezing with the derivative and value budgets fixed before the coefficients.

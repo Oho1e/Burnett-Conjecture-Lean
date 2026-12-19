@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.CutoffSandwichSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowFourier
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualRadialWindowFourier
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6500

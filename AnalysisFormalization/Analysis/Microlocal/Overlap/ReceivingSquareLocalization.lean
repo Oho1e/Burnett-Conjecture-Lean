@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
-import AnalysisFormalization.Analysis.Microlocal.SpatialSquarePartition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
+public import AnalysisFormalization.Analysis.Microlocal.SpatialSquarePartition
+
+@[expose] public section
 
 /-! A finite spatial partition for the actual order-zero pairings. -/
 

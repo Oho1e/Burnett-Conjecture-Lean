@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.MaximalChart.CurvatureTransfer
-import AnalysisFormalization.Geometry.IntrinsicDhMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.CurvatureTransfer
+public import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeCoordinates
+
+@[expose] public section
 
 /-! The covariant derivative of an intrinsic bilinear field in a maximal-atlas chart. -/
 

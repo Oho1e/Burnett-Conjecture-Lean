@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.HermitianHessianForm
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
-import AnalysisFormalization.Geometry.SmoothMetricConnection
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.HermitianHessianForm
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+
+@[expose] public section
 
 /-! The actual smooth coordinate metric, density, and phase coefficients. -/
 

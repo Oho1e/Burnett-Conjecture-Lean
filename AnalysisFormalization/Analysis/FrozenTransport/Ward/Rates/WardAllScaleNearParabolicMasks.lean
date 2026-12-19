@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
-import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileSmoothness
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
+public import AnalysisFormalization.Analysis.AngularCaps.WedgeTriad
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6200

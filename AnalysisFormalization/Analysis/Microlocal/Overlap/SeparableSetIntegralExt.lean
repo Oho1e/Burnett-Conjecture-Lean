@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralExt
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.WeightedSetIntegralExt
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

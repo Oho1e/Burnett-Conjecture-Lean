@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
-import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
-import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasChartAmplitudeIntegrability
+public import AnalysisFormalization.Geometry.Cotangent.FixedChartNaturality
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeEntryRecovery
+public import AnalysisFormalization.Counterexamples.Bianchi.UnitNormalization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500
@@ -30,10 +34,12 @@ open scoped ComplexConjugate ContDiff Manifold Matrix
 abbrev AtlasAngularSphere := Metric.sphere (0 : CoordinateSpace) 1
 abbrev AtlasAngularPhase := CoordinateSpace × AtlasAngularSphere
 
-private def nonzeroAngularRepresentative (v : CoordinateSpace) : CoordinateSpace :=
+def AtlasAngularPhaseEncodingAux.nonzeroAngularRepresentative (v : CoordinateSpace) : CoordinateSpace :=
   if v = 0 then coordinateBasis 0 else v
 
-private theorem nonzeroAngularRepresentative_ne_zero (v : CoordinateSpace) :
+open AtlasAngularPhaseEncodingAux
+
+theorem AtlasAngularPhaseEncodingAux.nonzeroAngularRepresentative_ne_zero (v : CoordinateSpace) :
     nonzeroAngularRepresentative v ≠ 0 := by
   by_cases hv : v = 0
   · simpa only [nonzeroAngularRepresentative, ite_eq_left hv] using coordinateBasis.ne_zero 0

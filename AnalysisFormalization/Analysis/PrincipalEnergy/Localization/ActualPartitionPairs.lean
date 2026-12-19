@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteFarPairing
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.FiniteFarPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

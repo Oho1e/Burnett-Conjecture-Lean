@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignSquareIntegral
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignWindowSum
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignSquareIntegral
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignWindowSum
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+
+@[expose] public section
 
 /-! # The upper square-function bound for finite families of annular windows -/
 

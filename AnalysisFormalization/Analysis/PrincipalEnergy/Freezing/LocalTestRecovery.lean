@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftSymbolJets
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LeftSymbolJets
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

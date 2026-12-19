@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.MaximalChart.MetricJet
-import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
-import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedSource
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.MetricJet
+public import AnalysisFormalization.Geometry.MaximalChart.UniformMetric
+public import AnalysisFormalization.Analysis.GaugeProjection.IntrinsicChartProjectedSource
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

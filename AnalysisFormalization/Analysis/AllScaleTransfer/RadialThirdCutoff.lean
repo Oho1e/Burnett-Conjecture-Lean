@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.RadianFrequency
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 /-! # A thick annular cutoff for the signed third frequency -/
 
@@ -60,7 +64,9 @@ theorem signed_productFrequency_mem_annulus {r : ℝ} {p q : E} (hp : ‖p‖ �
   have upper := norm_add_le p q
   exact ⟨by linarith [hq.1], by linarith [hq.2]⟩
 
-private def productOuterBump : ContDiffBump (0 : E) := ⟨3,4,by norm_num,by norm_num⟩
+def RadialThirdCutoffAux.productOuterBump : ContDiffBump (0 : E) := ⟨3,4,by norm_num,by norm_num⟩
+
+open RadialThirdCutoffAux
 
 def thickProductCutoff (r : ℝ) (ξ : E) : ℝ := productOuterBump (r⁻¹ • ξ) - radialLowCutoff (r/8) ξ
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.RicciJetSymbol
+
+@[expose] public section
 
 /-! The range of the original jet endomorphism satisfies the intrinsic principal constraints. -/
 set_option autoImplicit false

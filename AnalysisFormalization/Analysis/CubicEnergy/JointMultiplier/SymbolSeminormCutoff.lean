@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormAnnulus
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormAnnulus
+
+@[expose] public section
 
 /-! # Derivative bounds for multiplication by the fixed annular cutoff -/
 

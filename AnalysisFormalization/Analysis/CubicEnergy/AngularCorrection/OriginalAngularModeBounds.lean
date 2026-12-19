@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalUpperCutoffWeakRecovery
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalUpperCutoffWeakRecovery
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000
@@ -128,8 +132,10 @@ private theorem norm_le_of_firstOrderMass
     ENNReal.toReal_sum (fun j _ => finite j), ← SchwartzMap.norm_toLp] at estimate
   simpa only [highDerivativeLp4Sum, mul_assoc, mul_left_comm, mul_comm] using estimate
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev OriginalAngularModeBoundsAux.Test := SchwartzMap E ℂ
+open OriginalAngularModeBoundsAux
+
+abbrev OriginalAngularModeBoundsAux.LP2 := FirstOrderLp 2
 private abbrev LP4 := FirstOrderLp 4
 
 /-- Estimates on one actual spherical mode before summing the angular series.

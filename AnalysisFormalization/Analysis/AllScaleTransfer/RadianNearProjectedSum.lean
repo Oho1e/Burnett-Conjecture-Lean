@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearAngularSum
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFiniteCapTailFactors
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearAngularSum
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualFiniteCapTailFactors
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianDyadicRemainderTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2500000

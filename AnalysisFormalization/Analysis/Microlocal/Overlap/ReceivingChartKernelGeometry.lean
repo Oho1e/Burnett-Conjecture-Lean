@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Abs
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import AnalysisFormalization.Geometry.MaximalChart.MetricCoordinates
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-! Quantitative geometry for any fixed compatible smooth chart transition.
 The localized Fourier kernel uses its actual determinant half-density. -/

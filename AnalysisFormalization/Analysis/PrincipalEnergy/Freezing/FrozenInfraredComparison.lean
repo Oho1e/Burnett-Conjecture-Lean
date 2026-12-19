@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredWeyl
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedTestOrderZeroAlgebra
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FixedInfraredWeyl
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

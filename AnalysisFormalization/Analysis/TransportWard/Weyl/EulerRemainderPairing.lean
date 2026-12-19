@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderCoefficient
-import AnalysisFormalization.Analysis.TransportWard.Weyl.UniformEulerJetBounds
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderCoefficient
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.UniformEulerJetBounds
+
+@[expose] public section
 
 /-! Identification of the tested principal operator with the actual coordinate Euler remainder. -/
 

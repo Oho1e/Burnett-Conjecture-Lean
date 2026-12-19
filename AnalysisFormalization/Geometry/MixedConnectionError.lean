@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.MixedTensorNorm
-import AnalysisFormalization.Geometry.RiemannianVolume
+module
+
+public import AnalysisFormalization.Geometry.MixedTensorNorm
+public import AnalysisFormalization.Geometry.RiemannianVolume
+
+@[expose] public section
 
 /-! The physical (1,2) auxiliary norm of the actual coordinate connection
 error. L-infinity is represented by the scalar physical norm function, not

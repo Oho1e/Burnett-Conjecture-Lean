@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedChartAuxiliaryMeasureChange
-import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedChartAuxiliaryMeasureChange
+public import AnalysisFormalization.Analysis.Microlocal.PhysicalChartCover
+
+@[expose] public section
 
 /-! The common original chart laws determine the global auxiliary change on the cotangent bundle. -/
 

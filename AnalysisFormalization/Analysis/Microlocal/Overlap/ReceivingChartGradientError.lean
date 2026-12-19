@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartSourceCutoffs
-import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartSourceCutoffs
+public import AnalysisFormalization.Analysis.Fourier.SchwartzDensity
+
+@[expose] public section
 
 /-! Strong error between the actual receiving jet and the transported ordered source jets. -/
 

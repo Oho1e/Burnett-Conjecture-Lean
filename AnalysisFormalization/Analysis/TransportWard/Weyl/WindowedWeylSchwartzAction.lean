@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylKernel
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylBaseSupport
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylFullSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylKernel
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylBaseSupport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2100000

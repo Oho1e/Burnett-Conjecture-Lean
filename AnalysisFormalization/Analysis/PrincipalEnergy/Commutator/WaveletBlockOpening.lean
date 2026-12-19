@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletJetIntegral
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletEnvelopeSchur
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletJetIntegral
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.WaveletEnvelopeSchur
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4100000

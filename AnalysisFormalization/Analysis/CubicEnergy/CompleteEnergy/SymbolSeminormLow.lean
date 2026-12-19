@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLowSegment
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormLowSegment
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 /-! # Sphere derivative estimates for the low and high symbols -/
 

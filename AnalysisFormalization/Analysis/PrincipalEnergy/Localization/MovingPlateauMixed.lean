@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauMixedIntegrand
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MovingPlateauMixedIntegrand
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

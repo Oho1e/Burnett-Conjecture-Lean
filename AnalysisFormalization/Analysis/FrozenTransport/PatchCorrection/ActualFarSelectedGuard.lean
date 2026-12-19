@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarFrequencyEnergy
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualFarFrequencyEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5800000

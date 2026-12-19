@@ -1,6 +1,10 @@
-import AnalysisFormalization.Algebra.ComplexPolarization
-import AnalysisFormalization.Algebra.NullScreen
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import AnalysisFormalization.Algebra.ComplexPolarization
+public import AnalysisFormalization.Algebra.NullScreen
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+
+@[expose] public section
 
 noncomputable section
 

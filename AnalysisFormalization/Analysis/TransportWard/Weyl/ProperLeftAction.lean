@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProperActionLocalization
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProperActionLocalization
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+
+@[expose] public section
 
 /-! Proper support of the same left action, read from a physical cutoff sandwich. -/
 

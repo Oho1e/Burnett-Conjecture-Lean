@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearFixedCapProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9300

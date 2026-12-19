@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualBound
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoffLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualBound
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualCutoffLp
+
+@[expose] public section
 
 /-! # Bilinear bounds for inputs specified by integrable spectra -/
 
@@ -14,10 +18,12 @@ open AnalysisFormalization.Analysis.SignedFourierWindow
 open MeasureTheory Metric Filter CMBilinearDual
 open scoped ContDiff ENNReal FourierTransform RealInnerProductSpace Topology
 
-private def spectralPhase (x : E) (y : Joint) : ℂ :=
+def CMBilinearDualInputsAux.spectralPhase (x : E) (y : Joint) : ℂ :=
   Complex.exp ((↑(2 * Real.pi * (inner ℝ y.1 x + inner ℝ y.2 x)) : ℂ) * Complex.I)
 
-private def spectralDensity (m : Joint → ℝ) (F G : E → ℂ) (x : E) (y : Joint) : ℂ :=
+open CMBilinearDualInputsAux
+
+def CMBilinearDualInputsAux.spectralDensity (m : Joint → ℝ) (F G : E → ℂ) (x : E) (y : Joint) : ℂ :=
   (m y : ℂ) * (spectralPhase x y * (F y.1 * G y.2))
 
 def jointSpectralBilinear (m : Joint → ℝ) (F G : E → ℂ) (x : E) : ℂ :=

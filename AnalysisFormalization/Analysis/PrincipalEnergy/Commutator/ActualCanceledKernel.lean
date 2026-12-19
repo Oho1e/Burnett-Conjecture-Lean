@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualFullCommutatorKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductSeparatedPair
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualFullCommutatorKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductSeparatedPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

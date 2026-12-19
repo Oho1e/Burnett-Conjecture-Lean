@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDivergenceDefinitions
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RadianWavePhase
+
+@[expose] public section
 
 set_option autoImplicit false
 

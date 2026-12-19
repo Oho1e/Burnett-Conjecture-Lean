@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.CoordinateCovariantDerivative
+module
+
+public import AnalysisFormalization.Geometry.CoordinateCovariantDerivative
+
+@[expose] public section
 
 /-!
 # The induced tensor connection and metric compatibility in coordinates

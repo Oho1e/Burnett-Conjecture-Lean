@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionVariation
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.PrincipalVariationDensityBridge
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionVariation
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import AnalysisFormalization.Analysis.FrozenTransport.V03SegmentTaylor
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

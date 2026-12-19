@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
-import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicShellInversionLimit
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierConjugation
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.DyadicShellInversionLimit
+
+@[expose] public section
 
 /-! Strong convergence of the actual normalized Fourier conjugation error
 for weakly null inputs, in any compatible pair of smooth charts. -/

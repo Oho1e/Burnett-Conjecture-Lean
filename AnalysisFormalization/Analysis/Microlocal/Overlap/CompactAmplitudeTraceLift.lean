@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartCosphereControlMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudeOverlap
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartCosphereControlMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedAmplitudeOverlap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 2500

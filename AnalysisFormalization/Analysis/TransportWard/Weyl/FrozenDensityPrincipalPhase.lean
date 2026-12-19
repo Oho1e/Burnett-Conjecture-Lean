@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
-import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.V03MetricActionCoefficient
+public import AnalysisFormalization.Counterexamples.Bianchi.RayIdentification
+
+@[expose] public section
 
 /-! The symbol of the frozen coordinate density Euler principal field and
 its Hamilton derivative with respect to a scalar test. -/

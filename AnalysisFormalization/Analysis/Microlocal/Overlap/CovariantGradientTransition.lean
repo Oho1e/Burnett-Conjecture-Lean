@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradient
-import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelGeometry
-import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradient
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.KernelGeometry
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
+
+@[expose] public section
 
 /-!
 # One localized tensor gradient on a preferred-chart overlap

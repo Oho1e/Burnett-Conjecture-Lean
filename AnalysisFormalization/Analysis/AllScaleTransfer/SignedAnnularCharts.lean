@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapBoxExtension
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualCapBoxExtension
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularTraceSeries
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3200000

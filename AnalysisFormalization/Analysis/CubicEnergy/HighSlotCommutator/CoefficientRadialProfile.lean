@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientWindowTelescoping
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.CoefficientWindowTelescoping
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

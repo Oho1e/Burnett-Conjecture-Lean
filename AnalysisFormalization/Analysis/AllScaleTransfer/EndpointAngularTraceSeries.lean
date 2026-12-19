@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
-import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EndpointAngularMultiplier
+public import AnalysisFormalization.Analysis.AllScaleTransfer.GapBoxSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowRatioSplit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000
@@ -79,17 +83,19 @@ theorem exists_endpointTail_radii {α : ℝ} (hα : 0 < α) (hαone : α ≤ 1) 
     rw [← t_sq] at hsquare
     exact ((sq_le_sq₀ (norm_nonneg _) t_nonneg).mp hsquare).trans tr.le
 
-private def firstBoxCLM : BoxSpace →L[ℝ] E :=
+def EndpointAngularTraceSeriesAux.firstBoxCLM : BoxSpace →L[ℝ] E :=
   ({toFun := firstInput
     map_add' := fun _ _ => by ext i; rfl
     map_smul' := fun _ _ => by ext i; rfl} : BoxSpace →ₗ[ℝ] E).toContinuousLinearMap
 
-private def secondBoxCLM : BoxSpace →L[ℝ] E :=
+open EndpointAngularTraceSeriesAux
+
+def EndpointAngularTraceSeriesAux.secondBoxCLM : BoxSpace →L[ℝ] E :=
   ({toFun := secondInput
     map_add' := fun _ _ => by ext i; rfl
     map_smul' := fun _ _ => by ext i; rfl} : BoxSpace →ₗ[ℝ] E).toContinuousLinearMap
 
-private def endpointBoxAngles : BoxSpace →L[ℝ] Angles :=
+def EndpointAngularTraceSeriesAux.endpointBoxAngles : BoxSpace →L[ℝ] Angles :=
   (endpointTail.comp firstBoxCLM).prod (endpointTail.comp secondBoxCLM)
 
 def endpointBoxTraceMap : BoxSpace →L[ℝ] Point := endpointBoxAngles.prod 0

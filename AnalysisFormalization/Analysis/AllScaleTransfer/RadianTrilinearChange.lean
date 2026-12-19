@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.LinearFourierChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

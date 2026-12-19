@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
+
+@[expose] public section
 
 /-! The Hessian of the actual first-order `ΓΓ` density, evaluated on the complete
 lower metric and first-jet directions. -/
@@ -48,7 +52,9 @@ private theorem hasDerivAt_comp_fieldSegment {V W : Type*}
     simpa only [id_eq, one_smul] using ((hasDerivAt_id t).smul_const h).const_add g
   exact hD.hasFDerivAt.comp_hasDerivAt t hSegment
 
-private abbrev ActionState (ι : Type*) := Mat × (ActionSlot ι → ℝ)
+abbrev AffineActionHessianAux.ActionState (ι : Type*) := Mat × (ActionSlot ι → ℝ)
+
+open AffineActionHessianAux
 
 local instance actionStateDerivativeNormedGroup {ι : Type*} [Fintype ι] :
     NormedAddCommGroup (ActionState ι →L[ℝ] ℝ) :=
@@ -61,7 +67,7 @@ local instance actionStateDerivativeNormedSpace {ι : Type*} [Fintype ι] :
 local instance actionStateNormable {ι : Type*} [Fintype ι] : IsNormableSpace ℝ (ActionState ι) :=
   ⟨⟨normSeminorm ℝ (ActionState ι), norm_withSeminorms ℝ (ActionState ι)⟩⟩
 
-private def actionState {ι : Type*} [Fintype ι] (S : ι → Mat) (g : E → ι → ℝ) (x : E) :
+def AffineActionHessianAux.actionState {ι : Type*} [Fintype ι] (S : ι → Mat) (g : E → ι → ℝ) (x : E) :
     ActionState ι :=
   (assembleMetricComponents S (g x), coordinateMetricFirstJet g x)
 
@@ -72,7 +78,7 @@ private theorem isOpen_actionStateDomain {ι : Type*} [Fintype ι] :
     IsOpen (actionStateDomain : Set (ActionState ι)) :=
   isOpen_nonsingularMetricDomain.preimage continuous_fst
 
-private def actionDensityOnState {ι : Type*} [Fintype ι] (S : ι → Mat) (z : ActionState ι) : ℝ :=
+def AffineActionHessianAux.actionDensityOnState {ι : Type*} [Fintype ι] (S : ι → Mat) (z : ActionState ι) : ℝ :=
   metricActionDensity z.1 (metricJetOfComponents S z.2)
 
 private theorem contDiffOn_actionDensityOnState {ι : Type*} [Fintype ι] (S : ι → Mat) :

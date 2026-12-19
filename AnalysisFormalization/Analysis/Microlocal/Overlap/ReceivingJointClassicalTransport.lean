@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularTransportedOperator
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingHalfDensityOperator
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.JointAngularTransportedOperator
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingHalfDensityOperator
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingSquareLocalization
+
+@[expose] public section
 
 /-! Transport of an actual classical operator including its compact residual. -/
 set_option autoImplicit false

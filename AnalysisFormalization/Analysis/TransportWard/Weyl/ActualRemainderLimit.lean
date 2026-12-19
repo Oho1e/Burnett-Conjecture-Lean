@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderCoefficient
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualRemainderCoefficient
+
+@[expose] public section
 
 /-! The true Taylor coefficient in the original scalar order-one test pairing. -/
 

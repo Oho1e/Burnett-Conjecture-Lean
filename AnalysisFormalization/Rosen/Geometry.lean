@@ -1,15 +1,19 @@
-import AnalysisFormalization.Counterexamples.Rosen.Kinetic
-import AnalysisFormalization.Geometry.BackgroundConnection
-import AnalysisFormalization.Geometry.CurvatureDifference
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import Mathlib.LinearAlgebra.Matrix.Symmetric
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import AnalysisFormalization.Counterexamples.Rosen.Kinetic
+public import AnalysisFormalization.Geometry.BackgroundConnection
+public import AnalysisFormalization.Geometry.CurvatureDifference
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # The metric, curvature, and Hamiltonian of a two-polarization plane wave -/
 

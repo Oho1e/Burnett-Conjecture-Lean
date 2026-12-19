@@ -1,19 +1,23 @@
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Shift
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Analysis.ODE.PicardLindelof
-import Mathlib.Analysis.ODE.ExistUnique
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Shift
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Analysis.ODE.PicardLindelof
+public import Mathlib.Analysis.ODE.ExistUnique
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-! # The two-scale phase and its oscillatory primitive -/
 
@@ -877,9 +881,11 @@ theorem exists_smooth_rosen_sequence_c1 :
 open MeasureTheory
 open scoped ENNReal
 
-private abbrev rosenOpenInterval : Set ℝ := Ioo (-(1 / 4) : ℝ) (1 / 4)
+abbrev PhaseAux.rosenOpenInterval : Set ℝ := Ioo (-(1 / 4) : ℝ) (1 / 4)
 
-private abbrev rosenIntervalVolume : Measure ℝ := volume.restrict rosenOpenInterval
+open PhaseAux
+
+abbrev PhaseAux.rosenIntervalVolume : Measure ℝ := volume.restrict rosenOpenInterval
 
 private theorem rosenIntervalVolume_real_univ :
     rosenIntervalVolume.real Set.univ = (1 / 2 : ℝ) := by

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RadianLeftFullSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

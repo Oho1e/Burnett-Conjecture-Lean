@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableAxialLocalization
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteShiftRemainderNumerator
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableAxialLocalization
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualComparableBoxBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteShiftRemainderNumerator
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

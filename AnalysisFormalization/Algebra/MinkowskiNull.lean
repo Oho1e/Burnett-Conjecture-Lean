@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.HermitianScreen
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import AnalysisFormalization.Algebra.HermitianScreen
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 noncomputable section
 

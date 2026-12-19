@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Sobolev.Pairing
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.Pairing
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 /-! # Fourier energy of the L² test jet -/
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
-import AnalysisFormalization.Counterexamples.Bianchi.Geometry
-import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+public import AnalysisFormalization.Counterexamples.Bianchi.Geometry
+public import AnalysisFormalization.Geometry.IntrinsicScalarEinstein
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

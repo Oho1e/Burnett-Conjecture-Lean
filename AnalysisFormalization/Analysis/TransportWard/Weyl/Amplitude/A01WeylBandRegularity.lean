@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactFrequencyKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyKernel
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactFrequencyKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.LowFrequencyKernel
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.ActualDerivative
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.SourceDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

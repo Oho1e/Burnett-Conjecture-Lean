@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRadianPair
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeRadianPair
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000

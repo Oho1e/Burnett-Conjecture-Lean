@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeActualFourierJets
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.RadianJointProfileData
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.CompactAmplitudeActualFourierJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

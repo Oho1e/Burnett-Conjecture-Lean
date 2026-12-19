@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelAtScale
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ParaproductKernelAtScale
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

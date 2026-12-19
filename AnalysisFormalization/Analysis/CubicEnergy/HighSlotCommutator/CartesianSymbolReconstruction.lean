@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.FullCartesianHighSlotBound
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.FullCartesianHighSlotBound
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianQuantitative
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000
@@ -11,8 +15,10 @@ open AnalysisFormalization.A02.FrequencySplit
 open Filter Metric MeasureTheory Set
 open scoped Topology ContDiff ENNReal NNReal
 
-private def rebuildRamp (a b t : ℝ) : ℝ :=
+def CartesianSymbolReconstructionAux.rebuildRamp (a b t : ℝ) : ℝ :=
   Real.smoothTransition ((t-a)/(b-a))
+
+open CartesianSymbolReconstructionAux
 
 private theorem rebuildRamp_zero {a b t : ℝ} (hab : a<b) (ht : t≤a) :
     rebuildRamp a b t=0 :=
@@ -25,23 +31,23 @@ private theorem rebuildRamp_one {a b t : ℝ} (hab : a<b) (ht : b≤t) :
 private theorem rebuildRamp_smooth (a b : ℝ) : ContDiff ℝ ∞ (rebuildRamp a b) :=
   Real.smoothTransition.contDiff.comp ((contDiff_id.sub contDiff_const).div_const (b-a))
 
-private def rebuildRadius (ρ : ℝ) : ℝ := (ρ+1/2)/2
+def CartesianSymbolReconstructionAux.rebuildRadius (ρ : ℝ) : ℝ := (ρ+1/2)/2
 
-private def rebuildHighWindow (R : ℝ) : ℝ → ℝ := rebuildRamp R (R+1)
+def CartesianSymbolReconstructionAux.rebuildHighWindow (R : ℝ) : ℝ → ℝ := rebuildRamp R (R+1)
 
-private def rebuildRatioWindow (ρ : ℝ) (t : ℝ) : ℝ :=
+def CartesianSymbolReconstructionAux.rebuildRatioWindow (ρ : ℝ) (t : ℝ) : ℝ :=
   1-rebuildRamp (ρ^2) (rebuildRadius ρ^2) t
 
-private def rebuildLowWindow (ρ R : ℝ) (p : E) : ℝ :=
+def CartesianSymbolReconstructionAux.rebuildLowWindow (ρ R : ℝ) (p : E) : ℝ :=
   1-rebuildRamp ((ρ*(R+1))^2) ((ρ*(R+1)+1)^2) (‖p‖^2)
 
-private def shellProfile (R : ℝ) (B : Joint → ℂ) (z : Joint) : ℂ :=
+def CartesianSymbolReconstructionAux.shellProfile (R : ℝ) (B : Joint → ℂ) (z : Joint) : ℂ :=
   R⁻¹ • B (R • z)
 
-private def rebuildHigh (ρ R : ℝ) (B : Joint → ℂ) : Joint → ℂ :=
+def CartesianSymbolReconstructionAux.rebuildHigh (ρ R : ℝ) (B : Joint → ℂ) : Joint → ℂ :=
   regularizedLowCartesianSymbol (rebuildHighWindow R) (rebuildRatioWindow ρ) (shellProfile R B)
 
-private def rebuildLow (ρ R : ℝ) (B : Joint → ℂ) (x : Joint) : ℂ :=
+def CartesianSymbolReconstructionAux.rebuildLow (ρ R : ℝ) (B : Joint → ℂ) (x : Joint) : ℂ :=
   (1-rebuildHighWindow R ‖x.2‖) • (rebuildLowWindow ρ R x.1 • B x)
 
 /-- Rebuild the high end from the same symbol on one fixed high-frequency

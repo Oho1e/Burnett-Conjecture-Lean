@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensityScalarPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedAngularDensityPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.HalfDensityScalarPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedAngularDensityPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4500000

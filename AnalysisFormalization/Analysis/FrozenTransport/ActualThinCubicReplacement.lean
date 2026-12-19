@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.LinearInputsForCubicPatch
-import AnalysisFormalization.Analysis.FrozenTransport.FixedInfraredCubicPatchReplacement
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.LinearInputsForCubicPatch
+public import AnalysisFormalization.Analysis.FrozenTransport.FixedInfraredCubicPatchReplacement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5300

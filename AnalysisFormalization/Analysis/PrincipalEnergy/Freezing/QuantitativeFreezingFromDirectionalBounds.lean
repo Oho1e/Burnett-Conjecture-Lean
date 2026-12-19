@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalFreezingJetBounds
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.QuantitativeFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.DirectionalFreezingJetBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 12000000
@@ -82,7 +86,6 @@ private theorem legacy_sandwiched_output_zero
   simp [compactRadianAmplitudeTestAction, radianLeftQuantization, compactKernelAction, zeroSymbol,
     fun y => hKSupport x y (Or.inl hxK)]
 
-set_option linter.unusedVariables false in
 theorem exists_symmetric_action_freezing_of_local_classical_amplitude_of_quantitative
     {J : Type} [Fintype J] (C : Index → Index → J → J → J → E → ℝ)
     (hSmooth : ∀ a d i j k, ContDiff ℝ ∞ (C a d i j k))
@@ -140,9 +143,9 @@ theorem exists_symmetric_action_freezing_of_local_classical_amplitude_of_quantit
   have hCoefficientSupport : IsCompact coefficientSupport :=
     isCompact_iUnion (fun p => (hCompact p.1 p.2.1 p.2.2.1 p.2.2.2.1 p.2.2.2.2).isCompact)
   obtain ⟨Rc, hRc⟩ := hCoefficientSupport.isBounded.subset_closedBall (0 : E)
-  let W := max 0 (max Rb (max Ry (max RK Rc)))
-  have hW : 0 ≤ W := le_max_left _ _
-  have hbW : Rb ≤ W := (le_max_left _ _).trans (le_max_right _ _)
+  let W := max P (max Rb (max Ry (max RK Rc)))
+  have hW : 0 ≤ W := hP.le.trans (le_max_left _ _)
+  have hbW : Rb ≤ W := hRP.le.trans (le_max_left _ _)
   have hyW : Ry ≤ W := (le_max_left _ _).trans ((le_max_right Rb _).trans (le_max_right _ _))
   have hkW : RK ≤ W := (le_max_left _ _).trans ((le_max_right Ry _).trans
     ((le_max_right Rb _).trans (le_max_right _ _)))
@@ -193,11 +196,18 @@ theorem exists_symmetric_action_freezing_of_local_classical_amplitude_of_quantit
   obtain ⟨coordinateEstimates, amplitudeBudgets⟩ := amplitude_partials_of_directional_bounds A Rb Ry hA directions
   obtain ⟨Mamp, amplitudeBudget⟩ := amplitudeBudgets N
   have amplitudeInput : FreezingAmplitudeInput A := by
-    refine ⟨hA.jointSmooth, ⟨closedBall (0 : E) Rb ×ˢ closedBall (0 : E) Ry,
-      (isCompact_closedBall _ _).prod (isCompact_closedBall _ _), ?_⟩, coordinateEstimates⟩
+    -- The plateau of the given cutoff is a compact output window.
+    have plateau : IsCompact (ρ ⁻¹' ({1} : Set ℝ)) := by
+      refine (isCompact_closedBall (0 : E) P).of_isClosed_subset
+        (isClosed_singleton.preimage hρ.continuous) ?_
+      intro x hx
+      have hxOne : ρ x = 1 := hx
+      exact ball_subset_closedBall (hρSupport (subset_tsupport ρ (show ρ x ≠ 0 from hxOne.symm ▸ one_ne_zero)))
+    refine ⟨hA.jointSmooth, ⟨(ρ ⁻¹' ({1} : Set ℝ)) ×ˢ closedBall (0 : E) Ry,
+      plateau.prod (isCompact_closedBall _ _), ?_⟩, coordinateEstimates⟩
     intro x y ξ hxy
     by_cases hx : x ∈ closedBall (0 : E) Rb
-    · exact hA.inputSupport x y ξ (fun hy => hxy ⟨hx,hy⟩)
+    · exact hA.inputSupport x y ξ (fun hy => hxy ⟨hρOne x hx,hy⟩)
     · exact hA.outputSupport x y ξ hx
   have kernelInput : FreezingKernelInput K := by
     refine ⟨hK, ?_⟩

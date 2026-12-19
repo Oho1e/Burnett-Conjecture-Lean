@@ -1,10 +1,14 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.VariableWeylScalarRemainder
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylResidualBound
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylCanonicalSymbol
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylLeadingProfile
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylActionSplit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylRemainderPair
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualChartWeylResidualPacket
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.VariableWeylScalarRemainder
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylResidualBound
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylCanonicalSymbol
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WeylLeadingProfile
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylActionSplit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.DensityWeylRemainderPair
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualChartWeylResidualPacket
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2800000

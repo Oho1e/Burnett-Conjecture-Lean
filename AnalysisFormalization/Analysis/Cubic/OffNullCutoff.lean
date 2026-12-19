@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+module
+
+public import AnalysisFormalization.Analysis.Cubic.FrequencyBounds
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import AnalysisFormalization.Analysis.Sobolev.L2Bounds
+
+@[expose] public section
 
 /-! # Gradient errors from multiplication by a compactly supported cutoff -/
 
@@ -26,7 +30,7 @@ theorem cutoff_gradient_identity (χ : Cutoff) {h : Space → ℝ}
       (χ : Space → ℝ) x * CubicExplicit.D i h x = cutoffError χ h i x := by
   change (fderiv ℝ ((χ : Space → ℝ) * h) x) (basis i) - _ = _
   rw [fderiv_mul (test_differentiable χ x) (hh x)]
-  simp only [ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply, smul_eq_mul]
+  simp only [add_apply, smul_apply, smul_eq_mul]
   unfold cutoffError CubicExplicit.D directional
   change (χ : Space → ℝ) x * fderiv ℝ h x (basis i) +
     h x * fderiv ℝ (χ : Space → ℝ) x (basis i) -

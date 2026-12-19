@@ -2,6 +2,30 @@ import Lean
 
 open Lean
 
+-- The last part contains private declarations and the proof terms of public
+-- theorems. Check the visible signatures against the records we will replay.
+private def completeData (name : Name) : IO ModuleData := do
+  let file ← findOLean name
+  let parts ← readModuleDataParts #[file, OLeanLevel.server.adjustFileName file,
+    OLeanLevel.private.adjustFileName file]
+  let some (md, _) := parts[2]? | throw (IO.userError s!"missing private data: {name}")
+  unless parts.size == 3 && md.isModule && md.constNames == md.constants.map (·.name) do
+    throw (IO.userError s!"unexpected module layout: {name}")
+  let mut full : Std.HashMap Name ConstantInfo := {}
+  for c in md.constants do
+    if full.contains c.name then throw (IO.userError s!"duplicate record: {c.name}")
+    full := full.insert c.name c
+  for i in [:2] do
+    let some (part, _) := parts[i]? | throw (IO.userError s!"missing part: {name}")
+    for c in part.constants do
+      let some record := full[c.name]? | throw (IO.userError s!"missing record: {c.name}")
+      unless record.type == c.type && record.levelParams == c.levelParams do
+        throw (IO.userError s!"signature mismatch: {c.name}")
+      if let some body := c.value? (allowOpaque := true) then
+        unless record.value? (allowOpaque := true) == some body do
+          throw (IO.userError s!"value mismatch: {c.name}")
+  return md
+
 -- Inspect the value of every project record *before*
 -- merging its dependency edges. Resolve external names in an external-only environment.
 private def uses (ci : ConstantInfo) : NameSet := Id.run do
@@ -87,7 +111,7 @@ private def verify (file out : String) : IO Unit := do
     let n := m.toName
     if visited.contains n then throw (IO.userError "repeated input module")
     visited := visited.insert n
-    let (md,_) ← readModuleData (← findOLean n)
+    let md ← completeData n
     for i in md.imports do
       if !(Name.isPrefixOf `AnalysisFormalization i.module) && !ext.contains i then
         ext := ext.push i
@@ -136,8 +160,8 @@ private def verify (file out : String) : IO Unit := do
   IO.println s!"modules {modules.size} records {all.size} unique {names.toArray.size}"
   IO.println s!"repeated names {repeats.toArray.size} records with these names {copies} base collisions {overlap.toArray.size}"
   IO.println s!"direct external names {direct} external closure {seen.size} axioms {axs}"
-  unless modules.size == 2294 && all.size == 28481 && names.toArray.size == 28263 &&
-      repeats.toArray.size == 149 && copies == 367 && overlap.toArray.size == 3 do
+  unless modules.size == 2294 && all.size == 28500 && names.toArray.size == 28287 &&
+      repeats.toArray.size == 145 && copies == 358 && overlap.toArray.size == 3 do
     throw (IO.userError "unexpected inventory")
   unless axs.size == 3 && axs.all (#[`propext, `Classical.choice, `Quot.sound].contains ·) do
     throw (IO.userError "unexpected axiom set")

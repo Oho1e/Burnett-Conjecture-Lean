@@ -10,7 +10,7 @@ shell. A first build requires network access to fetch dependencies.
 
 ```sh
 lake exe cache get
-lake build
+lake --wfail build
 ```
 
 The toolchain is Lean 4.36.0. The [manifest](../lake-manifest.json) fixes
@@ -45,8 +45,8 @@ Use a fresh directory if you need to preserve existing files of those names.
 
 ```sh
 python3 -c "import json,sys;sys.path.insert(0,'ci');import run;print(json.dumps(run.source()[0]))" > modules.json
-lake env lean --threads=2 --tstack=65536 --run ci/Inventory.lean modules.json records.jsonl
-lake env lean --threads=2 --tstack=65536 --run ci/Replay.lean modules.json
+lake env lean --threads=2 --tstack=65536 -DwarningAsError=true --run ci/Inventory.lean modules.json records.jsonl
+lake env lean --threads=2 --tstack=65536 -DwarningAsError=true --run ci/Replay.lean modules.json
 ```
 
 Check that each command exits successfully. The final lines of the two
@@ -54,8 +54,13 @@ Lean checks should respectively read
 
 ```text
 PASS union of direct dependencies from all project copies and external closure
-PASS kernel replay 28254 names, 221 separate proof checks
+PASS kernel replay 28278 names, 216 separate proof checks
 ```
+
+Each project file uses the Lean module system. The build fails on
+warnings. Both checks read the public, server and private parts together,
+verify visible signatures against the full records and use the private
+part to access the proofs.
 
 [Inventory.lean](../ci/Inventory.lean) reads each copy of a declaration
 and follows dependencies into the imported libraries. [Replay.lean](../ci/Replay.lean)
@@ -90,7 +95,7 @@ PY
 Expected SHA-256 of the index for the current source
 
 ```text
-6944229cb79b6ee41dd46b3c66b2a09c1538444e88ced65c4e1e6b9a3e88ed48
+240ff991f2127998c93e8a2d2f0303a5b7056aae00c3ef30ad201061f28bc1bb
 ```
 
 ## Historical Linux checks

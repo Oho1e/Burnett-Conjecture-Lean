@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeFourierWeight
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeFourierWeight
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

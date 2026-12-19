@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianDegreeOne
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianDegreeOne
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianOrderOnePairing
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -8,11 +12,13 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open MeasureTheory Finset AnalysisFormalization.RicciSymbol
 open scoped ContDiff ENNReal ComplexConjugate
 
-private def firstOrderMonomial {J : Type*}
+def SemilinearCubicAux.firstOrderMonomial {J : Type*}
     (q : Index → Index → J → J → J → ℝ) (u v : J → SchwartzMap E ℂ)
     (k : J) (i : (Index × J) × (Index × J)) (x : E) : ℂ :=
   (q i.1.1 i.2.1 i.1.2 i.2.2 k : ℂ) *
     energyPartial i.1.1 (u i.1.2) x * energyPartial i.2.1 (v i.2.2) x
+
+open SemilinearCubicAux
 
 /-- The fixed real coefficients extend complex bilinearly in the two
 first-derivative inputs. Their final index is the output component. -/

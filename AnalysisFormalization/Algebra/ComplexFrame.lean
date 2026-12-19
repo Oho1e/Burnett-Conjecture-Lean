@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.MinkowskiNull
-import AnalysisFormalization.Algebra.TensorFrame
+module
+
+public import AnalysisFormalization.Algebra.MinkowskiNull
+public import AnalysisFormalization.Algebra.TensorFrame
+
+@[expose] public section
 
 noncomputable section
 
@@ -22,14 +26,12 @@ coefficients and all ordered indices retained. -/
 def complexTensor (e : Tensor2) (k : ComplexTensor2) : ComplexTensor2 := fun a b =>
   ∑ i, ∑ j, (e i a : ℂ) * e j b * k i j
 
-set_option warning.simp.otherHead false in
-@[simp] theorem complexCovector_re (e : Tensor2) (v : ComplexCovector) :
+theorem complexCovector_re (e : Tensor2) (v : ComplexCovector) :
     (fun a => (complexCovector e v a).re) = TensorFrame.covector e (fun i => (v i).re) := by
   funext a
   simp [complexCovector, TensorFrame.covector, cf_re_sum, Complex.mul_re]
 
-set_option warning.simp.otherHead false in
-@[simp] theorem complexCovector_im (e : Tensor2) (v : ComplexCovector) :
+theorem complexCovector_im (e : Tensor2) (v : ComplexCovector) :
     (fun a => (complexCovector e v a).im) = TensorFrame.covector e (fun i => (v i).im) := by
   funext a
   simp [complexCovector, TensorFrame.covector, cf_im_sum, Complex.mul_im]

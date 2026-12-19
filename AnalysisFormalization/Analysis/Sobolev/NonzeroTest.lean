@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+
+@[expose] public section
 
 /-! # A smooth compactly supported test with integral one -/
 

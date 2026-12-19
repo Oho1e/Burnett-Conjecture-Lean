@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubicAlgebra
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SemilinearCubicAlgebra
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuantitativeRadianDegreeOne
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

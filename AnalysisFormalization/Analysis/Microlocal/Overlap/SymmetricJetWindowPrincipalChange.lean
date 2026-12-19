@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularPrincipalRegularity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedSymmetricJetOperatorEntries
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRegularScalarTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactSymmetricJetWindowData
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularPrincipalRegularity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedSymmetricJetOperatorEntries
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRegularScalarTransport
+
+@[expose] public section
 
 /-! The same form determines its principal congruence from compact chart windows. -/
 set_option autoImplicit false

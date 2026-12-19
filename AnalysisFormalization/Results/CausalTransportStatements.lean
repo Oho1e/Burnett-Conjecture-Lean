@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
-import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseStrongCausality
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
-import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
-import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingLocalClassicalAssembly
+public import AnalysisFormalization.Geometry.Causality.IntrinsicPiecewiseStrongCausality
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.CosphereMeasure
+public import AnalysisFormalization.Geometry.Cotangent.OpenRegion.Metrics
+public import AnalysisFormalization.Geometry.Cotangent.WeightedMomentumTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 

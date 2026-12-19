@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RegularizedPrincipalGapSymbol
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.RegularizedPrincipalGapSymbol
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.AffineOriginalTestComparison
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

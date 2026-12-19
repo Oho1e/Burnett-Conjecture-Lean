@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualConstantCarleson
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductCover
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalStrong
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ActualConstantCarleson
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.FullActionProperties
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.ParaproductCover
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalStrong
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000
@@ -13,7 +17,9 @@ open MeasureTheory Filter Set Metric AnalysisFormalization.Fourier
 open AnalysisFormalization.Analysis.FirstOrderDyadic AnalysisFormalization.Analysis.CenteredMaximal
 open scoped BigOperators ENNReal NNReal ComplexConjugate
 
-private abbrev UnitVolume : ℝ := (volume : Measure Space).real (ball (0:Space) 1)
+abbrev ActualParaproductAux.UnitVolume : ℝ := (volume : Measure Space).real (ball (0:Space) 1)
+
+open ActualParaproductAux
 
 private theorem unitVolume_pos : 0 < UnitVolume :=
   ENNReal.toReal_pos (measure_ball_pos volume _ zero_lt_one).ne' measure_ball_lt_top.ne
@@ -27,7 +33,7 @@ private theorem real_ball_volume (x : Space) (R : ℝ) (hR : 0≤R) :
   rw [← Measure.addHaar_real_closedBall_eq_addHaar_real_ball volume x R]
   exact real_closedBall_volume x R hR
 
-private def maximalSchwartz (f : SchwartzMap Space ℂ) : Space → ℝ≥0∞ :=
+def ActualParaproductAux.maximalSchwartz (f : SchwartzMap Space ℂ) : Space → ℝ≥0∞ :=
   centeredMax (fun y => ‖f y‖ₑ)
 
 private theorem maximalSchwartz_ne_top (f : SchwartzMap Space ℂ) (y : Space) :
@@ -54,7 +60,7 @@ private theorem norm_integral_ball_le_maximalSchwartz (f : SchwartzMap Space ℂ
     mul_comm] at hReal
   exact hReal
 
-private def compactAverageBound (φ : SchwartzMap Space ℂ) : ℝ :=
+def ActualParaproductAux.compactAverageBound (φ : SchwartzMap Space ℂ) : ℝ :=
   16 * SchwartzMap.seminorm ℝ 0 0 φ * UnitVolume
 
 private theorem compactAverageBound_nonneg (φ : SchwartzMap Space ℂ) :

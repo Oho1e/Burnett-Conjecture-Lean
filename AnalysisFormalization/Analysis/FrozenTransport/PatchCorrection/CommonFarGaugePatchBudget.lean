@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualCorrectionPatchConsumer
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.PatchCorrection.ActualCorrectionPatchConsumer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8500000

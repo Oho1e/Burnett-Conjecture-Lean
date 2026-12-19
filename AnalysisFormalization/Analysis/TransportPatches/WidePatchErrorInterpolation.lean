@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
-import AnalysisFormalization.Analysis.TransportPatches.WideProjectedGradientLp
-import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
-import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorInterpolation
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindowNorm
+public import AnalysisFormalization.Analysis.TransportPatches.WideProjectedGradientLp
+public import AnalysisFormalization.Analysis.TransportPatches.PatchProjectedLpScale
+public import AnalysisFormalization.Analysis.TransportPatches.FrozenErrorInterpolation
+
+@[expose] public section
 
 /-! Interpolate the two actual wide errors using C03 norms of their common input. -/
 set_option autoImplicit false

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradient
-import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensityL2
-import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CovariantGradient
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.TransportedHalfDensityL2
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.Localization
+
+@[expose] public section
 
 /-!
 # Transport the strong error between the two localized gradients

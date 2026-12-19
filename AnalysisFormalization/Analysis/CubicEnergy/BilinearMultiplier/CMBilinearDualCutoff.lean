@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.CMBilinearDualDensity
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+
+@[expose] public section
 
 /-! # Annular approximation of Fourier inputs -/
 
@@ -48,7 +52,7 @@ private theorem dilations_order (n : ℕ) (ξ : E) :
   exact mul_le_mul_of_nonneg_right
     ((inv_le_one_of_one_le₀ (radius_one_le n)).trans (radius_one_le n)) (norm_nonneg _)
 
-private theorem mask_near_zero (n : ℕ) {ξ : E} (h : ‖ξ‖ ≤ (inputCutoffRadius n)⁻¹) :
+theorem CMBilinearDualCutoffAux.mask_near_zero (n : ℕ) {ξ : E} (h : ‖ξ‖ ≤ (inputCutoffRadius n)⁻¹) :
     inputAnnularMask n ξ = 0 := by
   have positive := inputCutoffRadius_pos n
   have small : ‖inputCutoffRadius n • ξ‖ ≤ 1 := by
@@ -56,7 +60,9 @@ private theorem mask_near_zero (n : ℕ) {ξ : E} (h : ‖ξ‖ ≤ (inputCutoff
     exact (mul_le_mul_of_nonneg_left h positive.le).trans_eq (mul_inv_cancel₀ positive.ne')
   rw [inputAnnularMask, bump_one ((dilations_order n ξ).trans small), bump_one small, sub_self]
 
-private theorem mask_far_zero (n : ℕ) {ξ : E} (h : 2 * inputCutoffRadius n ≤ ‖ξ‖) :
+open CMBilinearDualCutoffAux
+
+theorem CMBilinearDualCutoffAux.mask_far_zero (n : ℕ) {ξ : E} (h : 2 * inputCutoffRadius n ≤ ‖ξ‖) :
     inputAnnularMask n ξ = 0 := by
   have positive := inputCutoffRadius_pos n
   have large : 2 ≤ ‖(inputCutoffRadius n)⁻¹ • ξ‖ := by
@@ -81,7 +87,7 @@ theorem inputAnnularMask_eventually_one {ξ : E} (hn : ξ ≠ 0) :
     exact (div_le_iff₀ (norm_pos_iff.mpr hn)).mp ((le_max_right _ _).trans radius)
   rw [inputAnnularMask, bump_one small, bump_zero large, sub_zero]
 
-private def maskedSpectrum (F : E → ℂ) (hF : ContDiffOn ℝ ∞ F {ξ | ξ ≠ 0}) (n : ℕ) :
+def CMBilinearDualCutoffAux.maskedSpectrum (F : E → ℂ) (hF : ContDiffOn ℝ ∞ F {ξ | ξ ≠ 0}) (n : ℕ) :
     SchwartzMap E ℂ := by
   let A (ξ : E) := (inputAnnularMask n ξ : ℂ) * F ξ
   have compact : HasCompactSupport A := by

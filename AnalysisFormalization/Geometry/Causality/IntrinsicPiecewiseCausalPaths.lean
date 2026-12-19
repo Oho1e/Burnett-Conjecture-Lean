@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Causality.IntrinsicCausalChartSegments
-import Mathlib.Analysis.Calculus.Deriv.AffineMap
+module
+
+public import AnalysisFormalization.Geometry.Causality.IntrinsicCausalChartSegments
+public import Mathlib.Analysis.Calculus.Deriv.AffineMap
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

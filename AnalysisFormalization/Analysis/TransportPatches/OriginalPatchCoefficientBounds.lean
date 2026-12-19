@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
-import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.CorrectionCoefficientCutoff
+public import AnalysisFormalization.Analysis.TransportPatches.ScaledCubicPartition
+
+@[expose] public section
 
 /-! The projected corrections use the actual inverse of the original
 metric on each patch. Compactness supplies constants uniform in the

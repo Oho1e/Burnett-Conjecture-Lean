@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.AnalyticNearData
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6300
@@ -20,9 +24,11 @@ private theorem continuous_signedAxis (positive : Bool) : Continuous (signedAxis
   · exact head.neg
   · exact head
 
-private def capEndpointAngles (p : Joint) : Angles := (endpointTail p.1, endpointTail p.2)
+def BoundedSignedCapEndpointAux.capEndpointAngles (p : Joint) : Angles := (endpointTail p.1, endpointTail p.2)
 
-private def capEndpointUnitDomain (R : ℝ) : Set Joint :=
+open BoundedSignedCapEndpointAux
+
+def BoundedSignedCapEndpointAux.capEndpointUnitDomain (R : ℝ) : Set Joint :=
   (sphere (0 : E) 1 ×ˢ sphere (0 : E) 1) ∩ capEndpointAngles ⁻¹' capCorrectionAngles R
 
 private def capEndpointSignedDomain (R : ℝ) (s : CapSigns) : Set Joint :=

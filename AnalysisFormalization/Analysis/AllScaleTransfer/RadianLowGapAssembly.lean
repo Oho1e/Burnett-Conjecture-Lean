@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowGapPartition
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
-import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualLowGapPartition
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianTrilinearModeSeries
+public import AnalysisFormalization.Analysis.AllScaleTransfer.EightDimensionalModeSummation
+
+@[expose] public section
 
 /-! # Reconstruction of a separated symbol from its radial gaps -/
 

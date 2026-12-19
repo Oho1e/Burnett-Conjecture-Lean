@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactHomogeneousFrequencyJets
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactHomogeneousFrequencyJets
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ScaledMixedJetConversion
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ScaledSymbolA01
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8500000

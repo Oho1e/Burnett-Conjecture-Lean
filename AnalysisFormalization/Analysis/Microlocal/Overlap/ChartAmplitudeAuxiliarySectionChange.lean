@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereAuxiliaryMeasureChange
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.ChartAuxiliaryEmbedding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CosphereAuxiliaryMeasureChange
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1200000

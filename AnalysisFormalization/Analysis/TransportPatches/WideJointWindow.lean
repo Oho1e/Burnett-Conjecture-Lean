@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindow
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.WideCompatibleWindow
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-! Choose common wide cutoffs with an open base collar for frequency derivatives. -/
 set_option autoImplicit false

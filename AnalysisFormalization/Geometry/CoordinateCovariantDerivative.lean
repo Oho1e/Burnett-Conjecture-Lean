@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.AuxiliaryConnection
-import Mathlib.Analysis.Calculus.FDeriv.Mul
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import Mathlib.Analysis.Calculus.VectorField
+module
+
+public import AnalysisFormalization.Geometry.AuxiliaryConnection
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.Analysis.Calculus.VectorField
+
+@[expose] public section
 
 /-!
 # Covariant differentiation of actual coordinate vector fields

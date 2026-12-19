@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.FrozenScreen.Projection
-import AnalysisFormalization.Algebra.MinkowskiNormalize
-import AnalysisFormalization.Algebra.LorentzPhysical
-import Mathlib.Tactic.Positivity
+module
+
+public import AnalysisFormalization.Analysis.FrozenScreen.Projection
+public import AnalysisFormalization.Algebra.MinkowskiNormalize
+public import AnalysisFormalization.Algebra.LorentzPhysical
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2000000

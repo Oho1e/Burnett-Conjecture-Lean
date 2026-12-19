@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionBound
-import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointBox
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.LowPassCorrectionBound
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SphereEndpointBox
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5400000

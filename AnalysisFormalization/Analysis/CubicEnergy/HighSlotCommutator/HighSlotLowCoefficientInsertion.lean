@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientSum
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientGeometry
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotRadianBlock
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientSum
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotLowCoefficientGeometry
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotRadianBlock
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.HighSlotAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

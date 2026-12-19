@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeCutoffLimit
-import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeFourierWeight
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeCutoffLimit
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.Amplitude.ClassicalAmplitudeFourierWeight
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000
@@ -20,13 +24,15 @@ structure CompactRadianTwoPointOrderOne (a : E → E → E → ℂ) (Rx Ry : ℝ
   orderOneInputDeriv : ∀ j : ℕ, ∃ C : ℝ, 0 ≤ C ∧ ∀ x y ζ,
     ‖iteratedFDeriv ℝ j (fun z => a x z ζ) y‖ ≤ C*(1+‖ζ‖)
 
-private theorem radian_amplitude_input_support
+theorem CompactClassicalAmplitudeReductionAux.radian_amplitude_input_support
     (a : E → E → E → ℂ) (Rx Ry : ℝ) (h : CompactRadianTwoPointOrderOne a Rx Ry) (x ζ : E) :
     tsupport (fun y => a x y ζ) ⊆ closedBall (0 : E) Ry := by
   apply closure_minimal _ isClosed_closedBall
   intro y yne
   by_contra hy
   exact yne (h.inputSupport x y ζ hy)
+
+open CompactClassicalAmplitudeReductionAux
 
 /-- The true input-base Schwartz slice obtained from smoothness and the
 same compact support. -/

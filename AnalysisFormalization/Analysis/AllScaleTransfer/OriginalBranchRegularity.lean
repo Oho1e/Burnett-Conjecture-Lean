@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAnalyticNear
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.OriginalAnalyticNear
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 9000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandLimit
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandLimit
+
+@[expose] public section
 
 /-! # Reconstructing bilinear operators from their spatial convolution blocks -/
 

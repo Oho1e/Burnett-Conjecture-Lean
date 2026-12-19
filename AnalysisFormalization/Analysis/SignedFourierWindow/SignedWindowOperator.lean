@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.WindowL2
-import AnalysisFormalization.Analysis.SignedFourierWindow.HormanderBands
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.WindowL2
+public import AnalysisFormalization.Analysis.SignedFourierWindow.HormanderBands
+
+@[expose] public section
 
 /-! # The same finite window operator in frequency and physical space -/
 

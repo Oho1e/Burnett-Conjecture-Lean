@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCompactMatrixPair
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCompactMatrixPair
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ActualKernelSupport
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighOffSupportAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

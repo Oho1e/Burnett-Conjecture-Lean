@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
-import AnalysisFormalization.Algebra.ComplexPolarization
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
+public import AnalysisFormalization.Algebra.ComplexPolarization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3000000

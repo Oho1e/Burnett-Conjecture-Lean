@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalCrossing
-import AnalysisFormalization.Geometry.Cotangent.CanonicalTestDerivative
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.MaximalCanonicalCrossing
+public import AnalysisFormalization.Geometry.Cotangent.CanonicalTestDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4400000

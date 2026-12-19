@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactAmplitudeCover
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControlFinite
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeOverlap
-import AnalysisFormalization.Geometry.GluedMeasureCompactProjection
-import AnalysisFormalization.Geometry.GluedMeasureSection
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactAmplitudeCover
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControlFinite
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicAmplitudeOverlap
+public import AnalysisFormalization.Geometry.GluedMeasureCompactProjection
+public import AnalysisFormalization.Geometry.GluedMeasureSection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.RotatingNull.ScaledCutoffs
-import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeSplit
-import AnalysisFormalization.Counterexamples.RotatingNull.TimeIntegral
+module
+
+public import AnalysisFormalization.Counterexamples.RotatingNull.ScaledCutoffs
+public import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeSplit
+public import AnalysisFormalization.Counterexamples.RotatingNull.TimeIntegral
+
+@[expose] public section
 
 /-! # Separated spacetime cutoffs and their differentiated integrals -/
 

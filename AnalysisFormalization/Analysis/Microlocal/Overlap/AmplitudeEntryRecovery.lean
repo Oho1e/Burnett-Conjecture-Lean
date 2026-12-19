@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeTransition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
-import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmplitudeTransition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedEntryTransport
+public import AnalysisFormalization.Analysis.Microlocal.OriginalVolumeAuxiliaryAmplitude
+
+@[expose] public section
 
 /-! Recover the ordered amplitude entries from the same true auxiliary-unit jet entries. -/
 

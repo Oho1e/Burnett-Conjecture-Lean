@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.LorentzVolume
-import AnalysisFormalization.Geometry.MixedConnectionError
+module
+
+public import AnalysisFormalization.Geometry.LorentzVolume
+public import AnalysisFormalization.Geometry.MixedConnectionError
+
+@[expose] public section
 
 /-! The auxiliary physical norm of the connection error uses the fixed
 background coordinate density given by the square root of the absolute

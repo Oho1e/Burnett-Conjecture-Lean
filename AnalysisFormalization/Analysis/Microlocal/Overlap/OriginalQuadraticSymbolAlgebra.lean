@@ -1,7 +1,11 @@
-import AnalysisFormalization.Algebra.PhysicalQuotient
-import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
-import AnalysisFormalization.Analysis.Microlocal.Overlap.FactoredPhysicalJetDensity
-import AnalysisFormalization.Analysis.Microlocal.RicciDensityNullMoment
+module
+
+public import AnalysisFormalization.Algebra.PhysicalQuotient
+public import AnalysisFormalization.Analysis.GaugeProjection.StrongCompactness.ReceivingPhysicalCovariance
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.FactoredPhysicalJetDensity
+public import AnalysisFormalization.Analysis.Microlocal.RicciDensityNullMoment
+
+@[expose] public section
 
 /-! The pointwise quadratic algebra in a metric fiber. -/
 

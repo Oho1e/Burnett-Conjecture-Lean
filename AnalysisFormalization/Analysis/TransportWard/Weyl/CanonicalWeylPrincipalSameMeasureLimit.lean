@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualCanonicalWeylRegularity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticClassicalProfile
-import AnalysisFormalization.Analysis.TransportWard.Weyl.SameMeasureNullIntegral
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.ActualCanonicalWeylRegularity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.QuadraticClassicalProfile
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.SameMeasureNullIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

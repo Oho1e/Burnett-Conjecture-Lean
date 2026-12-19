@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RoughAngularWeakTail
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.RoughAngularWeakTail
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -11,9 +15,11 @@ open scoped BigOperators ENNReal Topology
 
 local instance roughUpperFrequencyOneLeTwo : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
-private abbrev Index := Fin 4
+abbrev RoughUpperFrequencyWeakRecoveryAux.Test := SchwartzMap E ℂ
+open RoughUpperFrequencyWeakRecoveryAux
+
+abbrev RoughUpperFrequencyWeakRecoveryAux.LP2 := FirstOrderLp 2
+abbrev RoughUpperFrequencyWeakRecoveryAux.Index := Fin 4
 
 /-- The physical weak form expands using the tested coordinate derivatives
 of the forward correction and its actual high adjoint. -/

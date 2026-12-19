@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionAngularFullBounds
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzDensity
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzFourierLimit
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionSymbolRepresentative
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalWeakDivergenceCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionAngularFullBounds
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzDensity
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionLipschitzFourierLimit
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.CorrectionSymbolRepresentative
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 8000000
@@ -18,8 +22,10 @@ open scoped ComplexConjugate ENNReal NNReal Topology
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 local instance : Fact (1 ≤ (4 : ℝ≥0∞)) := ⟨by norm_num⟩
 
-private abbrev Test := SchwartzMap E ℂ
-private abbrev LP2 := FirstOrderLp 2
+abbrev CorrectionGlobalRoughOutputsAux.Test := SchwartzMap E ℂ
+open CorrectionGlobalRoughOutputsAux
+
+abbrev CorrectionGlobalRoughOutputsAux.LP2 := FirstOrderLp 2
 
 private theorem inner_realSchwartzCoefficient (d : SchwartzMap E ℝ) (w : SchwartzMap E ℂ)
     (y : FirstOrderLp 2) :

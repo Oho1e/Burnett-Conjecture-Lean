@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartTwoScaleAssembly
-import AnalysisFormalization.Analysis.TransportClosure.OriginalKineticAssembly
-import AnalysisFormalization.Analysis.TransportClosure.OriginalRepresentedCoverTransport
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.OriginalChartTwoScaleAssembly
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalKineticAssembly
+public import AnalysisFormalization.Analysis.TransportClosure.OriginalRepresentedCoverTransport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

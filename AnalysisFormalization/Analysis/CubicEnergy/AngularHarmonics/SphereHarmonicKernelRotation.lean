@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicRotationPolynomial
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicRotationEnergy
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicRotationPolynomial
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SphereHarmonicRotationEnergy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 7500000

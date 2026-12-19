@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedVacuumSourceOnChart
+
+@[expose] public section
 
 /-! Propagate an explicit pointwise remainder bound through the actual
 whole-space projection, retaining the measure of the same patch. -/

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.PositiveRiesz
-import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Assembly
-import Mathlib.Basic.Complex.BigOperators
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.PositiveRiesz
+public import AnalysisFormalization.Analysis.Microlocal.MatrixMeasure.Assembly
+public import Mathlib.Basic.Complex.BigOperators
+
+@[expose] public section
 
 /-!
 # Representation of positive matrix functionals on a compact space

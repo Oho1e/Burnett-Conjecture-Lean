@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicRicciFiberSymbol
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapProfiles
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicRicciFiberSymbol
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-! Freezing the actual inverse metric on a chart patch controls the relative phase. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetEndomorphism
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalVacuumIntrinsicAmplitude
+
+@[expose] public section
 
 /-! The covariance acts on the actual symmetric jet fiber. -/
 set_option autoImplicit false

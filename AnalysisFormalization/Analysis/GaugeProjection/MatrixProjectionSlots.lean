@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
-import AnalysisFormalization.Analysis.GaugeProjection.InfraredConvolution
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.HodgePhysicalAction
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedSchwartzIdentities
+public import AnalysisFormalization.Analysis.GaugeProjection.InfraredConvolution
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2900000
@@ -29,9 +33,11 @@ def projectionL2Entry (i j : Fin 4) : ProjectionL2Matrix →L[ℂ] ComplexL2 E :
 def projectionMatrixToL2 (w : ProjectionSchwartzMatrix) : ProjectionL2Matrix :=
   fun i j => (w i j).toLp 2 volume
 
-private def hodgeEntryL2Symbol (i j : Fin 4) : BoundedSymbol E :=
+def MatrixProjectionSlotsAux.hodgeEntryL2Symbol (i j : Fin 4) : BoundedSymbol E :=
   Classical.choose (mikhlin_bounded_symbol (directionProjectionEntry i j)
     (directionProjectionEntry_contDiffOn i j) (directionProjectionEntry_scale i j))
+
+open MatrixProjectionSlotsAux
 
 private theorem hodgeEntryL2Symbol_eq (i j : Fin 4) (ξ : E) :
     hodgeEntryL2Symbol i j ξ = (directionProjectionEntry i j ξ : ℂ) :=
@@ -107,7 +113,7 @@ theorem projectionLeftL2_apply (w : ProjectionL2Matrix) (i j : Fin 4) :
   simp only [projectionLeftL2, ContinuousLinearMap.pi_apply, sum_apply,
     ContinuousLinearMap.comp_apply, projectionL2Entry_apply, hodgeVectorL2Action_apply]
 
-private def projectionInfraredL2Symbol : BoundedSymbol E :=
+def MatrixProjectionSlotsAux.projectionInfraredL2Symbol : BoundedSymbol E :=
   { toFun := fun ν => (gaugeProjectionInfrared ‖tau • ν‖ : ℂ)
     measurable := by
       have hScale : Continuous (fun ν : E => tau • ν) := continuous_const_smul tau

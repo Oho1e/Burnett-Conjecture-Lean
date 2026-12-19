@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchAssembly
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleCyclicCubicExpansion
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadianFourBranchAssembly
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400
@@ -14,9 +18,11 @@ open AnalysisFormalization.Analysis.TransportWardSymbol
 open AnalysisFormalization.Analysis.ProjectiveNullCaps (lowSlotWeight comparableSlotWeight)
 open AnalysisFormalization.V08 (signedCyclicPhase)
 
-private abbrev WardSlotSpectrum := E → ComplexTensor2
+abbrev WardAllScaleCubicBranchAssemblyAux.WardSlotSpectrum := E → ComplexTensor2
 
-private def wardTriadFirstFixedSwap : Joint ≃ᵐ Joint where
+open WardAllScaleCubicBranchAssemblyAux
+
+def WardAllScaleCubicBranchAssemblyAux.wardTriadFirstFixedSwap : Joint ≃ᵐ Joint where
   toFun x := (x.1, -(x.1+x.2))
   invFun x := (x.1, -(x.1+x.2))
   left_inv x := by

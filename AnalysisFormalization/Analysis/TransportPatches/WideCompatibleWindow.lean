@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ActualWideInfraredMultipliers
+
+@[expose] public section
 
 /-! The two cutoff choices coincide on the actual null range on small patches. -/
 

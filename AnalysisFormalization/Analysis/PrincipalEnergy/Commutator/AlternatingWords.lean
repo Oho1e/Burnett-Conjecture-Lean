@@ -1,4 +1,8 @@
-import Mathlib.Analysis.CStarAlgebra.Basic
+module
+
+public import Mathlib.Analysis.CStarAlgebra.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1400000

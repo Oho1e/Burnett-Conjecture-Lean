@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualCyclicFixedInput
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFrozenCubicFullDecomposition
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleActualCyclicFixedInput
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.WardAllScaleFrozenCubicFullDecomposition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7800

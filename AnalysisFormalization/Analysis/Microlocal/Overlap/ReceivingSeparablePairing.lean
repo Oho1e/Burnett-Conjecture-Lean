@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedWeakFourier
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SupportedWeakFourier
+
+@[expose] public section
 
 /-! Concrete separated angular operators on arbitrary original receiving windows. -/
 set_option autoImplicit false

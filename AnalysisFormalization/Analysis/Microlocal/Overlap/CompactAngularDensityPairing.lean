@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularBaseBounds
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntegratedSymbolPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.BaseFourierAngularRegularity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularBaseBounds
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntegratedSymbolPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

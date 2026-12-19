@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearOuterAssembly
-import AnalysisFormalization.Analysis.AllScaleTransfer.SymmetricRadialFourierLimit
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearOuterAssembly
+public import AnalysisFormalization.Analysis.AllScaleTransfer.SymmetricRadialFourierLimit
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4200000

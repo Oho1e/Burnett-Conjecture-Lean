@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.MikhlinPartition
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+
+@[expose] public section
 
 /-! # Bounded angular symbols and strong convergence on L² -/
 

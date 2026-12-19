@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftSymbolRemainder
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.ClassicalLeftSymbolRemainder
+
+@[expose] public section
 
 /-! # The principal symbol of the sandwiched test
 
@@ -114,8 +118,10 @@ def PrincipalAnnulusJetBudgetOn (K : Set E) (raw : E → E → ℝ) (M : ℝ) : 
   ∀ r : ℕ, r ≤ 16 → ∀ j : ℕ, j ≤ 8 → ∀ x ∈ K, ∀ ξ ∈ principalSymbolAnnulus,
     ‖iteratedFDeriv ℝ j (fun y => iteratedFDeriv ℝ r (raw y) ξ) x‖ ≤ M
 
-private def principalWindowSquare (θ : SchwartzMap E ℝ) : SchwartzMap E ℝ :=
+def CutoffSquaredPrincipalSymbolAux.principalWindowSquare (θ : SchwartzMap E ℝ) : SchwartzMap E ℝ :=
   SchwartzMap.bilinLeftCLM (ContinuousLinearMap.mul ℝ ℝ) θ.hasTemperateGrowth θ
+
+open CutoffSquaredPrincipalSymbolAux
 
 /-- Binomial Leibniz factor for the square of the fixed window through spatial order eight. -/
 def cutoffSquaredPrincipalJetFactor (θ : SchwartzMap E ℝ) : ℝ :=

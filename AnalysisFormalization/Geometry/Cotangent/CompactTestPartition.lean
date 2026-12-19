@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ManifoldMetric
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import AnalysisFormalization.Geometry.ManifoldMetric
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! Finite smooth weights for testing tensors over a compact part of an open chart cover. -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudePositiveKernel
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalTracePhysicalContraction
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitudePositiveKernel
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalTracePhysicalContraction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3500

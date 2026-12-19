@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MatrixFormalAdjoint
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.MatrixFormalAdjoint
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

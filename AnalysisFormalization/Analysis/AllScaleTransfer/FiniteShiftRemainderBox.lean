@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteShiftRemainderNumerator
-import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.FiniteShiftRemainderNumerator
+public import AnalysisFormalization.Analysis.AllScaleTransfer.CapRadialNormJets
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CenteredMaximal.MaximalWeak
+module
+
+public import AnalysisFormalization.Analysis.CenteredMaximal.MaximalWeak
+
+@[expose] public section
 
 /-! # Distribution estimates for the centered maximal function -/
 

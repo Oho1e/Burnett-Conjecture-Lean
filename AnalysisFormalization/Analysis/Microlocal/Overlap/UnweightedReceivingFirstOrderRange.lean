@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrder
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrder
+
+@[expose] public section
 
 /-! Localization for a smooth receiving chart system on the actual original jet. -/
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+
+@[expose] public section
 
 /-! Localize an ordinary smooth kernel on both actual chart test slots. -/
 set_option autoImplicit false

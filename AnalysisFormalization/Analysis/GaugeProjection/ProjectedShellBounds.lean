@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Fourier.DyadicKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2200000

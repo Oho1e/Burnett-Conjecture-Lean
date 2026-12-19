@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FiberDisintegration.Weighted
-import Mathlib.Topology.Metrizable.Urysohn
+module
+
+public import AnalysisFormalization.Analysis.FiberDisintegration.Weighted
+public import Mathlib.Topology.Metrizable.Urysohn
+
+@[expose] public section
 
 /-! Disintegration in an ambient target through its actual compact support. -/
 set_option autoImplicit false

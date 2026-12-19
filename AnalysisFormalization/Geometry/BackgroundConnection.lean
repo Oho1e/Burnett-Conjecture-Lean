@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.ConnectionDifference
-import AnalysisFormalization.Geometry.InverseField
-import Mathlib.Analysis.Calculus.ContDiff.Defs
+module
+
+public import AnalysisFormalization.Geometry.ConnectionDifference
+public import AnalysisFormalization.Geometry.InverseField
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+
+@[expose] public section
 
 /-! # Continuity and compact bounds for the computed metric connection -/
 
@@ -68,7 +72,7 @@ theorem continuous_metricConnection_restrict
   have eq : (fun x : K => computedConnection g x) =
       (fun x : K => metricConnection g x (hn x x.property)) :=
     funext fun x => computedConnection_eq_metricConnection g x (hn x x.property) (hs x x.property)
-  exact eq ▸ (continuousOn_computedConnection g U K hU hKU hc hn hs).restrict
+  exact eq ▸ (continuousOn_computedConnection g U K hU hKU hc hn hs).domRestrict
 
 theorem exists_pos_bound_metricConnection
     (g : CoordinateSpace → LinearMap.BilinForm ℝ CoordinateSpace)

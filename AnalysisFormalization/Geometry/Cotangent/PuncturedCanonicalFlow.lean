@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.SmoothCanonicalLocalFlow
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.SmoothCanonicalLocalFlow
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4800000
@@ -18,7 +22,7 @@ open AnalysisFormalization.Geometry.CotangentHamiltonCrossingEnergy
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M]
   [IsManifold Model ∞ M] [T2Space M]
 
-private theorem exists_maximal_punctured_phaseTrajectory (g : Field (M := M))
+theorem PuncturedCanonicalFlowAux.exists_maximal_punctured_phaseTrajectory (g : Field (M := M))
     (hg : IsSmooth g) (hn : IsNondegenerate g) (hs : IsSymmetric g)
     (q : CotangentBundle M) (hq : q ∈ puncturedCotangent) :
     ∃ A : CanonicalTrajectory g q, ∀ B : CanonicalTrajectory g q,
@@ -26,6 +30,8 @@ private theorem exists_maximal_punctured_phaseTrajectory (g : Field (M := M))
   obtain ⟨_, _, _, _, _, hUq, _, _, _, hTraj⟩ := exists_smooth_canonicalHamilton_localFlow g hg hn hs q hq
   obtain ⟨A, _, _⟩ := hTraj q hUq
   exact exists_maximal_canonicalTrajectory g hg hn hs q A
+
+open PuncturedCanonicalFlowAux
 
 /-- The actual maximal trajectory chosen at any punctured initial phase. -/
 def maximalPuncturedTrajectory (g : Field (M := M)) (hg : IsSmooth g)

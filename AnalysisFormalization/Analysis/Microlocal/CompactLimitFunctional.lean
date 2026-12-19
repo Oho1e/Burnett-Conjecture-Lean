@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactSeparableTests
-import AnalysisFormalization.Analysis.Microlocal.CompactSeparableBound
-import AnalysisFormalization.Analysis.Microlocal.DenseRationalFunctional
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactSeparableTests
+public import AnalysisFormalization.Analysis.Microlocal.CompactSeparableBound
+public import AnalysisFormalization.Analysis.Microlocal.DenseRationalFunctional
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -15,10 +19,12 @@ open scoped InnerProduct BigOperators ContDiff Topology
 
 abbrev TestSpace (K : BallData) := C(K.Point × UnitSphere, ℂ)
 
-private def gaussianScalar (r s : ℚ) : ℂ :=
+def CompactLimitFunctionalAux.gaussianScalar (r s : ℚ) : ℂ :=
   (r : ℝ) + Complex.I * (s : ℝ)
 
-private def scaleTerm (r s : ℚ) (p : TermParameters) : TermParameters :=
+open CompactLimitFunctionalAux
+
+def CompactLimitFunctionalAux.scaleTerm (r s : ℚ) (p : TermParameters) : TermParameters :=
   ((MvPolynomial.C r * p.1.1 - MvPolynomial.C s * p.1.2,
     MvPolynomial.C r * p.1.2 + MvPolynomial.C s * p.1.1), p.2)
 

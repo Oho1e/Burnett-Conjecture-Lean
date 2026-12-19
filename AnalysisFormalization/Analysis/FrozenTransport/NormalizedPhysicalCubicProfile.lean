@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.FrozenDensityCubicVertex
-import AnalysisFormalization.Analysis.FrozenTransport.CyclicIntegralExtension
-import AnalysisFormalization.Analysis.FrozenTransport.CompactFarCorrectionProfile
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.FrozenDensityCubicVertex
+public import AnalysisFormalization.Analysis.FrozenTransport.CyclicIntegralExtension
+public import AnalysisFormalization.Analysis.FrozenTransport.CompactFarCorrectionProfile
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

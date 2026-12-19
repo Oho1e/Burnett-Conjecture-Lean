@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedAmplitudeCovariance
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedAmplitudeCovariance
+
+@[expose] public section
 
 /-! Zero physical density on the null cone is equivalent to zero projected covariance. -/
 set_option autoImplicit false

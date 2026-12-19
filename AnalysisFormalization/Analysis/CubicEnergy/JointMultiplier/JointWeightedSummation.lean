@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicPlacements
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointDyadicPlacements
+
+@[expose] public section
 
 /-! # Weighted bounds for the sum of trilinear blocks with a common kernel -/
 

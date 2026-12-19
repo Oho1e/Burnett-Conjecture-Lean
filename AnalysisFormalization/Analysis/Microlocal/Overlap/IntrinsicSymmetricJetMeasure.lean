@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetTraceMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorMeasureNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.IntrinsicJetSymmetricProjection
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingJetTraceMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasJetOperatorMeasureNaturality
+
+@[expose] public section
 
 /-! One intrinsic symmetric jet density and its locally finite measure. -/
 set_option autoImplicit false

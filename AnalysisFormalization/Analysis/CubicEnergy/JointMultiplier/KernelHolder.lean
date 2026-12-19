@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
-import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.FourierPairing
+public import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+public import Mathlib.MeasureTheory.Group.Prod
+
+@[expose] public section
 
 /-! # Uniform Hölder bounds for translated trilinear kernels -/
 

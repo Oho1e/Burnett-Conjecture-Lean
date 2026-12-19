@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymbolChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrderRange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.RawFirstOrderSymbolChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.UnweightedReceivingFirstOrderRange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartGeometricBridge
+
+@[expose] public section
 
 /-! Intrinsic cotangent coordinates for the principal row extracted from a chart action. -/
 set_option autoImplicit false

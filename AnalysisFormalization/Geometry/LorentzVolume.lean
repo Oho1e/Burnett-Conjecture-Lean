@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ChartVolume
-import AnalysisFormalization.Analysis.PositiveDensity
+module
+
+public import AnalysisFormalization.Geometry.ChartVolume
+public import AnalysisFormalization.Analysis.PositiveDensity
+
+@[expose] public section
 
 /-!
 # The actual coordinate density sqrt(abs(det G))

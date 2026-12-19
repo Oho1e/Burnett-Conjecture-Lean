@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.Basic
-import Mathlib.Order.Preorder.Finite
+module
+
+public import Mathlib.MeasureTheory.Measure.Basic
+public import Mathlib.Order.Preorder.Finite
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1500000

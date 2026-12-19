@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
-import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedJets
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearEndpointBudgets
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.ActualNearCapDecomposition
+public import AnalysisFormalization.Analysis.AllScaleTransfer.WeightedJets
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearEndpointBudgets
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

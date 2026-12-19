@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import AnalysisFormalization.Analysis.SignedFourierWindow.TwoAnnularOneLow
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import AnalysisFormalization.Analysis.SignedFourierWindow.TwoAnnularOneLow
+
+@[expose] public section
 
 /-! # Trilinear estimates for the dyadically translated Fourier tests -/
 

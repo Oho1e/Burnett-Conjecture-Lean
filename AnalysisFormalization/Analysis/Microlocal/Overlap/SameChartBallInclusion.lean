@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 

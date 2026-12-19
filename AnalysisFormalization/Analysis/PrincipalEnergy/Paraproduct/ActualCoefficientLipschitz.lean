@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualTwoWindowParaproduct
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Paraproduct.ActualTwoWindowParaproduct
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

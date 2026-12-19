@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhysicalPhaseRecombination
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.CubicPartitionVolume
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhysicalPhaseRecombination
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 6600

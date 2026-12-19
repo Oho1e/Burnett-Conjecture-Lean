@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.BackgroundConnection
+module
+
+public import AnalysisFormalization.Geometry.BackgroundConnection
+
+@[expose] public section
 
 /-!
 # Uniqueness of the torsion-free metric connection coefficients

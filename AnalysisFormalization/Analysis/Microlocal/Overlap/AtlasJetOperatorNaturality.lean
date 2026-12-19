@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasCovectorGramNaturality
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasCovectorGramNaturality
+
+@[expose] public section
 
 /-! The jet covariance endomorphism satisfies the actual chart similarity law. -/
 set_option autoImplicit false

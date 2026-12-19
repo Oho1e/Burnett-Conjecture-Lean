@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignAverage
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignAverage
+
+@[expose] public section
 
 /-! # A lower moment bound for finite signed sums -/
 

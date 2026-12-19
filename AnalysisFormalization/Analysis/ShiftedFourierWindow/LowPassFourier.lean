@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.SchwartzMaximal
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.SchwartzMaximal
+
+@[expose] public section
 
 /-! # The physical kernel of a shifted Fourier window -/
 
@@ -11,7 +15,9 @@ open AnalysisFormalization.Analysis.CenteredMaximal
 open MeasureTheory FourierTransform
 open scoped ENNReal FourierTransform RealInnerProductSpace
 
-private def kernelPhase (t : ℝ) : ℂ := Complex.exp ((↑(2*Real.pi*t) : ℂ)*Complex.I)
+def LowPassFourierAux.kernelPhase (t : ℝ) : ℂ := Complex.exp ((↑(2*Real.pi*t) : ℂ)*Complex.I)
+
+open LowPassFourierAux
 
 private theorem kernelPhase_norm (t : ℝ) : ‖kernelPhase t‖ = 1 :=
   Complex.norm_exp_ofReal_mul_I (2 * Real.pi * t)

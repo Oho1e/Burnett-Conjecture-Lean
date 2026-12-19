@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.WindowedWeylLeftAction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalCoordinateActionBounds
+
+@[expose] public section
 
 /-! Convert the scaled joint jets in A03 to the actual A01 mixed jets,
 retaining the correct frequency decay after a spatial differentiation. -/

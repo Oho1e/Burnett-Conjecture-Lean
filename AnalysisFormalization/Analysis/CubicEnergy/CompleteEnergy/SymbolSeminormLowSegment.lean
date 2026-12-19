@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormSphere
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormIntegral
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.SymbolSeminormSphere
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.SymbolSeminormIntegral
+
+@[expose] public section
 
 /-! # Derivative averages on separated low-frequency segments -/
 

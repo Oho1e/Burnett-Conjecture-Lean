@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Calculus.ContDiff.Comp
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Topology.ContinuousMap.Compact
-import Mathlib.Topology.UniformSpace.HeineCantor
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Topology.UniformSpace.HeineCantor
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000
@@ -25,7 +29,7 @@ variable {T : Type*} {E F : Type u} [TopologicalSpace T] [CompactSpace T]
 def pathSuperposition (f : E → F) (hf : Continuous f) (u : C(T, E)) : C(T, F) :=
   (⟨f, hf⟩ : C(E, F)).comp u
 
-private def pathOperatorLinear (A : C(T, E →L[ℝ] F)) : C(T, E) →ₗ[ℝ] C(T, F) where
+def PathSuperpositionAux.pathOperatorLinear (A : C(T, E →L[ℝ] F)) : C(T, E) →ₗ[ℝ] C(T, F) where
   toFun u := ⟨fun t => A t (u t), A.continuous.clm_apply u.continuous⟩
   map_add' u v := by
     ext t
@@ -34,7 +38,9 @@ private def pathOperatorLinear (A : C(T, E →L[ℝ] F)) : C(T, E) →ₗ[ℝ] C
     ext t
     exact map_smul (A t) r (u t)
 
-private theorem pathOperatorLinear_le (A : C(T, E →L[ℝ] F)) (u : C(T, E)) :
+open PathSuperpositionAux
+
+theorem PathSuperpositionAux.pathOperatorLinear_le (A : C(T, E →L[ℝ] F)) (u : C(T, E)) :
     ‖pathOperatorLinear A u‖ ≤ ‖A‖ * ‖u‖ := by
   apply (ContinuousMap.norm_le (pathOperatorLinear A u) (mul_nonneg (norm_nonneg A) (norm_nonneg u))).mpr
   intro t

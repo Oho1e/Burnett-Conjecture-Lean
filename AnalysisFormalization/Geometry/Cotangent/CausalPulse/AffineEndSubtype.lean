@@ -1,4 +1,8 @@
-import AnalysisFormalization.Geometry.Cotangent.NullTrajectoryContinuation
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.NullTrajectoryContinuation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3500000

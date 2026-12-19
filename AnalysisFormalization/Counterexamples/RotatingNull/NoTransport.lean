@@ -1,6 +1,10 @@
-import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
-import AnalysisFormalization.Counterexamples.RotatingNull.MeasureEstimates
-import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeCutoffs
+module
+
+public import AnalysisFormalization.Counterexamples.RotatingNull.MeasureModel
+public import AnalysisFormalization.Counterexamples.RotatingNull.MeasureEstimates
+public import AnalysisFormalization.Counterexamples.RotatingNull.SpacetimeCutoffs
+
+@[expose] public section
 
 /-! # Obstruction to transported positive moments of the rotating tensor -/
 
@@ -100,7 +104,7 @@ theorem no_transported_positive_representation
       _ = _ := by
         rw [beta_integral χ C R radius]
         dsimp [B]
-        field_simp [radius.ne'] <;> ring
+        field_simp [radius.ne']
   rw [temporalIntegral, errorIntegral, abs_neg,
     abs_of_nonneg (mul_nonneg positiveA.le (pow_nonneg radius.le 3))] at bound
   have linearBound : A * R ≤ B := by
@@ -110,7 +114,7 @@ theorem no_transported_positive_representation
       _ ≤ B * R^2 := bound
   have exactRadius : A * R = B + A := by
     dsimp [R]
-    field_simp [positiveA.ne'] <;> ring
+    field_simp [positiveA.ne']
   linarith only [linearBound, exactRadius, positiveA]
 
 theorem no_exists_transported_positive_representation
@@ -118,7 +122,7 @@ theorem no_exists_transported_positive_representation
     ¬ ∃ μ : Measure (UnitPhase I), IsLocallyFiniteMeasure μ ∧ IsNullSupported I μ ∧
       HasTensorMoments I c μ ∧ HasHamiltonTransport I μ := by
   rintro ⟨μ, localFinite, nullSupport, moments, transport⟩
-  letI : IsLocallyFiniteMeasure μ := localFinite
+  let _ : IsLocallyFiniteMeasure μ := localFinite
   exact no_transported_positive_representation I hI h0 c hc μ nullSupport moments transport
 
 theorem rotating_null_moment_counterexample

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalJets
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylPrincipalFreezing
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactPrincipalJets
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedLeftPrincipalFreezing
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LocalizedWeylPrincipalFreezing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000

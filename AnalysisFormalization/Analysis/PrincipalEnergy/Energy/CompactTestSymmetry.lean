@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.OriginalLipschitzEnergy
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Energy.OriginalLipschitzEnergy
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

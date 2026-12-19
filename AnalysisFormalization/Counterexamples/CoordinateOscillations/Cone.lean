@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Cubic.OffNullGradient
+module
+
+public import AnalysisFormalization.Analysis.Cubic.OffNullGradient
+
+@[expose] public section
 
 set_option autoImplicit false
 

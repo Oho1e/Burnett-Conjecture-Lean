@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowCyclicTest
-import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearLowCyclicTest
+public import AnalysisFormalization.Analysis.TransportWard.ComplexWard
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7400

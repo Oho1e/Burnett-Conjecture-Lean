@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientAuxiliaryMeasureChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AmbientAuxiliaryMeasureChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalPhysicalMeasure
+
+@[expose] public section
 
 /-! One original subsequence and its witnesses give both global auxiliary physical measures. -/
 

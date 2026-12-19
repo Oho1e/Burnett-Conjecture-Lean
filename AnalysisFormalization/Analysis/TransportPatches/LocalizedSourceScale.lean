@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
-import AnalysisFormalization.Geometry.InversePerturbation
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.WholeSpaceProjectedVacuumSource
+public import AnalysisFormalization.Geometry.InversePerturbation
+
+@[expose] public section
 
 /-! Quantitative scale losses of the actual P01 localized vacuum source
 used in the C03 patch budget. -/

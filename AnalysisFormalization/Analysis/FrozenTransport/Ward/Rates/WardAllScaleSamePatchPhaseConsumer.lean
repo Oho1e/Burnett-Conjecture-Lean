@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhasePatchSum
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScalePhasePatchSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 7600
@@ -52,7 +56,7 @@ theorem exists_wardPhysicalPhase_originalPatchFamily
       ∀ ε > 0, ∀ᶠ n in atTop,
         (eLpNorm (orderedGradientValue (diff n)) 3 volume).toReal ≤ Ce * ℓ ^ α * Vj + ε ∧
         (eLpNorm (orderedGradientValue (phase n)) 3 volume).toReal ≤ Ce * ℓ ^ α * Vj + ε) →
-    let Φ (j : LatticeIndex) (n : ℕ) := by
+    let Φ (j : LatticeIndex) (n : ℕ) : ℂ := by
       classical
       exact if hc : x₀ j ∈ K then
         wardPhysicalPhaseRemainder ϑ κ (m (x₀ j)) (w (x₀ j)) (fun ξ => a (x₀ j,ξ))

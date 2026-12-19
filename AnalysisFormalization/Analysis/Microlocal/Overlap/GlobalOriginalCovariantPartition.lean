@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantCutoff
-import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantCutoff
+public import AnalysisFormalization.Geometry.Cotangent.CompactTestPartition
+
+@[expose] public section
 
 /-! Fixed global plateaux and exact finite decompositions of original tests. -/
 set_option autoImplicit false

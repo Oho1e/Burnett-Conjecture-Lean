@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.TransportClosure.HamiltonAntipodalParity
+module
+
+public import AnalysisFormalization.Analysis.TransportClosure.HamiltonAntipodalParity
+
+@[expose] public section
 
 /-! Joint regularity of the actual local Hamiltonian and of a genuine punctured
 cotangent test used in the C04 equations. -/

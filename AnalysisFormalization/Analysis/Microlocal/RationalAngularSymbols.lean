@@ -1,8 +1,12 @@
-import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
-import AnalysisFormalization.Analysis.Sobolev.TestJet
-import AnalysisFormalization.Analysis.Fourier.Projection
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Algebra.MvPolynomial.Basic
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.AngularCommutator.FrequencyKernel
+public import AnalysisFormalization.Analysis.Sobolev.TestJet
+public import AnalysisFormalization.Analysis.Fourier.Projection
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Algebra.MvPolynomial.Basic
+
+@[expose] public section
 
 /-! # A countable family of smooth angular multiplier symbols -/
 

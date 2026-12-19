@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.ActualAngularFirstOrderBound
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularPairing
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.PhysicalAngularMultiplierPairing
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.ActualAngularFirstOrderBound
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.OriginalAngularPairing
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.PhysicalAngularMultiplierPairing
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

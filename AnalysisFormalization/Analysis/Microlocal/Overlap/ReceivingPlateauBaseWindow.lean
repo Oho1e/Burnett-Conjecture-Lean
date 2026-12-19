@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRepresentedSquarePartition
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingRepresentedSquarePartition
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalIntrinsicAmplitude
+
+@[expose] public section
 
 /-! Compact manifold witnesses for the coordinate windows of the square partition. -/
 

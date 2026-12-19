@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.EuclideanGaugeProjection
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.EuclideanGaugeProjection
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinApplications
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2700000

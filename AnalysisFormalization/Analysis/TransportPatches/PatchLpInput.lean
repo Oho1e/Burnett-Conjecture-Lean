@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.TransportPatches.ProjectedRemainderScale
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedFiniteLp
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.ProjectedRemainderScale
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedProjectedFiniteLp
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3800

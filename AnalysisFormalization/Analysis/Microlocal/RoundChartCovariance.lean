@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
-import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.CurlCovariance
+public import AnalysisFormalization.Analysis.Microlocal.CompactJetMatrixDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+
+@[expose] public section
 
 /-! One common refinement supplies the physical measures of a countable chart family. -/
 

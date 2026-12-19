@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LowerCubicCoefficientBudget
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.LowerCubicCoefficientBudget
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.UniformLocalPrincipalSymbolData
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false
@@ -483,9 +487,11 @@ namespace AnalysisFormalization.QuantitativeFreezing.PrincipalBounds
 open Metric Set AnalysisFormalization.RicciSymbol AnalysisFormalization.A02.FrequencySplit
 open scoped ContDiff
 
-private def componentNorms {J F : Type} [NormedAddCommGroup F]
+def CoefficientRatesAux.componentNorms {J F : Type} [NormedAddCommGroup F]
     (f : Index → Index → J → J → J → E → F) : Set ℝ :=
   {r | r = 0 ∨ ∃ a d i j k x, r = ‖f a d i j k x‖}
+
+open CoefficientRatesAux
 
 private theorem componentBounds {J F : Type} [Fintype J] [NormedAddCommGroup F]
     (f : Index → Index → J → J → J → E → F)
@@ -526,7 +532,7 @@ theorem coeffNorms {J : Type} [Fintype J] (C : Index → Index → J → J → J
     (fun a d i j k => (cp a d i j k).fderiv ℝ)
   exact ⟨hm,hl,hv,hd⟩
 
-private def frozenNorms (a : E → E → ℝ) (S : Set E) : Set ℝ :=
+def CoefficientRatesAux.frozenNorms (a : E → E → ℝ) (S : Set E) : Set ℝ :=
   {r | r = 0 ∨ ∃ c ∈ S, ∃ n : ℕ, n ≤ 16 ∧
     ∃ ξ ∈ sphere (0 : E) 1, r = ‖iteratedFDeriv ℝ n (a c) ξ‖}
 

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.RadialThirdCutoff
-import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
-import Mathlib.Data.Int.Interval
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.RadialThirdCutoff
+public import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+public import Mathlib.Data.Int.Interval
+
+@[expose] public section
 
 /-! # The radial correction for a physical frequency ratio -/
 

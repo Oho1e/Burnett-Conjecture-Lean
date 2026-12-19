@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedVacuumSourceBound
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000
@@ -15,7 +19,9 @@ open AnalysisFormalization.Geometry.ConnectionDifference
 open Filter Set
 open scoped BigOperators Topology Matrix.Norms.Elementwise
 
-private abbrev MetricMatrix := Matrix Index Index ℝ
+abbrev UniformLocalizedMetricJetsAux.MetricMatrix := Matrix Index Index ℝ
+
+open UniformLocalizedMetricJetsAux
 
 private theorem continuousOn_metricInverse :
     ContinuousOn (fun A : MetricMatrix => A⁻¹) {A | A.det ≠ 0} := by

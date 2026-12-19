@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandPartition
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowAllLp
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BandPartition
+
+@[expose] public section
 
 /-! # A dyadic profile for smooth degree-zero symbols -/
 

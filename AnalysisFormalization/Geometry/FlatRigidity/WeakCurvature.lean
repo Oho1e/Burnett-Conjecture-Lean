@@ -1,12 +1,16 @@
-import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.Topology.UrysohnsLemma
-import AnalysisFormalization.Analysis.LocalWeakDerivative
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import AnalysisFormalization.Geometry.CurvatureDifference
-import AnalysisFormalization.Geometry.SmoothMetricConnection
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import Mathlib.Tactic.NoncommRing
+module
+
+public import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.Topology.UrysohnsLemma
+public import AnalysisFormalization.Analysis.LocalWeakDerivative
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import AnalysisFormalization.Geometry.CurvatureDifference
+public import AnalysisFormalization.Geometry.SmoothMetricConnection
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 set_option autoImplicit false
 

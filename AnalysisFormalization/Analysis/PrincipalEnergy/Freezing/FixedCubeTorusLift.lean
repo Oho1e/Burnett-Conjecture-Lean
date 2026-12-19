@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
-import Mathlib.Analysis.Fourier.AddCircleMulti
+module
+
+public import AnalysisFormalization.Analysis.SpatialFreezing.FixedCubeFourier
+public import Mathlib.Analysis.Fourier.AddCircleMulti
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

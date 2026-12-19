@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
-import AnalysisFormalization.Analysis.Fourier.Projection
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FirstOrderPairL2Extension
+public import AnalysisFormalization.Analysis.Fourier.Projection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5000000

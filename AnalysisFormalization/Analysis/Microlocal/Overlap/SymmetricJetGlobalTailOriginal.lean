@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantCutoff
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetSeparatedGlobalPairings
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.GlobalOriginalCovariantCutoff
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalSymmetricJetSeparatedGlobalPairings
+
+@[expose] public section
 
 /-! Each true proper-tail term vanishes on the original unrefined sequence. -/
 set_option autoImplicit false

@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
-import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FixedInfraredSchwartzPairing
-import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionSlots
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.GaugeCorrection.OriginalGaugeScreenContraction
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularCorrection.FixedInfraredSchwartzPairing
+public import AnalysisFormalization.Analysis.GaugeProjection.MatrixProjectionSlots
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 2400000
@@ -28,7 +32,7 @@ theorem gaugeCorrectionInfraredSchwartz_fourier (w : SchwartzMap E ℂ) (p : E) 
     radianFourier (gaugeCorrectionInfraredSchwartz w) p = (gaugeCorrectionInfrared ‖p‖ : ℂ) * radianFourier w p :=
   fixedInfraredSchwartz_radianFourier _ _ _ _ _ _ _ _ _
 
-private def gaugeCorrectionBoundedSymbol : BoundedSymbol E := by
+def OriginalGaugeOutputCutoffAux.gaugeCorrectionBoundedSymbol : BoundedSymbol E := by
   let a (ν : E) : ℂ := (gaugeCorrectionInfrared ‖tau • ν‖ : ℂ)
   have hScale : Continuous (fun ν : E => tau • ν) := continuous_id.const_smul tau
   have ha : Continuous a := Complex.continuous_ofReal.comp
@@ -44,6 +48,8 @@ private def gaugeCorrectionBoundedSymbol : BoundedSymbol E := by
   rw [Complex.norm_real, gaugeCorrectionInfrared, gaugeProjectionInfrared,
     Real.norm_of_nonneg (Real.smoothTransition.nonneg _)]
   exact Real.smoothTransition.le_one _
+
+open OriginalGaugeOutputCutoffAux
 
 def gaugeCorrectionOutputL2 : ComplexL2 E →L[ℂ] ComplexL2 E := fourierMultiplier gaugeCorrectionBoundedSymbol
 

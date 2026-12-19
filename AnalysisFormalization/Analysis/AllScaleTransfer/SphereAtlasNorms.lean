@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.AllScaleTransfer.NearProfileBounds
+module
+
+public import AnalysisFormalization.Analysis.AllScaleTransfer.NearProfileBounds
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

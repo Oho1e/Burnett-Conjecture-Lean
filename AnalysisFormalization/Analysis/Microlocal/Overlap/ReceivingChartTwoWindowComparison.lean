@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRepresentedPairing
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartRepresentedPairing
+
+@[expose] public section
 
 /-! Cross-chart comparison for two separately localized inputs. -/
 

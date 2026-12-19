@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LocalClassicalFullSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingOriginalSourceReplacement
+
+@[expose] public section
 
 /-! A left window converts a bilateral classical representation to the actual local operator class. -/
 set_option autoImplicit false

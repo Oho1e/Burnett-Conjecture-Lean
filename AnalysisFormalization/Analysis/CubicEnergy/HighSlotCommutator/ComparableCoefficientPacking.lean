@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientTail
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableDyadicScales
-import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableCoefficientTail
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.ComparableDyadicScales
+public import AnalysisFormalization.Analysis.SignedFourierWindow.AnnularSquareLp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4300000

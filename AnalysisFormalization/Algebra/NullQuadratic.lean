@@ -1,5 +1,9 @@
-import AnalysisFormalization.Algebra.QuadraticExpansion
-import AnalysisFormalization.Algebra.NullKernel
+module
+
+public import AnalysisFormalization.Algebra.QuadraticExpansion
+public import AnalysisFormalization.Algebra.NullKernel
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableSymbolAction
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.SummableSymbolAction
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5600000

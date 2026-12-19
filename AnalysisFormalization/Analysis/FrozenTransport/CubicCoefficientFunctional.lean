@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.InfraredCubicContinuity
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.InfraredCubicContinuity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 5300
@@ -36,7 +40,7 @@ def cubicQuadraticEntries {J : Type} (q : Index → Index → J → J → J → 
     CubicQuadraticIndex J → ℝ :=
   fun a => q a.2.1.1 a.2.2.1 a.2.1.2 a.2.2.2 a.1
 
-private def realHermitianTest (m : E → ℝ) (g : SchwartzMap E ℂ)
+def CubicCoefficientFunctionalAux.realHermitianTest (m : E → ℝ) (g : SchwartzMap E ℂ)
     (hg : MemLp (radianAction m g) (ENNReal.ofReal 3) volume) : SchwartzMap E ℂ →ₗ[ℝ] ℝ where
   toFun f := 2 * (∫ x, f x * conj (radianAction m g x)).im
   map_add' f h := by
@@ -53,6 +57,8 @@ private def realHermitianTest (m : E → ℝ) (g : SchwartzMap E ℂ)
       zero_mul]
     ring
 
+open CubicCoefficientFunctionalAux
+
 private theorem realHermitianTest_apply (m : E → ℝ) (g f : SchwartzMap E ℂ)
     (hg : MemLp (radianAction m g) (ENNReal.ofReal 3) volume) :
     realHermitianTest m g hg f = 2 * (∫ x, f x * conj (radianAction m g x)).im := rfl
@@ -63,13 +69,13 @@ private def productRightLinear (f : SchwartzMap E ℂ) : SchwartzMap E ℂ →�
 private theorem productRightLinear_apply (f g : SchwartzMap E ℂ) :
     productRightLinear g f = energyProduct f g := rfl
 
-private def linearCoefficientTerm {J : Type} [Fintype J] (m : E → ℝ) (u : RealEnergyField J)
+def CubicCoefficientFunctionalAux.linearCoefficientTerm {J : Type} [Fintype J] (m : E → ℝ) (u : RealEnergyField J)
     (hm : ∀ g : SchwartzMap E ℂ, MemLp (radianAction m g) (ENNReal.ofReal 3) volume)
     (a : CubicLinearIndex J) : ℝ :=
   realHermitianTest m (u.1 a.1.2.1) (hm _) (energyProduct (u.1 a.2)
     (energyPartial a.1.1.1 (energyPartial a.1.1.2 (u.1 a.1.2.2))))
 
-private def quadraticCoefficientTerm {J : Type} [Fintype J] (m : E → ℝ) (u : RealEnergyField J)
+def CubicCoefficientFunctionalAux.quadraticCoefficientTerm {J : Type} [Fintype J] (m : E → ℝ) (u : RealEnergyField J)
     (hm : ∀ g : SchwartzMap E ℂ, MemLp (radianAction m g) (ENNReal.ofReal 3) volume)
     (a : CubicQuadraticIndex J) : ℝ :=
   realHermitianTest m (u.1 a.1) (hm _) (energyProduct

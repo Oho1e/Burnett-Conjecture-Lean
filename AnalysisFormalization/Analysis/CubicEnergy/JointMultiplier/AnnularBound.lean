@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BilinearKernel
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.BilinearKernel
+
+@[expose] public section
 
 /-! # Annular pieces of the first-order commutator symbols -/
 

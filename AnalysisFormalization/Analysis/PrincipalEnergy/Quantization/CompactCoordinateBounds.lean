@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
-import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactBaseDerivative
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactQuantization
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Quantization.CompactBaseDerivative
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

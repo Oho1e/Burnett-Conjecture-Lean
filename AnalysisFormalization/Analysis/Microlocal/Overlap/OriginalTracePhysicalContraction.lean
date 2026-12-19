@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControl
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceReconstruction
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAmplitudeAuxiliaryControl
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalPhysicalJetMeasure
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AuxiliaryTraceReconstruction
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ChartAmplitudeContractions
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 3000
@@ -34,7 +38,7 @@ open scoped ComplexOrder ContDiff Manifold ENNReal
 
 variable {M : Type*} [TopologicalSpace M] [ChartedSpace CoordinateSpace M] [IsManifold Model ∞ M]
 
-private def quarterPhysicalContractionLinear (G : Tensor2) : Matrix Pair Pair ℂ →ₗ[ℝ] ℝ where
+def OriginalTracePhysicalContractionAux.quarterPhysicalContractionLinear (G : Tensor2) : Matrix Pair Pair ℂ →ₗ[ℝ] ℝ where
   toFun A := ((1 / 4 : ℂ) * physicalContraction G A).re
   map_add' A D := by
     simp only [physicalContraction, Matrix.add_apply, mul_add, Finset.sum_add_distrib, Complex.add_re]
@@ -42,7 +46,9 @@ private def quarterPhysicalContractionLinear (G : Tensor2) : Matrix Pair Pair �
     simp only [physicalContraction, Matrix.smul_apply, Algebra.mul_smul_comm,
       ← Finset.smul_sum, Complex.smul_re, RingHom.id_apply]
 
-private def liftChartBackgroundInverse (r : Metric (M := M)) (B : Field (M := M))
+open OriginalTracePhysicalContractionAux
+
+def OriginalTracePhysicalContractionAux.liftChartBackgroundInverse (r : Metric (M := M)) (B : Field (M := M))
     (q : CompactChartInput M) : Cosphere r → Tensor2 :=
   Function.extend (chartAuxiliaryCosphere r q) (fun z : Chart q.ball =>
     backgroundInverse B q.center z.1) (fun _ => 0)

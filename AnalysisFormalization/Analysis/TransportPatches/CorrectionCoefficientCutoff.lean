@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportPatches.OriginalInverseJetControl
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import AnalysisFormalization.Analysis.TransportPatches.OriginalInverseJetControl
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-! The global scalar coefficient used in both C03 corrections. The
 patch's outer cutoff confines the varying part, while the extension

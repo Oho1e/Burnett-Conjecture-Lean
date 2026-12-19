@@ -1,9 +1,13 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
-import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
-import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartFourierLimit
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartMovedSymbols
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartHalfDensity
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.CompactAngularDensityPairing
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.LeftActionPairingBounds
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalWeakInput
+
+@[expose] public section
 
 /-! The actual receiving Fourier multiplier on transported original inputs,
 read from the very same original chart covariance. -/

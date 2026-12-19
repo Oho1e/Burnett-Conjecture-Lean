@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalMatrixL2
-import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProperActionLocalization
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.GlobalMatrixL2
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Localization.ProperActionLocalization
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6000000

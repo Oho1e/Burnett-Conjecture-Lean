@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedLocalizedSourceL2
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedLocalizedSourceL2
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import AnalysisFormalization.Analysis.GaugeProjection.LocalizedMetricSchwartzInputs
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6500000
@@ -17,9 +21,11 @@ open MeasureTheory Set
 open scoped BigOperators ContDiff
 
 
-private theorem partial_smooth (f : CoordinateSpace → ℝ) (a : Index)
+theorem ProjectedVacuumSourceOnChartAux.partial_smooth (f : CoordinateSpace → ℝ) (a : Index)
     (hf : ContDiff ℝ ∞ f) : ContDiff ℝ ∞ (scalarPartial f a) := by
   exact (hf.fderiv_right (by simp)).clm_apply contDiff_const
+
+open ProjectedVacuumSourceOnChartAux
 
 private theorem partial_tsupport (f : CoordinateSpace → ℝ) (a : Index) :
     tsupport (scalarPartial f a) ⊆ tsupport f := by
@@ -34,7 +40,7 @@ private theorem compact_of_tsupport_subset {f : CoordinateSpace → ℝ}
     {K : Set CoordinateSpace} (hK : IsCompact K) (h : tsupport f ⊆ K) :
     HasCompactSupport f := hK.of_isClosed_subset isClosed_closure h
 
-private def complexCompactSchwartz (f : CoordinateSpace → ℝ)
+def ProjectedVacuumSourceOnChartAux.complexCompactSchwartz (f : CoordinateSpace → ℝ)
     (hf : ContDiff ℝ ∞ f) (hc : HasCompactSupport f) : SchwartzMap CoordinateSpace ℂ :=
   (hc.mono' (by
     intro x hx
@@ -54,7 +60,7 @@ private theorem complexCompactSchwartz_partial (f : CoordinateSpace → ℝ)
   rw [h]
   rfl
 
-private theorem smooth_gauge (inv g : CoordinateSpace → Tensor2)
+theorem ProjectedVacuumSourceOnChartAux.smooth_gauge (inv g : CoordinateSpace → Tensor2)
     (hi : SmoothCoordinateComponents inv) (hg : SmoothCoordinateComponents g) (j : Index) :
     ContDiff ℝ ∞ (fun x => coordinateGaugeCovector inv g x j) := by
   have h : (fun x => coordinateGaugeCovector inv g x j) = (fun x =>

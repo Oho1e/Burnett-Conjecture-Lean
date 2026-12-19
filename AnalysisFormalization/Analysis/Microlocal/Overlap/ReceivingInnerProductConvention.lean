@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
-import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AtlasAngularPhaseEncoding
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.AngularLocalClassical
+
+@[expose] public section
 
 /-! Real order-zero tests for the inner product linear in its first argument. -/
 

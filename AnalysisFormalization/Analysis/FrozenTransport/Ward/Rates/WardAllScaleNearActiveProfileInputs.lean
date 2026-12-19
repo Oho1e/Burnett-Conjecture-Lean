@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearRadialCyclicity
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearCompactFamily
-import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
+module
+
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearRadialCyclicity
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearCompactFamily
+public import AnalysisFormalization.Analysis.FrozenTransport.Ward.Rates.WardAllScaleNearProfileAxes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxRecDepth 8300

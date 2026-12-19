@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianActionLinearity
-import Mathlib.LinearAlgebra.Multilinear.Basic
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.QuasilinearCoefficient
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianActionLinearity
+public import Mathlib.LinearAlgebra.Multilinear.Basic
+public import Mathlib.Data.Fin.Tuple.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section
@@ -10,17 +14,19 @@ namespace AnalysisFormalization.A02.FrequencySplit
 open MeasureTheory Finset AnalysisFormalization.RicciSymbol
 open scoped BigOperators ComplexConjugate ContDiff ENNReal
 
-private abbrev ComponentField (J : Type) := J → SchwartzMap E ℂ
+abbrev QuasilinearCubicAlgebraAux.ComponentField (J : Type) := J → SchwartzMap E ℂ
 
-private def schwartzEval (x : E) : SchwartzMap E ℂ →ₗ[ℝ] ℂ where
+open QuasilinearCubicAlgebraAux
+
+def QuasilinearCubicAlgebraAux.schwartzEval (x : E) : SchwartzMap E ℂ →ₗ[ℝ] ℂ where
   toFun f := f x
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
-private def partialLinear (a : Index) : SchwartzMap E ℂ →ₗ[ℝ] SchwartzMap E ℂ :=
+def QuasilinearCubicAlgebraAux.partialLinear (a : Index) : SchwartzMap E ℂ →ₗ[ℝ] SchwartzMap E ℂ :=
   (LineDeriv.lineDerivOpCLM ℝ (SchwartzMap E ℂ) (EuclideanSpace.single a (1 : ℝ))).toLinearMap
 
-private def coefficientLinear {J : Type} [Fintype J]
+def QuasilinearCubicAlgebraAux.coefficientLinear {J : Type} [Fintype J]
     (c : EnergyIndex J → J → ℝ) (k : EnergyIndex J) :
     ComponentField J →ₗ[ℝ] SchwartzMap E ℂ :=
   ∑ j, c k j • LinearMap.proj j
@@ -30,7 +36,7 @@ private theorem coefficientLinear_apply {J : Type} [Fintype J]
     coefficientLinear c k H = linearEnergyCoefficient c H k := by
   simp [coefficientLinear, LinearMap.sum_apply, linearEnergyCoefficient]
 
-private def radianTestLinear {J : Type} (b : E → ℝ)
+def QuasilinearCubicAlgebraAux.radianTestLinear {J : Type} (b : E → ℝ)
     (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (j : J) (x : E) : ComponentField J →ₗ[ℝ] ℂ where
   toFun u := conj (radianAction b (u j) x)
@@ -40,7 +46,7 @@ private def radianTestLinear {J : Type} (b : E → ℝ)
     change conj (radianAction b (r • u j) x) = r • conj (radianAction b (u j) x)
     simp only [radian_action_real_smul, Pi.smul_apply, Complex.real_smul, map_mul, Complex.conj_ofReal]
 
-private def threeProductMap {F : Type} [AddCommMonoid F] [Module ℝ F]
+def QuasilinearCubicAlgebraAux.threeProductMap {F : Type} [AddCommMonoid F] [Module ℝ F]
     (a d e : F →ₗ[ℝ] ℂ) : (Fin 3 → F) →ₘₗ[ℝ] ℂ :=
   (MultilinearMap.mkPiAlgebra ℝ (Fin 3) ℂ).compLinearMap
     (Fin.cons a (Fin.cons d (fun _ : Fin 1 => e)))
@@ -52,7 +58,7 @@ private theorem threeProductMap_apply {F : Type} [AddCommMonoid F] [Module ℝ F
   simp only [threeProductMap, MultilinearMap.compLinearMap_apply, MultilinearMap.mkPiAlgebra_apply,
     Fin.prod_univ_three, Fin.cons_zero, Fin.cons_one, atTwo]
 
-private def quasilinearComponentMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
+def QuasilinearCubicAlgebraAux.quasilinearComponentMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (b : E → ℝ) (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (k : EnergyIndex J) (x : E) : (Fin 3 → ComponentField J) →ₘₗ[ℝ] ℂ :=
   threeProductMap ((schwartzEval x).comp (coefficientLinear c k))
@@ -72,7 +78,7 @@ private theorem quasilinearComponentMap_apply {J : Type} [Fintype J] (c : Energy
     conj (radianAction b (f 2 k.2.1) x) = _
   rw [coefficientLinear_apply]
 
-private theorem quasilinearComponentMap_integrable {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
+theorem QuasilinearCubicAlgebraAux.quasilinearComponentMap_integrable {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (b : E → ℝ) (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x)
     (k : EnergyIndex J) (f : Fin 3 → ComponentField J) :
     Integrable (fun x => quasilinearComponentMap c b hb hom k x f) := by
@@ -81,7 +87,7 @@ private theorem quasilinearComponentMap_integrable {J : Type} [Fintype J] (c : E
       (energyProduct (linearEnergyCoefficient c (f 0) k) (energyPartial k.1.1 (energyPartial k.1.2 (f 1 k.2.2))))
       (f 2 k.2.1)
 
-private def quasilinearOrderedMultilinearMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
+def QuasilinearCubicAlgebraAux.quasilinearOrderedMultilinearMap {J : Type} [Fintype J] (c : EnergyIndex J → J → ℝ)
     (b : E → ℝ) (hb : ContDiffOn ℝ ∞ b {x | x ≠ 0}) (hom : ∀ t : ℝ, 0<t → ∀ x, b (t • x) = t*b x) :
     (Fin 3 → ComponentField J) →ₘₗ[ℝ] ℂ where
   toFun f := ∑ k, ∫ x, quasilinearComponentMap c b hb hom k x f

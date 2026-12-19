@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
-import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
-import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+public import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+public import AnalysisFormalization.Geometry.IntrinsicDhMeasure
+
+@[expose] public section
 
 /-!
 # Replace the weighted coordinate derivative by the actual covariant derivative
@@ -36,7 +40,7 @@ private theorem connection_smoothOn (r : Metric (M := M)) (c : M) :
   SmoothMetricConnection.contDiffOn_coordinateBilinear_connection r.inner
     (isSmooth_inner r) (GlobalLeviCivita.inner_nondegenerate r) c
 
-private theorem covariantComponent_smoothOn (r : Metric (M := M)) (H : Field (M := M))
+theorem CovariantGradientAux.covariantComponent_smoothOn (r : Metric (M := M)) (H : Field (M := M))
     (hH : IsSmooth H) (c : M) (i : JetSlot) :
     ContDiffOn ℝ ∞ (fun x => coordinateDerivativeTensor r H c x i.1 i.2.1 i.2.2)
       (chartAt CoordinateSpace c).target := by
@@ -50,6 +54,8 @@ private theorem covariantComponent_smoothOn (r : Metric (M := M)) (H : Field (M 
   unfold coordinateDerivativeTensor covariantJet
   exact (hJ.sub (ContDiffOn.sum (fun a _ => (hΓ a i.1 i.2.1).mul (hC a i.2.2)))).sub
     (ContDiffOn.sum (fun a _ => (hΓ a i.1 i.2.2).mul (hC i.2.1 a)))
+
+open CovariantGradientAux
 
 /-- The localized genuine covariant derivative with the same background half-density. -/
 def originalCovariantGradientSchwartz (r : Metric (M := M))

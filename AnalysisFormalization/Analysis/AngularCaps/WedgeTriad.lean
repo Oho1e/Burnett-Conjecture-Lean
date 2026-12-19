@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
-import Mathlib.Analysis.InnerProductSpace.Continuous
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ProjectiveWedgeCaps
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -120,9 +124,11 @@ theorem lowFarWeight_nonzero_separated {ϑ : ℝ → ℝ}
   · constructor <;> linarith only [pq, lowerEdge, sq_nonneg δ]
   · constructor <;> linarith only [pr, upperEdge, sq_nonneg δ]
 
-private abbrev FrequencyTriad := Vec × Vec × Vec
+abbrev WedgeTriadAux.FrequencyTriad := Vec × Vec × Vec
 
-private def nonzeroLowFarTriads (ϑ : ℝ → ℝ) (κ δ : ℝ) : Set FrequencyTriad :=
+open WedgeTriadAux
+
+def WedgeTriadAux.nonzeroLowFarTriads (ϑ : ℝ → ℝ) (κ δ : ℝ) : Set FrequencyTriad :=
   {z | z.1 + z.2.1 + z.2.2 = 0 ∧ z.1 ≠ 0 ∧ z.2.1 ≠ 0 ∧ z.2.2 ≠ 0 ∧
     lowSlotWeight ϑ κ z.1 z.2.1 z.2.2 * (1 - angularNearWeight ϑ δ z.1 z.2.1 z.2.2) ≠ 0}
 

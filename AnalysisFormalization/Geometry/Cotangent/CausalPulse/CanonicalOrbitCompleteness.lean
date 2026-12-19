@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.AffineEndSubtype
-import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFromTime
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.AffineEndSubtype
+public import AnalysisFormalization.Geometry.Cotangent.CausalPulse.CanonicalPulseFromTime
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6400000

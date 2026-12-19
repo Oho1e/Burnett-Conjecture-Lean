@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
+module
+
+public import AnalysisFormalization.Analysis.ShiftedFourierWindow.LowPassFourier
+
+@[expose] public section
 
 /-! # The first-moment bound on the tail of a shifted kernel -/
 

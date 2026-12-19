@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
-import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
-import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SameChartBallInclusion
+public import AnalysisFormalization.Analysis.Microlocal.CompactChartInput
+public import AnalysisFormalization.Analysis.Microlocal.RationalAngularDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 

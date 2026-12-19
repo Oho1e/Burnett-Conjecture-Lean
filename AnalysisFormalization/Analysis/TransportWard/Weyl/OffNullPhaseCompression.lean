@@ -1,4 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.NullPhaseCompression
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.NullPhaseCompression
+public import Mathlib.Analysis.Calculus.Deriv.Linear
+
+@[expose] public section
 
 /-! Off-characteristic compression of the same actual phase symbol. -/
 

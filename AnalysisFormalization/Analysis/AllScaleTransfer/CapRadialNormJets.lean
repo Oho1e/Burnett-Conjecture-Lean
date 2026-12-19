@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.CapFrequencyCoordinates
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicProfileJets
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-! # Uniform derivatives of radial factors on controlled annuli -/
 

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalChartAuxiliaryMeasureChange
-import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalChartAuxiliaryMeasureChange
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.NormalizedCotangentPhysicalMeasure
+
+@[expose] public section
 
 /-! Auxiliary renormalization of the original cutoff-normalized physical measures. -/
 

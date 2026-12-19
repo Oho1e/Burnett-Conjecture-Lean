@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWindows
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierRates
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.CompactWindows
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.FourierRates
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

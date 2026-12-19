@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+module
+
+public import AnalysisFormalization.Analysis.GaugeProjection.ProjectedDefectLocalizationError
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

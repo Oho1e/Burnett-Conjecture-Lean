@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighConstantSubtraction
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RawKernelTargetDifference
-import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.HighConstantSubtraction
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.RawKernelTargetDifference
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Commutator.InverseFifthTail
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 1600000

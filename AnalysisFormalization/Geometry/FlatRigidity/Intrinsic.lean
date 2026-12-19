@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.FlatRigidity.ConnectionLimit
-import AnalysisFormalization.Geometry.FlatRigidity.FrameCompactness
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+module
+
+public import AnalysisFormalization.Geometry.FlatRigidity.ConnectionLimit
+public import AnalysisFormalization.Geometry.FlatRigidity.FrameCompactness
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 

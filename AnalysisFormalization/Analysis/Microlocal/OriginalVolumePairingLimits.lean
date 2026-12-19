@@ -1,7 +1,11 @@
-import AnalysisFormalization.Analysis.Compactness.DiagonalSubsequence
-import AnalysisFormalization.Analysis.Compactness.OrderedPairings
-import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
-import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+module
+
+public import AnalysisFormalization.Analysis.Compactness.DiagonalSubsequence
+public import AnalysisFormalization.Analysis.Compactness.OrderedPairings
+public import AnalysisFormalization.Analysis.Microlocal.OriginalGradientInputs
+public import AnalysisFormalization.Analysis.Microlocal.VolumeWeightedChartJet
+
+@[expose] public section
 
 set_option autoImplicit false
 

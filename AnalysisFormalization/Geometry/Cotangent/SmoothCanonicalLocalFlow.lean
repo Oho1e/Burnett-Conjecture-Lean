@@ -1,6 +1,10 @@
-import AnalysisFormalization.Geometry.Cotangent.CauchyCrossingEnergy
-import AnalysisFormalization.Geometry.Cotangent.ChartLocalFlowSmoothness
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import AnalysisFormalization.Geometry.Cotangent.CauchyCrossingEnergy
+public import AnalysisFormalization.Geometry.Cotangent.ChartLocalFlowSmoothness
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4700000

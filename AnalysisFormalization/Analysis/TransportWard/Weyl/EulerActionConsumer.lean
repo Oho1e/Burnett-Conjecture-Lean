@@ -1,8 +1,12 @@
-import AnalysisFormalization.Geometry.IntrinsicRicciTrace
-import AnalysisFormalization.Geometry.ManifoldLorentzSignature
-import AnalysisFormalization.Geometry.ManifoldMetricTransition
-import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
+module
+
+public import AnalysisFormalization.Geometry.IntrinsicRicciTrace
+public import AnalysisFormalization.Geometry.ManifoldLorentzSignature
+public import AnalysisFormalization.Geometry.ManifoldMetricTransition
+public import AnalysisFormalization.Geometry.ManifoldVolumeRegularity
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerActionIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3800000

@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.WindowReflection
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelBilinearDual
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.WindowReflection
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelBilinearDual
+
+@[expose] public section
 
 /-! # Strong signed-window bounds on the full range of finite exponents -/
 

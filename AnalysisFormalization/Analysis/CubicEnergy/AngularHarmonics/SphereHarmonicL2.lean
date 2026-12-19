@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SpherePolynomialRestriction
-import Mathlib.MeasureTheory.Function.L2Space
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.AngularHarmonics.SpherePolynomialRestriction
+public import Mathlib.MeasureTheory.Function.L2Space
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 6800000

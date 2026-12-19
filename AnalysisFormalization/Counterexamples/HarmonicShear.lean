@@ -1,5 +1,9 @@
-import AnalysisFormalization.Counterexamples.HarmonicShear.Bounds
-import AnalysisFormalization.Geometry.FlatRigidity
+module
+
+public import AnalysisFormalization.Counterexamples.HarmonicShear.Bounds
+public import AnalysisFormalization.Geometry.FlatRigidity
+
+@[expose] public section
 
 set_option autoImplicit false
 

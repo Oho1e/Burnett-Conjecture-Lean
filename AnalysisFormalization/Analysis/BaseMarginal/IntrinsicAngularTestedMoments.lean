@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularDisintegration
-import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicSmoothDensityTests
+module
+
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicAngularDisintegration
+public import AnalysisFormalization.Analysis.BaseMarginal.IntrinsicSmoothDensityTests
+
+@[expose] public section
 
 /-! The actual disintegration gives the tested Einstein moments almost everywhere. -/
 set_option autoImplicit false

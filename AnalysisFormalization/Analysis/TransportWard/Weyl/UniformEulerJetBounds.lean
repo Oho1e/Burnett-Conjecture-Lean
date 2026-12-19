@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerJetBounds
-import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricCoefficientBounds
+module
+
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.EulerJetBounds
+public import AnalysisFormalization.Analysis.TransportWard.Weyl.CompactMetricCoefficientBounds
+
+@[expose] public section
 
 /-! The lower Euler estimates with the coefficient derivative bounds discharged
 by one compact field range. -/

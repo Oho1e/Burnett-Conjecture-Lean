@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCutoffs
-import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalRates
+module
+
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalCutoffs
+public import AnalysisFormalization.Analysis.PrincipalEnergy.Freezing.PrincipalRates
+
+@[expose] public section
 
 noncomputable section
 set_option autoImplicit false

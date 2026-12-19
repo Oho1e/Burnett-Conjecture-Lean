@@ -1,7 +1,11 @@
-import AnalysisFormalization.Geometry.Causality.ChartCausalCurvePush
-import AnalysisFormalization.Geometry.Causality.CausalTimeDirectionChange
-import AnalysisFormalization.Geometry.Causality.IntrinsicChronologicalCurves
-import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
+module
+
+public import AnalysisFormalization.Geometry.Causality.ChartCausalCurvePush
+public import AnalysisFormalization.Geometry.Causality.CausalTimeDirectionChange
+public import AnalysisFormalization.Geometry.Causality.IntrinsicChronologicalCurves
+public import AnalysisFormalization.Geometry.Causality.ChartChronologicalNeighborhoods
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 5500000

@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.GeometricHminusRemainders
+module
+
+public import AnalysisFormalization.Analysis.GeometricHminusRemainders
+
+@[expose] public section
 
 set_option autoImplicit false
 

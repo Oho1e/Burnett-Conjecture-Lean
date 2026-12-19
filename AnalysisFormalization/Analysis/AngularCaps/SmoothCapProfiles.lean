@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.AngularCaps.ThinConeCaps
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ThinConeCaps
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-! # Smooth, degree-zero cutoffs for angular caps and thin cones -/
 

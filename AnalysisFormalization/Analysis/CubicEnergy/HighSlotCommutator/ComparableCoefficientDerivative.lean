@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
-import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradient
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.JointMultiplier.JointWindowTest
+public import AnalysisFormalization.Analysis.CubicEnergy.BilinearMultiplier.MikhlinGradient
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 3300000

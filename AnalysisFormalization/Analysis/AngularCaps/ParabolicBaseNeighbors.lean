@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapSupport
-import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+module
+
+public import AnalysisFormalization.Analysis.AngularCaps.ParabolicCapSupport
+public import AnalysisFormalization.Analysis.AngularCaps.SmoothCapSupport
+
+@[expose] public section
 
 /-! # Local angular weights in the chart of a base cap -/
 

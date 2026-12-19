@@ -59,10 +59,10 @@ def index(raw, target, names):
             pairs.add((m, n))
             local.add(n)
             items.append([m, n, kind, value, digest, deps])
-    require(len(pairs) == 28481 and len(local) == 28263, 'declaration counts')
+    require(len(pairs) == 28500 and len(local) == 28287, 'declaration counts')
     # The inventory checks name collisions in the whole base environment.
     # Here only dependency-reachable base names are present.
-    require(len(base) == 74666 and not (base & local), 'external dependency closure')
+    require(len(base) == 74654 and not (base & local), 'external dependency closure')
     require(set(m for m, _ in pairs) <= set(names), 'module identity')
     used = closure(graph, axioms)
     with target.open('w', encoding='utf8', newline='\n') as out:
@@ -80,19 +80,21 @@ def main():
     names, _ = source()
     r = json.loads((OUT / 'report.json').read_text())
     require(r['built'] == names and r['files'] == files(names), 'project inputs')
-    cmd = ['lake', '--no-cache', 'env', 'lean', '--threads=2', '--tstack=65536', '--run']
+    cmd = ['lake', '--no-cache', 'env', 'lean', '--threads=2', '--tstack=65536', '-DwarningAsError=true', '--run']
     raw, idx = OUT / 'records.jsonl', OUT / 'index.jsonl'
     args = [str(OUT / 'modules.json')]
     log = run(cmd + ['ci/Inventory.lean', *args, str(raw)], 'inventory')
+    require('warning:' not in log, 'inventory produced warnings')
     require('PASS union of direct dependencies' in log and 'base collisions 3' in log and
-            'direct external names 9379 external closure 74666' in log, 'incomplete traversal')
+            'direct external names 9300 external closure 74654' in log, 'incomplete traversal')
     stats = index(raw, idx, names)
     print('Checked declaration inventory', stats, flush=True)
     log = run(cmd + ['ci/Replay.lean', *args], 'replay')
-    require('PASS kernel replay 28254 names, 221 separate proof checks' in log, 'incomplete replay')
+    require('warning:' not in log, 'replay produced warnings')
+    require('PASS kernel replay 28278 names, 216 separate proof checks' in log, 'incomplete replay')
     print('Checked kernel replay and individual duplicate proofs', flush=True)
     require(r['files'] == files(names) and source()[0] == names, 'modified project')
-    stats.update(kernel_names=28254, extra_checks=221, helpers=9, elapsed=round(time.monotonic()-t, 2),
+    stats.update(kernel_names=28278, extra_checks=216, helpers=9, elapsed=round(time.monotonic()-t, 2),
                  context=r['context'], attempt=r['attempt'], report=sha(OUT / 'report.json'))
     record(OUT / 'verification.json', stats)
     archive = OUT / 'evidence.zip'

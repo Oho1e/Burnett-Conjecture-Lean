@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
-import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ReceivingChartCovariantGradient
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.PairingReplacement
+
+@[expose] public section
 
 /-! The true auxiliary derivatives give the same pairings on the same
 subsequence and with the same representing measure. -/

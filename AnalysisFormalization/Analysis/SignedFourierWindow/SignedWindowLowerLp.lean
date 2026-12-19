@@ -1,6 +1,10 @@
-import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowWeak
-import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationMoment
-import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+module
+
+public import AnalysisFormalization.Analysis.SignedFourierWindow.SignedWindowWeak
+public import AnalysisFormalization.Analysis.SignedFourierWindow.InterpolationMoment
+public import AnalysisFormalization.Analysis.SignedFourierWindow.KernelLpExhaustion
+
+@[expose] public section
 
 /-! # Strong signed-window estimates for exponents between one and two -/
 
@@ -50,7 +54,7 @@ theorem signed_window_lower_Lp (a : SchwartzMap Space ℂ) (ha : HasCompactSuppo
     have level_set :
         {x | ENNReal.ofReal z < ‖kernelApply K h x‖ₑ} = {x | z < ‖kernelApply K h x‖} := by
       ext x
-      simp only [Set.mem_setOf_eq, ← ofReal_norm, ENNReal.ofReal_lt_ofReal_iff_of_nonneg hz.le]
+      simp only [Set.mem_ofPred_eq, ← ofReal_norm, ENNReal.ofReal_lt_ofReal_iff_of_nonneg hz.le]
     rwa [level_set] at bound
   have hB : 0 ≤ B := mul_nonneg (by norm_num) (apply_nonneg _ _)
   have strong := kernelApply_L2_extension K h2 B hB (test t ht q I c hc).2

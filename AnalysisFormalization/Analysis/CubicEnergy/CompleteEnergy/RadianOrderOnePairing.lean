@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalCommutator
-import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianDegreeOne
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.PhysicalCommutator
+public import AnalysisFormalization.Analysis.CubicEnergy.CompleteEnergy.RadianDegreeOne
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

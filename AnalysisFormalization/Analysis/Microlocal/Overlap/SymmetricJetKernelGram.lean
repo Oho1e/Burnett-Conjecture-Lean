@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.SymmetricJetPairingKernel
+
+@[expose] public section
 
 /-! Pair an actual bundle endomorphism kernel using the intrinsic auxiliary metric. -/
 

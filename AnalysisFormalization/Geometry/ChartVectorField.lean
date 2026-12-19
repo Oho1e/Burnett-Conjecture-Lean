@@ -1,5 +1,9 @@
-import AnalysisFormalization.Geometry.ActualChartSecondJet
-import Mathlib.Analysis.Calculus.FDeriv.Mul
+module
+
+public import AnalysisFormalization.Geometry.ActualChartSecondJet
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+
+@[expose] public section
 
 /-!
 # Genuine vector fields in preferred tangent charts

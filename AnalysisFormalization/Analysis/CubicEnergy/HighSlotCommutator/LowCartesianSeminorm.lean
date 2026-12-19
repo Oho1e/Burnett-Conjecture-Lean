@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+module
+
+public import AnalysisFormalization.Analysis.CubicEnergy.HighSlotCommutator.LowCartesianSymbol
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4600000

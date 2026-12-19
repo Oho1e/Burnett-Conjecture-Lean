@@ -1,5 +1,9 @@
-import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
-import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+module
+
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.ActualClassicalFullSymbol
+public import AnalysisFormalization.Analysis.Microlocal.Overlap.OriginalReceivingClassicalPairings
+
+@[expose] public section
 
 /-! Left localization of full symbols given on the open coordinate window. -/
 

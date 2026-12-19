@@ -1,4 +1,8 @@
-import AnalysisFormalization.Analysis.Fourier.SchwartzTail
+module
+
+public import AnalysisFormalization.Analysis.Fourier.SchwartzTail
+
+@[expose] public section
 
 noncomputable section
 
