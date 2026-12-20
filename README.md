@@ -4,6 +4,14 @@ This Lean 4.36.0 formalization is open for independent examination.
 See the [guide to the results](docs/Results.md) for the hypotheses,
 conclusions and corresponding Lean declarations.
 
+## Manuscript
+
+Yue Ma, Fei Tao and Weidong Zhang,
+[*High-frequency vacuum limits with bounded first derivatives: a variational approach to the forward Burnett conjecture*](manuscript/burnett-20-12-2026.tex).
+
+The manuscript cites the verified Lean revision below. The TeX file includes
+the bibliography and can be compiled on its own with XeLaTeX.
+
 ## Verified source revision
 
 At [`6001a08e00b6`](https://github.com/Oho1e/Burnett-Conjecture-Lean/tree/6001a08e00b6aabfd6cc185f85d7b048ecbbee72), all 2,294 project modules
@@ -71,3 +79,4 @@ Lean declaration involved.
 ## License
 
 The code is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+This code license does not cover the manuscript.
